@@ -1,0 +1,109 @@
+meta:
+  description: Đơn vị hành chính cấp tỉnh hiện hành, đối chiếu theo Nghị quyết 202/2025/QH15.
+  source: https://xaydungchinhsach.chinhphu.vn/chi-tiet-34-don-vi-hanh-chinh-cap-tinh-tu-12-6-2025-119250612141845533.htm
+  commune_source: https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm
+  province_count: 28
+  city_count: 6
+jurisdictions:
+  01_ha_noi.yaml:
+    name: Thành phố Hà Nội
+    level: city
+  04_cao_bang.yaml:
+    name: Tỉnh Cao Bằng
+    level: province
+  08_tuyen_quang.yaml:
+    name: Tỉnh Tuyên Quang
+    level: province
+  11_dien_bien.yaml:
+    name: Tỉnh Điện Biên
+    level: province
+  12_lai_chau.yaml:
+    name: Tỉnh Lai Châu
+    level: province
+  14_son_la.yaml:
+    name: Tỉnh Sơn La
+    level: province
+  15_lao_cai.yaml:
+    name: Tỉnh Lào Cai
+    level: province
+  19_thai_nguyen.yaml:
+    name: Tỉnh Thái Nguyên
+    level: province
+  20_lang_son.yaml:
+    name: Tỉnh Lạng Sơn
+    level: province
+  22_quang_ninh.yaml:
+    name: Tỉnh Quảng Ninh
+    level: province
+  24_bac_ninh.yaml:
+    name: Tỉnh Bắc Ninh
+    level: province
+  25_phu_tho.yaml:
+    name: Tỉnh Phú Thọ
+    level: province
+  31_hai_phong.yaml:
+    name: Thành phố Hải Phòng
+    level: city
+  33_hung_yen.yaml:
+    name: Tỉnh Hưng Yên
+    level: province
+  37_ninh_binh.yaml:
+    name: Tỉnh Ninh Bình
+    level: province
+  38_thanh_hoa.yaml:
+    name: Tỉnh Thanh Hóa
+    level: province
+  40_nghe_an.yaml:
+    name: Tỉnh Nghệ An
+    level: province
+  42_ha_tinh.yaml:
+    name: Tỉnh Hà Tĩnh
+    level: province
+  44_quang_tri.yaml:
+    name: Tỉnh Quảng Trị
+    level: province
+  46_hue.yaml:
+    name: Thành phố Huế
+    level: city
+  48_da_nang.yaml:
+    name: Thành phố Đà Nẵng
+    level: city
+  51_quang_ngai.yaml:
+    name: Tỉnh Quảng Ngãi
+    level: province
+  52_gia_lai.yaml:
+    name: Tỉnh Gia Lai
+    level: province
+  56_khanh_hoa.yaml:
+    name: Tỉnh Khánh Hòa
+    level: province
+  66_dak_lak.yaml:
+    name: Tỉnh Đắk Lắk
+    level: province
+  68_lam_dong.yaml:
+    name: Tỉnh Lâm Đồng
+    level: province
+  75_dong_nai.yaml:
+    name: Tỉnh Đồng Nai
+    level: province
+  79_ho_chi_minh.yaml:
+    name: Thành phố Hồ Chí Minh
+    level: city
+  80_tay_ninh.yaml:
+    name: Tỉnh Tây Ninh
+    level: province
+  82_dong_thap.yaml:
+    name: Tỉnh Đồng Tháp
+    level: province
+  86_vinh_long.yaml:
+    name: Tỉnh Vĩnh Long
+    level: province
+  91_an_giang.yaml:
+    name: Tỉnh An Giang
+    level: province
+  92_can_tho.yaml:
+    name: Thành phố Cần Thơ
+    level: city
+  96_ca_mau.yaml:
+    name: Tỉnh Cà Mau
+    level: province

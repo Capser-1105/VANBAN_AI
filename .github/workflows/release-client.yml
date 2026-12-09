@@ -1,0 +1,82 @@
+name: Build VANBAN AI client release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact existing tag to rebuild or repair, including the v prefix
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vanban-ai-release-${{ inputs.version || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build-client:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the exact release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version || github.ref }}
+          lfs: true
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify tag points to checked-out source
+        env:
+          RELEASE_TAG: ${{ inputs.version || github.ref_name }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, re, subprocess, sys
+          tag = os.environ["RELEASE_TAG"]
+          if not re.fullmatch(r"v\d+(?:\.\d+){1,3}", tag):
+              sys.exit(f"Invalid release tag (expected vX.Y.Z): {tag}")
+          head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          target = subprocess.check_output(
+              ["git", "rev-parse", f"refs/tags/{tag}^{{commit}}"], text=True
+          ).strip()
+          if head != target:
+              sys.exit(f"Checkout {head} does not match tag {tag} ({target})")
+          print(f"Building {tag} from {head}")
+          PY
+
+      - name: Build installer and update archive from the tag
+        env:
+          RELEASE_TAG: ${{ inputs.version || github.ref_name }}
+        run: python SETUP/build_client_package.py --version "$RELEASE_TAG"
+
+      - name: Create or repair the matching GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.version || github.ref_name }}
+        shell: bash
+        run: |
+          source_commit="$(git rev-parse HEAD)"
+          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" \
+              "dist-client/CAI_DAT_AU.zip" \
+              "dist-client/VANBAN_AI-client-update.zip" \
+              "dist-client/VANBAN_AI-client-update.zip.sha256" \
+              --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$RELEASE_TAG" \
+              "dist-client/CAI_DAT_AU.zip" \
+              "dist-client/VANBAN_AI-client-update.zip" \
+              "dist-client/VANBAN_AI-client-update.zip.sha256" \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "VANBAN AI $RELEASE_TAG" \
+              --notes "Client packages built from source commit $source_commit."
+          fi

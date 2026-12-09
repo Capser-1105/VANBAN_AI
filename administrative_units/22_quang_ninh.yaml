@@ -1,0 +1,5010 @@
+# Tỉnh Quảng Ninh (mã 22)
+organizations:
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG AN SINH"
+    aliases:
+      - "UBND PHƯỜNG AN SINH"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG AN SINH"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG AN SINH"
+    aliases:
+      - "HĐND PHƯỜNG AN SINH"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG AN SINH"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "UBND PHƯỜNG ĐÔNG TRIỀU"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG ĐÔNG TRIỀU"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "HĐND PHƯỜNG ĐÔNG TRIỀU"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG ĐÔNG TRIỀU"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "UBND PHƯỜNG BÌNH KHÊ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG BÌNH KHÊ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "HĐND PHƯỜNG BÌNH KHÊ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG BÌNH KHÊ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "UBND PHƯỜNG MẠO KHÊ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG MẠO KHÊ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "HĐND PHƯỜNG MẠO KHÊ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MẠO KHÊ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "UBND PHƯỜNG HOÀNG QUẾ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HOÀNG QUẾ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "HĐND PHƯỜNG HOÀNG QUẾ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HOÀNG QUẾ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG YÊN TỬ"
+    aliases:
+      - "UBND PHƯỜNG YÊN TỬ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG YÊN TỬ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG YÊN TỬ"
+    aliases:
+      - "HĐND PHƯỜNG YÊN TỬ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG YÊN TỬ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG VÀNG DANH"
+    aliases:
+      - "UBND PHƯỜNG VÀNG DANH"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG VÀNG DANH"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG VÀNG DANH"
+    aliases:
+      - "HĐND PHƯỜNG VÀNG DANH"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG VÀNG DANH"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "UBND PHƯỜNG UÔNG BÍ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG UÔNG BÍ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "HĐND PHƯỜNG UÔNG BÍ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG UÔNG BÍ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "UBND PHƯỜNG ĐÔNG MAI"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG ĐÔNG MAI"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "HĐND PHƯỜNG ĐÔNG MAI"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG ĐÔNG MAI"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "UBND PHƯỜNG HIỆP HÒA"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HIỆP HÒA"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "HĐND PHƯỜNG HIỆP HÒA"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HIỆP HÒA"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "UBND PHƯỜNG QUẢNG YÊN"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG QUẢNG YÊN"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "HĐND PHƯỜNG QUẢNG YÊN"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG QUẢNG YÊN"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HÀ AN"
+    aliases:
+      - "UBND PHƯỜNG HÀ AN"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HÀ AN"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ AN"
+    aliases:
+      - "HĐND PHƯỜNG HÀ AN"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ AN"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG PHONG CỐC"
+    aliases:
+      - "UBND PHƯỜNG PHONG CỐC"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG PHONG CỐC"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG PHONG CỐC"
+    aliases:
+      - "HĐND PHƯỜNG PHONG CỐC"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG PHONG CỐC"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "UBND PHƯỜNG LIÊN HÒA"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG LIÊN HÒA"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "HĐND PHƯỜNG LIÊN HÒA"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG LIÊN HÒA"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "UBND PHƯỜNG TUẦN CHÂU"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG TUẦN CHÂU"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "HĐND PHƯỜNG TUẦN CHÂU"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG TUẦN CHÂU"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "UBND PHƯỜNG VIỆT HƯNG"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG VIỆT HƯNG"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "HĐND PHƯỜNG VIỆT HƯNG"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG VIỆT HƯNG"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "UBND PHƯỜNG BÃI CHÁY"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG BÃI CHÁY"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "HĐND PHƯỜNG BÃI CHÁY"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG BÃI CHÁY"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HÀ TU"
+    aliases:
+      - "UBND PHƯỜNG HÀ TU"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HÀ TU"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ TU"
+    aliases:
+      - "HĐND PHƯỜNG HÀ TU"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ TU"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HÀ LẦM"
+    aliases:
+      - "UBND PHƯỜNG HÀ LẦM"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HÀ LẦM"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ LẦM"
+    aliases:
+      - "HĐND PHƯỜNG HÀ LẦM"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HÀ LẦM"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG CAO XANH"
+    aliases:
+      - "UBND PHƯỜNG CAO XANH"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG CAO XANH"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CAO XANH"
+    aliases:
+      - "HĐND PHƯỜNG CAO XANH"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CAO XANH"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HỒNG GAI"
+    aliases:
+      - "UBND PHƯỜNG HỒNG GAI"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HỒNG GAI"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HỒNG GAI"
+    aliases:
+      - "HĐND PHƯỜNG HỒNG GAI"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HỒNG GAI"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HẠ LONG"
+    aliases:
+      - "UBND PHƯỜNG HẠ LONG"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HẠ LONG"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HẠ LONG"
+    aliases:
+      - "HĐND PHƯỜNG HẠ LONG"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HẠ LONG"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "UBND PHƯỜNG HOÀNH BỒ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG HOÀNH BỒ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "HĐND PHƯỜNG HOÀNH BỒ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG HOÀNH BỒ"
+  - name: "ỦY BAN NHÂN DÂN XÃ QUẢNG LA"
+    aliases:
+      - "UBND XÃ QUẢNG LA"
+      - "ỦY BAN NHÂN DÂN XÃ QUẢNG LA"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG LA"
+    aliases:
+      - "HĐND XÃ QUẢNG LA"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG LA"
+  - name: "ỦY BAN NHÂN DÂN XÃ THỐNG NHẤT"
+    aliases:
+      - "UBND XÃ THỐNG NHẤT"
+      - "ỦY BAN NHÂN DÂN XÃ THỐNG NHẤT"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ THỐNG NHẤT"
+    aliases:
+      - "HĐND XÃ THỐNG NHẤT"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ THỐNG NHẤT"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "UBND PHƯỜNG MÔNG DƯƠNG"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG MÔNG DƯƠNG"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "HĐND PHƯỜNG MÔNG DƯƠNG"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÔNG DƯƠNG"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG QUANG HANH"
+    aliases:
+      - "UBND PHƯỜNG QUANG HANH"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG QUANG HANH"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG QUANG HANH"
+    aliases:
+      - "HĐND PHƯỜNG QUANG HANH"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG QUANG HANH"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "UBND PHƯỜNG CẨM PHẢ"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG CẨM PHẢ"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "HĐND PHƯỜNG CẨM PHẢ"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CẨM PHẢ"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "UBND PHƯỜNG CỬA ÔNG"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG CỬA ÔNG"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "HĐND PHƯỜNG CỬA ÔNG"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG CỬA ÔNG"
+  - name: "ỦY BAN NHÂN DÂN XÃ HẢI HÒA"
+    aliases:
+      - "UBND XÃ HẢI HÒA"
+      - "ỦY BAN NHÂN DÂN XÃ HẢI HÒA"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ HẢI HÒA"
+    aliases:
+      - "HĐND XÃ HẢI HÒA"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ HẢI HÒA"
+  - name: "ỦY BAN NHÂN DÂN XÃ TIÊN YÊN"
+    aliases:
+      - "UBND XÃ TIÊN YÊN"
+      - "ỦY BAN NHÂN DÂN XÃ TIÊN YÊN"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ TIÊN YÊN"
+    aliases:
+      - "HĐND XÃ TIÊN YÊN"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ TIÊN YÊN"
+  - name: "ỦY BAN NHÂN DÂN XÃ ĐIỀN XÁ"
+    aliases:
+      - "UBND XÃ ĐIỀN XÁ"
+      - "ỦY BAN NHÂN DÂN XÃ ĐIỀN XÁ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ ĐIỀN XÁ"
+    aliases:
+      - "HĐND XÃ ĐIỀN XÁ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ ĐIỀN XÁ"
+  - name: "ỦY BAN NHÂN DÂN XÃ ĐÔNG NGŨ"
+    aliases:
+      - "UBND XÃ ĐÔNG NGŨ"
+      - "ỦY BAN NHÂN DÂN XÃ ĐÔNG NGŨ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ ĐÔNG NGŨ"
+    aliases:
+      - "HĐND XÃ ĐÔNG NGŨ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ ĐÔNG NGŨ"
+  - name: "ỦY BAN NHÂN DÂN XÃ HẢI LẠNG"
+    aliases:
+      - "UBND XÃ HẢI LẠNG"
+      - "ỦY BAN NHÂN DÂN XÃ HẢI LẠNG"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ HẢI LẠNG"
+    aliases:
+      - "HĐND XÃ HẢI LẠNG"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ HẢI LẠNG"
+  - name: "ỦY BAN NHÂN DÂN XÃ LƯƠNG MINH"
+    aliases:
+      - "UBND XÃ LƯƠNG MINH"
+      - "ỦY BAN NHÂN DÂN XÃ LƯƠNG MINH"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ LƯƠNG MINH"
+    aliases:
+      - "HĐND XÃ LƯƠNG MINH"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ LƯƠNG MINH"
+  - name: "ỦY BAN NHÂN DÂN XÃ KỲ THƯỢNG"
+    aliases:
+      - "UBND XÃ KỲ THƯỢNG"
+      - "ỦY BAN NHÂN DÂN XÃ KỲ THƯỢNG"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ KỲ THƯỢNG"
+    aliases:
+      - "HĐND XÃ KỲ THƯỢNG"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ KỲ THƯỢNG"
+  - name: "ỦY BAN NHÂN DÂN XÃ BA CHẼ"
+    aliases:
+      - "UBND XÃ BA CHẼ"
+      - "ỦY BAN NHÂN DÂN XÃ BA CHẼ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ BA CHẼ"
+    aliases:
+      - "HĐND XÃ BA CHẼ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ BA CHẼ"
+  - name: "ỦY BAN NHÂN DÂN XÃ QUẢNG TÂN"
+    aliases:
+      - "UBND XÃ QUẢNG TÂN"
+      - "ỦY BAN NHÂN DÂN XÃ QUẢNG TÂN"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG TÂN"
+    aliases:
+      - "HĐND XÃ QUẢNG TÂN"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG TÂN"
+  - name: "ỦY BAN NHÂN DÂN XÃ ĐẦM HÀ"
+    aliases:
+      - "UBND XÃ ĐẦM HÀ"
+      - "ỦY BAN NHÂN DÂN XÃ ĐẦM HÀ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ ĐẦM HÀ"
+    aliases:
+      - "HĐND XÃ ĐẦM HÀ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ ĐẦM HÀ"
+  - name: "ỦY BAN NHÂN DÂN XÃ QUẢNG HÀ"
+    aliases:
+      - "UBND XÃ QUẢNG HÀ"
+      - "ỦY BAN NHÂN DÂN XÃ QUẢNG HÀ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG HÀ"
+    aliases:
+      - "HĐND XÃ QUẢNG HÀ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG HÀ"
+  - name: "ỦY BAN NHÂN DÂN XÃ ĐƯỜNG HOA"
+    aliases:
+      - "UBND XÃ ĐƯỜNG HOA"
+      - "ỦY BAN NHÂN DÂN XÃ ĐƯỜNG HOA"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ ĐƯỜNG HOA"
+    aliases:
+      - "HĐND XÃ ĐƯỜNG HOA"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ ĐƯỜNG HOA"
+  - name: "ỦY BAN NHÂN DÂN XÃ QUẢNG ĐỨC"
+    aliases:
+      - "UBND XÃ QUẢNG ĐỨC"
+      - "ỦY BAN NHÂN DÂN XÃ QUẢNG ĐỨC"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG ĐỨC"
+    aliases:
+      - "HĐND XÃ QUẢNG ĐỨC"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ QUẢNG ĐỨC"
+  - name: "ỦY BAN NHÂN DÂN XÃ HOÀNH MÔ"
+    aliases:
+      - "UBND XÃ HOÀNH MÔ"
+      - "ỦY BAN NHÂN DÂN XÃ HOÀNH MÔ"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ HOÀNH MÔ"
+    aliases:
+      - "HĐND XÃ HOÀNH MÔ"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ HOÀNH MÔ"
+  - name: "ỦY BAN NHÂN DÂN XÃ LỤC HỒN"
+    aliases:
+      - "UBND XÃ LỤC HỒN"
+      - "ỦY BAN NHÂN DÂN XÃ LỤC HỒN"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ LỤC HỒN"
+    aliases:
+      - "HĐND XÃ LỤC HỒN"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ LỤC HỒN"
+  - name: "ỦY BAN NHÂN DÂN XÃ BÌNH LIÊU"
+    aliases:
+      - "UBND XÃ BÌNH LIÊU"
+      - "ỦY BAN NHÂN DÂN XÃ BÌNH LIÊU"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ BÌNH LIÊU"
+    aliases:
+      - "HĐND XÃ BÌNH LIÊU"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ BÌNH LIÊU"
+  - name: "ỦY BAN NHÂN DÂN XÃ HẢI SƠN"
+    aliases:
+      - "UBND XÃ HẢI SƠN"
+      - "ỦY BAN NHÂN DÂN XÃ HẢI SƠN"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ HẢI SƠN"
+    aliases:
+      - "HĐND XÃ HẢI SƠN"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ HẢI SƠN"
+  - name: "ỦY BAN NHÂN DÂN XÃ HẢI NINH"
+    aliases:
+      - "UBND XÃ HẢI NINH"
+      - "ỦY BAN NHÂN DÂN XÃ HẢI NINH"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ HẢI NINH"
+    aliases:
+      - "HĐND XÃ HẢI NINH"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ HẢI NINH"
+  - name: "ỦY BAN NHÂN DÂN XÃ VĨNH THỰC"
+    aliases:
+      - "UBND XÃ VĨNH THỰC"
+      - "ỦY BAN NHÂN DÂN XÃ VĨNH THỰC"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ VĨNH THỰC"
+    aliases:
+      - "HĐND XÃ VĨNH THỰC"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ VĨNH THỰC"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "UBND PHƯỜNG MÓNG CÁI 1"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 1"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "HĐND PHƯỜNG MÓNG CÁI 1"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 1"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "UBND PHƯỜNG MÓNG CÁI 2"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 2"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "HĐND PHƯỜNG MÓNG CÁI 2"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 2"
+  - name: "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "UBND PHƯỜNG MÓNG CÁI 3"
+      - "ỦY BAN NHÂN DÂN PHƯỜNG MÓNG CÁI 3"
+  - name: "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "HĐND PHƯỜNG MÓNG CÁI 3"
+      - "HỘI ĐỒNG NHÂN DÂN PHƯỜNG MÓNG CÁI 3"
+  - name: "ỦY BAN NHÂN DÂN ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "UBND ĐẶC KHU VÂN ĐỒN"
+      - "ỦY BAN NHÂN DÂN ĐẶC KHU VÂN ĐỒN"
+  - name: "HỘI ĐỒNG NHÂN DÂN ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "HĐND ĐẶC KHU VÂN ĐỒN"
+      - "HỘI ĐỒNG NHÂN DÂN ĐẶC KHU VÂN ĐỒN"
+  - name: "ỦY BAN NHÂN DÂN ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "UBND ĐẶC KHU CÔ TÔ"
+      - "ỦY BAN NHÂN DÂN ĐẶC KHU CÔ TÔ"
+  - name: "HỘI ĐỒNG NHÂN DÂN ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "HĐND ĐẶC KHU CÔ TÔ"
+      - "HỘI ĐỒNG NHÂN DÂN ĐẶC KHU CÔ TÔ"
+  - name: "ỦY BAN NHÂN DÂN XÃ CÁI CHIÊN"
+    aliases:
+      - "UBND XÃ CÁI CHIÊN"
+      - "ỦY BAN NHÂN DÂN XÃ CÁI CHIÊN"
+  - name: "HỘI ĐỒNG NHÂN DÂN XÃ CÁI CHIÊN"
+    aliases:
+      - "HĐND XÃ CÁI CHIÊN"
+      - "HỘI ĐỒNG NHÂN DÂN XÃ CÁI CHIÊN"
+
+# Bổ sung theo mô hình cơ quan cấp xã; chi tiết nguồn xem CATALOG_RESEARCH_2026-12.md
+  - name: "ĐẢNG ỦY PHƯỜNG AN SINH"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG AN SINH"
+      - "ĐU PHƯỜNG AN SINH"
+      - "ĐẢNG BỘ PHƯỜNG AN SINH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG AN SINH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG AN SINH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG AN SINH"
+      - "ỦY BAN MTTQVN PHƯỜNG AN SINH"
+      - "UBMTTQ VIỆT NAM PHƯỜNG AN SINH"
+      - "UBMTTQVN PHƯỜNG AN SINH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG AN SINH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG AN SINH"
+
+  - name: "CÔNG AN PHƯỜNG AN SINH"
+    aliases:
+      - "CA PHƯỜNG AN SINH"
+      - "CÔNG AN CẤP XÃ PHƯỜNG AN SINH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG AN SINH"
+    aliases:
+      - "BAN CHQS PHƯỜNG AN SINH"
+      - "BCHQS PHƯỜNG AN SINH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG AN SINH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG AN SINH"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG AN SINH"
+      - "VP HĐND VÀ UBND PHƯỜNG AN SINH"
+      - "VP HĐND&UBND PHƯỜNG AN SINH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG AN SINH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG AN SINH"
+      - "PHÒNG VH-XH PHƯỜNG AN SINH"
+      - "PHÒNG VHXH PHƯỜNG AN SINH"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG AN SINH"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG AN SINH"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG AN SINH"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG AN SINH"
+      - "PHÒNG KTHTĐT PHƯỜNG AN SINH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG AN SINH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG AN SINH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG AN SINH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG AN SINH"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG AN SINH"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG AN SINH"
+      - "TTCƯDVSNC PHƯỜNG AN SINH"
+      - "TTCUDVSNC PHƯỜNG AN SINH"
+      - "TT CƯDVSNC PHƯỜNG AN SINH"
+      - "TT CUDVSNC PHƯỜNG AN SINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG AN SINH"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG AN SINH"
+      - "TTPVHCC PHƯỜNG AN SINH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG AN SINH"
+
+  - name: "ĐẢNG ỦY PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG ĐÔNG TRIỀU"
+      - "ĐU PHƯỜNG ĐÔNG TRIỀU"
+      - "ĐẢNG BỘ PHƯỜNG ĐÔNG TRIỀU"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG ĐÔNG TRIỀU"
+      - "ỦY BAN MTTQVN PHƯỜNG ĐÔNG TRIỀU"
+      - "UBMTTQ VIỆT NAM PHƯỜNG ĐÔNG TRIỀU"
+      - "UBMTTQVN PHƯỜNG ĐÔNG TRIỀU"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG ĐÔNG TRIỀU"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "CÔNG AN PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "CA PHƯỜNG ĐÔNG TRIỀU"
+      - "CÔNG AN CẤP XÃ PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "BAN CHQS PHƯỜNG ĐÔNG TRIỀU"
+      - "BCHQS PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG ĐÔNG TRIỀU"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG ĐÔNG TRIỀU"
+      - "VP HĐND VÀ UBND PHƯỜNG ĐÔNG TRIỀU"
+      - "VP HĐND&UBND PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG ĐÔNG TRIỀU"
+      - "PHÒNG VH-XH PHƯỜNG ĐÔNG TRIỀU"
+      - "PHÒNG VHXH PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG TRIỀU"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG TRIỀU"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG ĐÔNG TRIỀU"
+      - "PHÒNG KTHTĐT PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG ĐÔNG TRIỀU"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG ĐÔNG TRIỀU"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG TRIỀU"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG ĐÔNG TRIỀU"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG ĐÔNG TRIỀU"
+      - "TTCƯDVSNC PHƯỜNG ĐÔNG TRIỀU"
+      - "TTCUDVSNC PHƯỜNG ĐÔNG TRIỀU"
+      - "TT CƯDVSNC PHƯỜNG ĐÔNG TRIỀU"
+      - "TT CUDVSNC PHƯỜNG ĐÔNG TRIỀU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG ĐÔNG TRIỀU"
+      - "TTPVHCC PHƯỜNG ĐÔNG TRIỀU"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "ĐẢNG ỦY PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG BÌNH KHÊ"
+      - "ĐU PHƯỜNG BÌNH KHÊ"
+      - "ĐẢNG BỘ PHƯỜNG BÌNH KHÊ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG BÌNH KHÊ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG BÌNH KHÊ"
+      - "ỦY BAN MTTQVN PHƯỜNG BÌNH KHÊ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG BÌNH KHÊ"
+      - "UBMTTQVN PHƯỜNG BÌNH KHÊ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG BÌNH KHÊ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG BÌNH KHÊ"
+
+  - name: "CÔNG AN PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "CA PHƯỜNG BÌNH KHÊ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG BÌNH KHÊ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "BAN CHQS PHƯỜNG BÌNH KHÊ"
+      - "BCHQS PHƯỜNG BÌNH KHÊ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG BÌNH KHÊ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG BÌNH KHÊ"
+      - "VP HĐND VÀ UBND PHƯỜNG BÌNH KHÊ"
+      - "VP HĐND&UBND PHƯỜNG BÌNH KHÊ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG BÌNH KHÊ"
+      - "PHÒNG VH-XH PHƯỜNG BÌNH KHÊ"
+      - "PHÒNG VHXH PHƯỜNG BÌNH KHÊ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÌNH KHÊ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÌNH KHÊ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG BÌNH KHÊ"
+      - "PHÒNG KTHTĐT PHƯỜNG BÌNH KHÊ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG BÌNH KHÊ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG BÌNH KHÊ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG BÌNH KHÊ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG BÌNH KHÊ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG BÌNH KHÊ"
+      - "TTCƯDVSNC PHƯỜNG BÌNH KHÊ"
+      - "TTCUDVSNC PHƯỜNG BÌNH KHÊ"
+      - "TT CƯDVSNC PHƯỜNG BÌNH KHÊ"
+      - "TT CUDVSNC PHƯỜNG BÌNH KHÊ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG BÌNH KHÊ"
+      - "TTPVHCC PHƯỜNG BÌNH KHÊ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG BÌNH KHÊ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG MẠO KHÊ"
+      - "ĐU PHƯỜNG MẠO KHÊ"
+      - "ĐẢNG BỘ PHƯỜNG MẠO KHÊ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG MẠO KHÊ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG MẠO KHÊ"
+      - "ỦY BAN MTTQVN PHƯỜNG MẠO KHÊ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG MẠO KHÊ"
+      - "UBMTTQVN PHƯỜNG MẠO KHÊ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MẠO KHÊ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG MẠO KHÊ"
+
+  - name: "CÔNG AN PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "CA PHƯỜNG MẠO KHÊ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG MẠO KHÊ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "BAN CHQS PHƯỜNG MẠO KHÊ"
+      - "BCHQS PHƯỜNG MẠO KHÊ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG MẠO KHÊ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG MẠO KHÊ"
+      - "VP HĐND VÀ UBND PHƯỜNG MẠO KHÊ"
+      - "VP HĐND&UBND PHƯỜNG MẠO KHÊ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG MẠO KHÊ"
+      - "PHÒNG VH-XH PHƯỜNG MẠO KHÊ"
+      - "PHÒNG VHXH PHƯỜNG MẠO KHÊ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MẠO KHÊ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MẠO KHÊ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG MẠO KHÊ"
+      - "PHÒNG KTHTĐT PHƯỜNG MẠO KHÊ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG MẠO KHÊ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG MẠO KHÊ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG MẠO KHÊ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG MẠO KHÊ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG MẠO KHÊ"
+      - "TTCƯDVSNC PHƯỜNG MẠO KHÊ"
+      - "TTCUDVSNC PHƯỜNG MẠO KHÊ"
+      - "TT CƯDVSNC PHƯỜNG MẠO KHÊ"
+      - "TT CUDVSNC PHƯỜNG MẠO KHÊ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG MẠO KHÊ"
+      - "TTPVHCC PHƯỜNG MẠO KHÊ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG MẠO KHÊ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HOÀNG QUẾ"
+      - "ĐU PHƯỜNG HOÀNG QUẾ"
+      - "ĐẢNG BỘ PHƯỜNG HOÀNG QUẾ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HOÀNG QUẾ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HOÀNG QUẾ"
+      - "ỦY BAN MTTQVN PHƯỜNG HOÀNG QUẾ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HOÀNG QUẾ"
+      - "UBMTTQVN PHƯỜNG HOÀNG QUẾ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HOÀNG QUẾ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HOÀNG QUẾ"
+
+  - name: "CÔNG AN PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "CA PHƯỜNG HOÀNG QUẾ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HOÀNG QUẾ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "BAN CHQS PHƯỜNG HOÀNG QUẾ"
+      - "BCHQS PHƯỜNG HOÀNG QUẾ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HOÀNG QUẾ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HOÀNG QUẾ"
+      - "VP HĐND VÀ UBND PHƯỜNG HOÀNG QUẾ"
+      - "VP HĐND&UBND PHƯỜNG HOÀNG QUẾ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HOÀNG QUẾ"
+      - "PHÒNG VH-XH PHƯỜNG HOÀNG QUẾ"
+      - "PHÒNG VHXH PHƯỜNG HOÀNG QUẾ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNG QUẾ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNG QUẾ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HOÀNG QUẾ"
+      - "PHÒNG KTHTĐT PHƯỜNG HOÀNG QUẾ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HOÀNG QUẾ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HOÀNG QUẾ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HOÀNG QUẾ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HOÀNG QUẾ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HOÀNG QUẾ"
+      - "TTCƯDVSNC PHƯỜNG HOÀNG QUẾ"
+      - "TTCUDVSNC PHƯỜNG HOÀNG QUẾ"
+      - "TT CƯDVSNC PHƯỜNG HOÀNG QUẾ"
+      - "TT CUDVSNC PHƯỜNG HOÀNG QUẾ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HOÀNG QUẾ"
+      - "TTPVHCC PHƯỜNG HOÀNG QUẾ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HOÀNG QUẾ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG YÊN TỬ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG YÊN TỬ"
+      - "ĐU PHƯỜNG YÊN TỬ"
+      - "ĐẢNG BỘ PHƯỜNG YÊN TỬ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG YÊN TỬ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG YÊN TỬ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG YÊN TỬ"
+      - "ỦY BAN MTTQVN PHƯỜNG YÊN TỬ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG YÊN TỬ"
+      - "UBMTTQVN PHƯỜNG YÊN TỬ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG YÊN TỬ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG YÊN TỬ"
+
+  - name: "CÔNG AN PHƯỜNG YÊN TỬ"
+    aliases:
+      - "CA PHƯỜNG YÊN TỬ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG YÊN TỬ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG YÊN TỬ"
+    aliases:
+      - "BAN CHQS PHƯỜNG YÊN TỬ"
+      - "BCHQS PHƯỜNG YÊN TỬ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG YÊN TỬ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG YÊN TỬ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG YÊN TỬ"
+      - "VP HĐND VÀ UBND PHƯỜNG YÊN TỬ"
+      - "VP HĐND&UBND PHƯỜNG YÊN TỬ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG YÊN TỬ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG YÊN TỬ"
+      - "PHÒNG VH-XH PHƯỜNG YÊN TỬ"
+      - "PHÒNG VHXH PHƯỜNG YÊN TỬ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG YÊN TỬ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG YÊN TỬ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG YÊN TỬ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG YÊN TỬ"
+      - "PHÒNG KTHTĐT PHƯỜNG YÊN TỬ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG YÊN TỬ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG YÊN TỬ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG YÊN TỬ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG YÊN TỬ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG YÊN TỬ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG YÊN TỬ"
+      - "TTCƯDVSNC PHƯỜNG YÊN TỬ"
+      - "TTCUDVSNC PHƯỜNG YÊN TỬ"
+      - "TT CƯDVSNC PHƯỜNG YÊN TỬ"
+      - "TT CUDVSNC PHƯỜNG YÊN TỬ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG YÊN TỬ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG YÊN TỬ"
+      - "TTPVHCC PHƯỜNG YÊN TỬ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG YÊN TỬ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG VÀNG DANH"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG VÀNG DANH"
+      - "ĐU PHƯỜNG VÀNG DANH"
+      - "ĐẢNG BỘ PHƯỜNG VÀNG DANH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG VÀNG DANH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG VÀNG DANH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG VÀNG DANH"
+      - "ỦY BAN MTTQVN PHƯỜNG VÀNG DANH"
+      - "UBMTTQ VIỆT NAM PHƯỜNG VÀNG DANH"
+      - "UBMTTQVN PHƯỜNG VÀNG DANH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG VÀNG DANH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG VÀNG DANH"
+
+  - name: "CÔNG AN PHƯỜNG VÀNG DANH"
+    aliases:
+      - "CA PHƯỜNG VÀNG DANH"
+      - "CÔNG AN CẤP XÃ PHƯỜNG VÀNG DANH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG VÀNG DANH"
+    aliases:
+      - "BAN CHQS PHƯỜNG VÀNG DANH"
+      - "BCHQS PHƯỜNG VÀNG DANH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG VÀNG DANH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG VÀNG DANH"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG VÀNG DANH"
+      - "VP HĐND VÀ UBND PHƯỜNG VÀNG DANH"
+      - "VP HĐND&UBND PHƯỜNG VÀNG DANH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG VÀNG DANH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG VÀNG DANH"
+      - "PHÒNG VH-XH PHƯỜNG VÀNG DANH"
+      - "PHÒNG VHXH PHƯỜNG VÀNG DANH"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VÀNG DANH"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VÀNG DANH"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VÀNG DANH"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG VÀNG DANH"
+      - "PHÒNG KTHTĐT PHƯỜNG VÀNG DANH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG VÀNG DANH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG VÀNG DANH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG VÀNG DANH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG VÀNG DANH"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG VÀNG DANH"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG VÀNG DANH"
+      - "TTCƯDVSNC PHƯỜNG VÀNG DANH"
+      - "TTCUDVSNC PHƯỜNG VÀNG DANH"
+      - "TT CƯDVSNC PHƯỜNG VÀNG DANH"
+      - "TT CUDVSNC PHƯỜNG VÀNG DANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG VÀNG DANH"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG VÀNG DANH"
+      - "TTPVHCC PHƯỜNG VÀNG DANH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG VÀNG DANH"
+
+  - name: "ĐẢNG ỦY PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG UÔNG BÍ"
+      - "ĐU PHƯỜNG UÔNG BÍ"
+      - "ĐẢNG BỘ PHƯỜNG UÔNG BÍ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG UÔNG BÍ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG UÔNG BÍ"
+      - "ỦY BAN MTTQVN PHƯỜNG UÔNG BÍ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG UÔNG BÍ"
+      - "UBMTTQVN PHƯỜNG UÔNG BÍ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG UÔNG BÍ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG UÔNG BÍ"
+
+  - name: "CÔNG AN PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "CA PHƯỜNG UÔNG BÍ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG UÔNG BÍ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "BAN CHQS PHƯỜNG UÔNG BÍ"
+      - "BCHQS PHƯỜNG UÔNG BÍ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG UÔNG BÍ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG UÔNG BÍ"
+      - "VP HĐND VÀ UBND PHƯỜNG UÔNG BÍ"
+      - "VP HĐND&UBND PHƯỜNG UÔNG BÍ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG UÔNG BÍ"
+      - "PHÒNG VH-XH PHƯỜNG UÔNG BÍ"
+      - "PHÒNG VHXH PHƯỜNG UÔNG BÍ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG UÔNG BÍ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG UÔNG BÍ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG UÔNG BÍ"
+      - "PHÒNG KTHTĐT PHƯỜNG UÔNG BÍ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG UÔNG BÍ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG UÔNG BÍ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG UÔNG BÍ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG UÔNG BÍ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG UÔNG BÍ"
+      - "TTCƯDVSNC PHƯỜNG UÔNG BÍ"
+      - "TTCUDVSNC PHƯỜNG UÔNG BÍ"
+      - "TT CƯDVSNC PHƯỜNG UÔNG BÍ"
+      - "TT CUDVSNC PHƯỜNG UÔNG BÍ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG UÔNG BÍ"
+      - "TTPVHCC PHƯỜNG UÔNG BÍ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG UÔNG BÍ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG ĐÔNG MAI"
+      - "ĐU PHƯỜNG ĐÔNG MAI"
+      - "ĐẢNG BỘ PHƯỜNG ĐÔNG MAI"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG ĐÔNG MAI"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG ĐÔNG MAI"
+      - "ỦY BAN MTTQVN PHƯỜNG ĐÔNG MAI"
+      - "UBMTTQ VIỆT NAM PHƯỜNG ĐÔNG MAI"
+      - "UBMTTQVN PHƯỜNG ĐÔNG MAI"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG ĐÔNG MAI"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG ĐÔNG MAI"
+
+  - name: "CÔNG AN PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "CA PHƯỜNG ĐÔNG MAI"
+      - "CÔNG AN CẤP XÃ PHƯỜNG ĐÔNG MAI"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "BAN CHQS PHƯỜNG ĐÔNG MAI"
+      - "BCHQS PHƯỜNG ĐÔNG MAI"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG ĐÔNG MAI"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG ĐÔNG MAI"
+      - "VP HĐND VÀ UBND PHƯỜNG ĐÔNG MAI"
+      - "VP HĐND&UBND PHƯỜNG ĐÔNG MAI"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG ĐÔNG MAI"
+      - "PHÒNG VH-XH PHƯỜNG ĐÔNG MAI"
+      - "PHÒNG VHXH PHƯỜNG ĐÔNG MAI"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG MAI"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG ĐÔNG MAI"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG ĐÔNG MAI"
+      - "PHÒNG KTHTĐT PHƯỜNG ĐÔNG MAI"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG ĐÔNG MAI"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG ĐÔNG MAI"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG MAI"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG ĐÔNG MAI"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG ĐÔNG MAI"
+      - "TTCƯDVSNC PHƯỜNG ĐÔNG MAI"
+      - "TTCUDVSNC PHƯỜNG ĐÔNG MAI"
+      - "TT CƯDVSNC PHƯỜNG ĐÔNG MAI"
+      - "TT CUDVSNC PHƯỜNG ĐÔNG MAI"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG ĐÔNG MAI"
+      - "TTPVHCC PHƯỜNG ĐÔNG MAI"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG ĐÔNG MAI"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HIỆP HÒA"
+      - "ĐU PHƯỜNG HIỆP HÒA"
+      - "ĐẢNG BỘ PHƯỜNG HIỆP HÒA"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HIỆP HÒA"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HIỆP HÒA"
+      - "ỦY BAN MTTQVN PHƯỜNG HIỆP HÒA"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HIỆP HÒA"
+      - "UBMTTQVN PHƯỜNG HIỆP HÒA"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HIỆP HÒA"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HIỆP HÒA"
+
+  - name: "CÔNG AN PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "CA PHƯỜNG HIỆP HÒA"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HIỆP HÒA"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "BAN CHQS PHƯỜNG HIỆP HÒA"
+      - "BCHQS PHƯỜNG HIỆP HÒA"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HIỆP HÒA"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HIỆP HÒA"
+      - "VP HĐND VÀ UBND PHƯỜNG HIỆP HÒA"
+      - "VP HĐND&UBND PHƯỜNG HIỆP HÒA"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HIỆP HÒA"
+      - "PHÒNG VH-XH PHƯỜNG HIỆP HÒA"
+      - "PHÒNG VHXH PHƯỜNG HIỆP HÒA"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HIỆP HÒA"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HIỆP HÒA"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HIỆP HÒA"
+      - "PHÒNG KTHTĐT PHƯỜNG HIỆP HÒA"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HIỆP HÒA"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HIỆP HÒA"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HIỆP HÒA"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HIỆP HÒA"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HIỆP HÒA"
+      - "TTCƯDVSNC PHƯỜNG HIỆP HÒA"
+      - "TTCUDVSNC PHƯỜNG HIỆP HÒA"
+      - "TT CƯDVSNC PHƯỜNG HIỆP HÒA"
+      - "TT CUDVSNC PHƯỜNG HIỆP HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HIỆP HÒA"
+      - "TTPVHCC PHƯỜNG HIỆP HÒA"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HIỆP HÒA"
+
+  - name: "ĐẢNG ỦY PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG QUẢNG YÊN"
+      - "ĐU PHƯỜNG QUẢNG YÊN"
+      - "ĐẢNG BỘ PHƯỜNG QUẢNG YÊN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG QUẢNG YÊN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG QUẢNG YÊN"
+      - "ỦY BAN MTTQVN PHƯỜNG QUẢNG YÊN"
+      - "UBMTTQ VIỆT NAM PHƯỜNG QUẢNG YÊN"
+      - "UBMTTQVN PHƯỜNG QUẢNG YÊN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG QUẢNG YÊN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG QUẢNG YÊN"
+
+  - name: "CÔNG AN PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "CA PHƯỜNG QUẢNG YÊN"
+      - "CÔNG AN CẤP XÃ PHƯỜNG QUẢNG YÊN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "BAN CHQS PHƯỜNG QUẢNG YÊN"
+      - "BCHQS PHƯỜNG QUẢNG YÊN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG QUẢNG YÊN"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG QUẢNG YÊN"
+      - "VP HĐND VÀ UBND PHƯỜNG QUẢNG YÊN"
+      - "VP HĐND&UBND PHƯỜNG QUẢNG YÊN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG QUẢNG YÊN"
+      - "PHÒNG VH-XH PHƯỜNG QUẢNG YÊN"
+      - "PHÒNG VHXH PHƯỜNG QUẢNG YÊN"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUẢNG YÊN"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUẢNG YÊN"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG QUẢNG YÊN"
+      - "PHÒNG KTHTĐT PHƯỜNG QUẢNG YÊN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG QUẢNG YÊN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG QUẢNG YÊN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG QUẢNG YÊN"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG QUẢNG YÊN"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG QUẢNG YÊN"
+      - "TTCƯDVSNC PHƯỜNG QUẢNG YÊN"
+      - "TTCUDVSNC PHƯỜNG QUẢNG YÊN"
+      - "TT CƯDVSNC PHƯỜNG QUẢNG YÊN"
+      - "TT CUDVSNC PHƯỜNG QUẢNG YÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG QUẢNG YÊN"
+      - "TTPVHCC PHƯỜNG QUẢNG YÊN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG QUẢNG YÊN"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HÀ AN"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HÀ AN"
+      - "ĐU PHƯỜNG HÀ AN"
+      - "ĐẢNG BỘ PHƯỜNG HÀ AN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HÀ AN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ AN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ AN"
+      - "ỦY BAN MTTQVN PHƯỜNG HÀ AN"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HÀ AN"
+      - "UBMTTQVN PHƯỜNG HÀ AN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ AN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ AN"
+
+  - name: "CÔNG AN PHƯỜNG HÀ AN"
+    aliases:
+      - "CA PHƯỜNG HÀ AN"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HÀ AN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HÀ AN"
+    aliases:
+      - "BAN CHQS PHƯỜNG HÀ AN"
+      - "BCHQS PHƯỜNG HÀ AN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HÀ AN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HÀ AN"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HÀ AN"
+      - "VP HĐND VÀ UBND PHƯỜNG HÀ AN"
+      - "VP HĐND&UBND PHƯỜNG HÀ AN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HÀ AN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HÀ AN"
+      - "PHÒNG VH-XH PHƯỜNG HÀ AN"
+      - "PHÒNG VHXH PHƯỜNG HÀ AN"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ AN"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ AN"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ AN"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HÀ AN"
+      - "PHÒNG KTHTĐT PHƯỜNG HÀ AN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ AN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HÀ AN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HÀ AN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HÀ AN"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HÀ AN"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HÀ AN"
+      - "TTCƯDVSNC PHƯỜNG HÀ AN"
+      - "TTCUDVSNC PHƯỜNG HÀ AN"
+      - "TT CƯDVSNC PHƯỜNG HÀ AN"
+      - "TT CUDVSNC PHƯỜNG HÀ AN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HÀ AN"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HÀ AN"
+      - "TTPVHCC PHƯỜNG HÀ AN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HÀ AN"
+
+  - name: "ĐẢNG ỦY PHƯỜNG PHONG CỐC"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG PHONG CỐC"
+      - "ĐU PHƯỜNG PHONG CỐC"
+      - "ĐẢNG BỘ PHƯỜNG PHONG CỐC"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG PHONG CỐC"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG PHONG CỐC"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG PHONG CỐC"
+      - "ỦY BAN MTTQVN PHƯỜNG PHONG CỐC"
+      - "UBMTTQ VIỆT NAM PHƯỜNG PHONG CỐC"
+      - "UBMTTQVN PHƯỜNG PHONG CỐC"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG PHONG CỐC"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG PHONG CỐC"
+
+  - name: "CÔNG AN PHƯỜNG PHONG CỐC"
+    aliases:
+      - "CA PHƯỜNG PHONG CỐC"
+      - "CÔNG AN CẤP XÃ PHƯỜNG PHONG CỐC"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG PHONG CỐC"
+    aliases:
+      - "BAN CHQS PHƯỜNG PHONG CỐC"
+      - "BCHQS PHƯỜNG PHONG CỐC"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG PHONG CỐC"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG PHONG CỐC"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG PHONG CỐC"
+      - "VP HĐND VÀ UBND PHƯỜNG PHONG CỐC"
+      - "VP HĐND&UBND PHƯỜNG PHONG CỐC"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG PHONG CỐC"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG PHONG CỐC"
+      - "PHÒNG VH-XH PHƯỜNG PHONG CỐC"
+      - "PHÒNG VHXH PHƯỜNG PHONG CỐC"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG PHONG CỐC"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG PHONG CỐC"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG PHONG CỐC"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG PHONG CỐC"
+      - "PHÒNG KTHTĐT PHƯỜNG PHONG CỐC"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG PHONG CỐC"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG PHONG CỐC"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG PHONG CỐC"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG PHONG CỐC"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG PHONG CỐC"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG PHONG CỐC"
+      - "TTCƯDVSNC PHƯỜNG PHONG CỐC"
+      - "TTCUDVSNC PHƯỜNG PHONG CỐC"
+      - "TT CƯDVSNC PHƯỜNG PHONG CỐC"
+      - "TT CUDVSNC PHƯỜNG PHONG CỐC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG PHONG CỐC"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG PHONG CỐC"
+      - "TTPVHCC PHƯỜNG PHONG CỐC"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG PHONG CỐC"
+
+  - name: "ĐẢNG ỦY PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG LIÊN HÒA"
+      - "ĐU PHƯỜNG LIÊN HÒA"
+      - "ĐẢNG BỘ PHƯỜNG LIÊN HÒA"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG LIÊN HÒA"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG LIÊN HÒA"
+      - "ỦY BAN MTTQVN PHƯỜNG LIÊN HÒA"
+      - "UBMTTQ VIỆT NAM PHƯỜNG LIÊN HÒA"
+      - "UBMTTQVN PHƯỜNG LIÊN HÒA"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG LIÊN HÒA"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG LIÊN HÒA"
+
+  - name: "CÔNG AN PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "CA PHƯỜNG LIÊN HÒA"
+      - "CÔNG AN CẤP XÃ PHƯỜNG LIÊN HÒA"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "BAN CHQS PHƯỜNG LIÊN HÒA"
+      - "BCHQS PHƯỜNG LIÊN HÒA"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG LIÊN HÒA"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG LIÊN HÒA"
+      - "VP HĐND VÀ UBND PHƯỜNG LIÊN HÒA"
+      - "VP HĐND&UBND PHƯỜNG LIÊN HÒA"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG LIÊN HÒA"
+      - "PHÒNG VH-XH PHƯỜNG LIÊN HÒA"
+      - "PHÒNG VHXH PHƯỜNG LIÊN HÒA"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG LIÊN HÒA"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG LIÊN HÒA"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG LIÊN HÒA"
+      - "PHÒNG KTHTĐT PHƯỜNG LIÊN HÒA"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG LIÊN HÒA"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG LIÊN HÒA"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG LIÊN HÒA"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG LIÊN HÒA"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG LIÊN HÒA"
+      - "TTCƯDVSNC PHƯỜNG LIÊN HÒA"
+      - "TTCUDVSNC PHƯỜNG LIÊN HÒA"
+      - "TT CƯDVSNC PHƯỜNG LIÊN HÒA"
+      - "TT CUDVSNC PHƯỜNG LIÊN HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG LIÊN HÒA"
+      - "TTPVHCC PHƯỜNG LIÊN HÒA"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG LIÊN HÒA"
+
+  - name: "ĐẢNG ỦY PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG TUẦN CHÂU"
+      - "ĐU PHƯỜNG TUẦN CHÂU"
+      - "ĐẢNG BỘ PHƯỜNG TUẦN CHÂU"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG TUẦN CHÂU"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG TUẦN CHÂU"
+      - "ỦY BAN MTTQVN PHƯỜNG TUẦN CHÂU"
+      - "UBMTTQ VIỆT NAM PHƯỜNG TUẦN CHÂU"
+      - "UBMTTQVN PHƯỜNG TUẦN CHÂU"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG TUẦN CHÂU"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG TUẦN CHÂU"
+
+  - name: "CÔNG AN PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "CA PHƯỜNG TUẦN CHÂU"
+      - "CÔNG AN CẤP XÃ PHƯỜNG TUẦN CHÂU"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "BAN CHQS PHƯỜNG TUẦN CHÂU"
+      - "BCHQS PHƯỜNG TUẦN CHÂU"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG TUẦN CHÂU"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG TUẦN CHÂU"
+      - "VP HĐND VÀ UBND PHƯỜNG TUẦN CHÂU"
+      - "VP HĐND&UBND PHƯỜNG TUẦN CHÂU"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG TUẦN CHÂU"
+      - "PHÒNG VH-XH PHƯỜNG TUẦN CHÂU"
+      - "PHÒNG VHXH PHƯỜNG TUẦN CHÂU"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG TUẦN CHÂU"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG TUẦN CHÂU"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG TUẦN CHÂU"
+      - "PHÒNG KTHTĐT PHƯỜNG TUẦN CHÂU"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG TUẦN CHÂU"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG TUẦN CHÂU"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG TUẦN CHÂU"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG TUẦN CHÂU"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG TUẦN CHÂU"
+      - "TTCƯDVSNC PHƯỜNG TUẦN CHÂU"
+      - "TTCUDVSNC PHƯỜNG TUẦN CHÂU"
+      - "TT CƯDVSNC PHƯỜNG TUẦN CHÂU"
+      - "TT CUDVSNC PHƯỜNG TUẦN CHÂU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG TUẦN CHÂU"
+      - "TTPVHCC PHƯỜNG TUẦN CHÂU"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG TUẦN CHÂU"
+
+  - name: "ĐẢNG ỦY PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG VIỆT HƯNG"
+      - "ĐU PHƯỜNG VIỆT HƯNG"
+      - "ĐẢNG BỘ PHƯỜNG VIỆT HƯNG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG VIỆT HƯNG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG VIỆT HƯNG"
+      - "ỦY BAN MTTQVN PHƯỜNG VIỆT HƯNG"
+      - "UBMTTQ VIỆT NAM PHƯỜNG VIỆT HƯNG"
+      - "UBMTTQVN PHƯỜNG VIỆT HƯNG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG VIỆT HƯNG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG VIỆT HƯNG"
+
+  - name: "CÔNG AN PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "CA PHƯỜNG VIỆT HƯNG"
+      - "CÔNG AN CẤP XÃ PHƯỜNG VIỆT HƯNG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "BAN CHQS PHƯỜNG VIỆT HƯNG"
+      - "BCHQS PHƯỜNG VIỆT HƯNG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG VIỆT HƯNG"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG VIỆT HƯNG"
+      - "VP HĐND VÀ UBND PHƯỜNG VIỆT HƯNG"
+      - "VP HĐND&UBND PHƯỜNG VIỆT HƯNG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG VIỆT HƯNG"
+      - "PHÒNG VH-XH PHƯỜNG VIỆT HƯNG"
+      - "PHÒNG VHXH PHƯỜNG VIỆT HƯNG"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VIỆT HƯNG"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG VIỆT HƯNG"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG VIỆT HƯNG"
+      - "PHÒNG KTHTĐT PHƯỜNG VIỆT HƯNG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG VIỆT HƯNG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG VIỆT HƯNG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG VIỆT HƯNG"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG VIỆT HƯNG"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG VIỆT HƯNG"
+      - "TTCƯDVSNC PHƯỜNG VIỆT HƯNG"
+      - "TTCUDVSNC PHƯỜNG VIỆT HƯNG"
+      - "TT CƯDVSNC PHƯỜNG VIỆT HƯNG"
+      - "TT CUDVSNC PHƯỜNG VIỆT HƯNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG VIỆT HƯNG"
+      - "TTPVHCC PHƯỜNG VIỆT HƯNG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG VIỆT HƯNG"
+
+  - name: "ĐẢNG ỦY PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG BÃI CHÁY"
+      - "ĐU PHƯỜNG BÃI CHÁY"
+      - "ĐẢNG BỘ PHƯỜNG BÃI CHÁY"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG BÃI CHÁY"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG BÃI CHÁY"
+      - "ỦY BAN MTTQVN PHƯỜNG BÃI CHÁY"
+      - "UBMTTQ VIỆT NAM PHƯỜNG BÃI CHÁY"
+      - "UBMTTQVN PHƯỜNG BÃI CHÁY"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG BÃI CHÁY"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG BÃI CHÁY"
+
+  - name: "CÔNG AN PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "CA PHƯỜNG BÃI CHÁY"
+      - "CÔNG AN CẤP XÃ PHƯỜNG BÃI CHÁY"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "BAN CHQS PHƯỜNG BÃI CHÁY"
+      - "BCHQS PHƯỜNG BÃI CHÁY"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG BÃI CHÁY"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG BÃI CHÁY"
+      - "VP HĐND VÀ UBND PHƯỜNG BÃI CHÁY"
+      - "VP HĐND&UBND PHƯỜNG BÃI CHÁY"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG BÃI CHÁY"
+      - "PHÒNG VH-XH PHƯỜNG BÃI CHÁY"
+      - "PHÒNG VHXH PHƯỜNG BÃI CHÁY"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÃI CHÁY"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG BÃI CHÁY"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG BÃI CHÁY"
+      - "PHÒNG KTHTĐT PHƯỜNG BÃI CHÁY"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG BÃI CHÁY"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG BÃI CHÁY"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG BÃI CHÁY"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG BÃI CHÁY"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG BÃI CHÁY"
+      - "TTCƯDVSNC PHƯỜNG BÃI CHÁY"
+      - "TTCUDVSNC PHƯỜNG BÃI CHÁY"
+      - "TT CƯDVSNC PHƯỜNG BÃI CHÁY"
+      - "TT CUDVSNC PHƯỜNG BÃI CHÁY"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG BÃI CHÁY"
+      - "TTPVHCC PHƯỜNG BÃI CHÁY"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG BÃI CHÁY"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HÀ TU"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HÀ TU"
+      - "ĐU PHƯỜNG HÀ TU"
+      - "ĐẢNG BỘ PHƯỜNG HÀ TU"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HÀ TU"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ TU"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ TU"
+      - "ỦY BAN MTTQVN PHƯỜNG HÀ TU"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HÀ TU"
+      - "UBMTTQVN PHƯỜNG HÀ TU"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ TU"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ TU"
+
+  - name: "CÔNG AN PHƯỜNG HÀ TU"
+    aliases:
+      - "CA PHƯỜNG HÀ TU"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HÀ TU"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HÀ TU"
+    aliases:
+      - "BAN CHQS PHƯỜNG HÀ TU"
+      - "BCHQS PHƯỜNG HÀ TU"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HÀ TU"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HÀ TU"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HÀ TU"
+      - "VP HĐND VÀ UBND PHƯỜNG HÀ TU"
+      - "VP HĐND&UBND PHƯỜNG HÀ TU"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HÀ TU"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HÀ TU"
+      - "PHÒNG VH-XH PHƯỜNG HÀ TU"
+      - "PHÒNG VHXH PHƯỜNG HÀ TU"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ TU"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ TU"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ TU"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HÀ TU"
+      - "PHÒNG KTHTĐT PHƯỜNG HÀ TU"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ TU"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HÀ TU"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HÀ TU"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HÀ TU"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HÀ TU"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HÀ TU"
+      - "TTCƯDVSNC PHƯỜNG HÀ TU"
+      - "TTCUDVSNC PHƯỜNG HÀ TU"
+      - "TT CƯDVSNC PHƯỜNG HÀ TU"
+      - "TT CUDVSNC PHƯỜNG HÀ TU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HÀ TU"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HÀ TU"
+      - "TTPVHCC PHƯỜNG HÀ TU"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HÀ TU"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HÀ LẦM"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HÀ LẦM"
+      - "ĐU PHƯỜNG HÀ LẦM"
+      - "ĐẢNG BỘ PHƯỜNG HÀ LẦM"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HÀ LẦM"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ LẦM"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ LẦM"
+      - "ỦY BAN MTTQVN PHƯỜNG HÀ LẦM"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HÀ LẦM"
+      - "UBMTTQVN PHƯỜNG HÀ LẦM"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HÀ LẦM"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HÀ LẦM"
+
+  - name: "CÔNG AN PHƯỜNG HÀ LẦM"
+    aliases:
+      - "CA PHƯỜNG HÀ LẦM"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HÀ LẦM"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HÀ LẦM"
+    aliases:
+      - "BAN CHQS PHƯỜNG HÀ LẦM"
+      - "BCHQS PHƯỜNG HÀ LẦM"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HÀ LẦM"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HÀ LẦM"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HÀ LẦM"
+      - "VP HĐND VÀ UBND PHƯỜNG HÀ LẦM"
+      - "VP HĐND&UBND PHƯỜNG HÀ LẦM"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HÀ LẦM"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HÀ LẦM"
+      - "PHÒNG VH-XH PHƯỜNG HÀ LẦM"
+      - "PHÒNG VHXH PHƯỜNG HÀ LẦM"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ LẦM"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ LẦM"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HÀ LẦM"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HÀ LẦM"
+      - "PHÒNG KTHTĐT PHƯỜNG HÀ LẦM"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ LẦM"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HÀ LẦM"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HÀ LẦM"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HÀ LẦM"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HÀ LẦM"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HÀ LẦM"
+      - "TTCƯDVSNC PHƯỜNG HÀ LẦM"
+      - "TTCUDVSNC PHƯỜNG HÀ LẦM"
+      - "TT CƯDVSNC PHƯỜNG HÀ LẦM"
+      - "TT CUDVSNC PHƯỜNG HÀ LẦM"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HÀ LẦM"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HÀ LẦM"
+      - "TTPVHCC PHƯỜNG HÀ LẦM"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HÀ LẦM"
+
+  - name: "ĐẢNG ỦY PHƯỜNG CAO XANH"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG CAO XANH"
+      - "ĐU PHƯỜNG CAO XANH"
+      - "ĐẢNG BỘ PHƯỜNG CAO XANH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG CAO XANH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CAO XANH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG CAO XANH"
+      - "ỦY BAN MTTQVN PHƯỜNG CAO XANH"
+      - "UBMTTQ VIỆT NAM PHƯỜNG CAO XANH"
+      - "UBMTTQVN PHƯỜNG CAO XANH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CAO XANH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG CAO XANH"
+
+  - name: "CÔNG AN PHƯỜNG CAO XANH"
+    aliases:
+      - "CA PHƯỜNG CAO XANH"
+      - "CÔNG AN CẤP XÃ PHƯỜNG CAO XANH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG CAO XANH"
+    aliases:
+      - "BAN CHQS PHƯỜNG CAO XANH"
+      - "BCHQS PHƯỜNG CAO XANH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG CAO XANH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG CAO XANH"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG CAO XANH"
+      - "VP HĐND VÀ UBND PHƯỜNG CAO XANH"
+      - "VP HĐND&UBND PHƯỜNG CAO XANH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG CAO XANH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG CAO XANH"
+      - "PHÒNG VH-XH PHƯỜNG CAO XANH"
+      - "PHÒNG VHXH PHƯỜNG CAO XANH"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CAO XANH"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CAO XANH"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CAO XANH"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG CAO XANH"
+      - "PHÒNG KTHTĐT PHƯỜNG CAO XANH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CAO XANH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG CAO XANH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG CAO XANH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG CAO XANH"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG CAO XANH"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG CAO XANH"
+      - "TTCƯDVSNC PHƯỜNG CAO XANH"
+      - "TTCUDVSNC PHƯỜNG CAO XANH"
+      - "TT CƯDVSNC PHƯỜNG CAO XANH"
+      - "TT CUDVSNC PHƯỜNG CAO XANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG CAO XANH"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG CAO XANH"
+      - "TTPVHCC PHƯỜNG CAO XANH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG CAO XANH"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HỒNG GAI"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HỒNG GAI"
+      - "ĐU PHƯỜNG HỒNG GAI"
+      - "ĐẢNG BỘ PHƯỜNG HỒNG GAI"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HỒNG GAI"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HỒNG GAI"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HỒNG GAI"
+      - "ỦY BAN MTTQVN PHƯỜNG HỒNG GAI"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HỒNG GAI"
+      - "UBMTTQVN PHƯỜNG HỒNG GAI"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HỒNG GAI"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HỒNG GAI"
+
+  - name: "CÔNG AN PHƯỜNG HỒNG GAI"
+    aliases:
+      - "CA PHƯỜNG HỒNG GAI"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HỒNG GAI"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HỒNG GAI"
+    aliases:
+      - "BAN CHQS PHƯỜNG HỒNG GAI"
+      - "BCHQS PHƯỜNG HỒNG GAI"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HỒNG GAI"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HỒNG GAI"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HỒNG GAI"
+      - "VP HĐND VÀ UBND PHƯỜNG HỒNG GAI"
+      - "VP HĐND&UBND PHƯỜNG HỒNG GAI"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HỒNG GAI"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HỒNG GAI"
+      - "PHÒNG VH-XH PHƯỜNG HỒNG GAI"
+      - "PHÒNG VHXH PHƯỜNG HỒNG GAI"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HỒNG GAI"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HỒNG GAI"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HỒNG GAI"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HỒNG GAI"
+      - "PHÒNG KTHTĐT PHƯỜNG HỒNG GAI"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HỒNG GAI"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HỒNG GAI"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HỒNG GAI"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HỒNG GAI"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HỒNG GAI"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HỒNG GAI"
+      - "TTCƯDVSNC PHƯỜNG HỒNG GAI"
+      - "TTCUDVSNC PHƯỜNG HỒNG GAI"
+      - "TT CƯDVSNC PHƯỜNG HỒNG GAI"
+      - "TT CUDVSNC PHƯỜNG HỒNG GAI"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HỒNG GAI"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HỒNG GAI"
+      - "TTPVHCC PHƯỜNG HỒNG GAI"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HỒNG GAI"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HẠ LONG"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HẠ LONG"
+      - "ĐU PHƯỜNG HẠ LONG"
+      - "ĐẢNG BỘ PHƯỜNG HẠ LONG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HẠ LONG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HẠ LONG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HẠ LONG"
+      - "ỦY BAN MTTQVN PHƯỜNG HẠ LONG"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HẠ LONG"
+      - "UBMTTQVN PHƯỜNG HẠ LONG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HẠ LONG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HẠ LONG"
+
+  - name: "CÔNG AN PHƯỜNG HẠ LONG"
+    aliases:
+      - "CA PHƯỜNG HẠ LONG"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HẠ LONG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HẠ LONG"
+    aliases:
+      - "BAN CHQS PHƯỜNG HẠ LONG"
+      - "BCHQS PHƯỜNG HẠ LONG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HẠ LONG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HẠ LONG"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HẠ LONG"
+      - "VP HĐND VÀ UBND PHƯỜNG HẠ LONG"
+      - "VP HĐND&UBND PHƯỜNG HẠ LONG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HẠ LONG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HẠ LONG"
+      - "PHÒNG VH-XH PHƯỜNG HẠ LONG"
+      - "PHÒNG VHXH PHƯỜNG HẠ LONG"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HẠ LONG"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HẠ LONG"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HẠ LONG"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HẠ LONG"
+      - "PHÒNG KTHTĐT PHƯỜNG HẠ LONG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HẠ LONG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HẠ LONG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HẠ LONG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HẠ LONG"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HẠ LONG"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HẠ LONG"
+      - "TTCƯDVSNC PHƯỜNG HẠ LONG"
+      - "TTCUDVSNC PHƯỜNG HẠ LONG"
+      - "TT CƯDVSNC PHƯỜNG HẠ LONG"
+      - "TT CUDVSNC PHƯỜNG HẠ LONG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HẠ LONG"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HẠ LONG"
+      - "TTPVHCC PHƯỜNG HẠ LONG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HẠ LONG"
+
+  - name: "ĐẢNG ỦY PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG HOÀNH BỒ"
+      - "ĐU PHƯỜNG HOÀNH BỒ"
+      - "ĐẢNG BỘ PHƯỜNG HOÀNH BỒ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG HOÀNH BỒ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG HOÀNH BỒ"
+      - "ỦY BAN MTTQVN PHƯỜNG HOÀNH BỒ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG HOÀNH BỒ"
+      - "UBMTTQVN PHƯỜNG HOÀNH BỒ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG HOÀNH BỒ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG HOÀNH BỒ"
+
+  - name: "CÔNG AN PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "CA PHƯỜNG HOÀNH BỒ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG HOÀNH BỒ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "BAN CHQS PHƯỜNG HOÀNH BỒ"
+      - "BCHQS PHƯỜNG HOÀNH BỒ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG HOÀNH BỒ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG HOÀNH BỒ"
+      - "VP HĐND VÀ UBND PHƯỜNG HOÀNH BỒ"
+      - "VP HĐND&UBND PHƯỜNG HOÀNH BỒ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG HOÀNH BỒ"
+      - "PHÒNG VH-XH PHƯỜNG HOÀNH BỒ"
+      - "PHÒNG VHXH PHƯỜNG HOÀNH BỒ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNH BỒ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG HOÀNH BỒ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG HOÀNH BỒ"
+      - "PHÒNG KTHTĐT PHƯỜNG HOÀNH BỒ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG HOÀNH BỒ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG HOÀNH BỒ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG HOÀNH BỒ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG HOÀNH BỒ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG HOÀNH BỒ"
+      - "TTCƯDVSNC PHƯỜNG HOÀNH BỒ"
+      - "TTCUDVSNC PHƯỜNG HOÀNH BỒ"
+      - "TT CƯDVSNC PHƯỜNG HOÀNH BỒ"
+      - "TT CUDVSNC PHƯỜNG HOÀNH BỒ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG HOÀNH BỒ"
+      - "TTPVHCC PHƯỜNG HOÀNH BỒ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG HOÀNH BỒ"
+
+  - name: "ĐẢNG ỦY XÃ QUẢNG LA"
+    aliases:
+      - "ĐẢNG UỶ XÃ QUẢNG LA"
+      - "ĐU XÃ QUẢNG LA"
+      - "ĐẢNG BỘ XÃ QUẢNG LA"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ QUẢNG LA"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG LA"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG LA"
+      - "ỦY BAN MTTQVN XÃ QUẢNG LA"
+      - "UBMTTQ VIỆT NAM XÃ QUẢNG LA"
+      - "UBMTTQVN XÃ QUẢNG LA"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG LA"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG LA"
+
+  - name: "CÔNG AN XÃ QUẢNG LA"
+    aliases:
+      - "CA XÃ QUẢNG LA"
+      - "CÔNG AN CẤP XÃ XÃ QUẢNG LA"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ QUẢNG LA"
+    aliases:
+      - "BAN CHQS XÃ QUẢNG LA"
+      - "BCHQS XÃ QUẢNG LA"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ QUẢNG LA"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ QUẢNG LA"
+      - "VĂN PHÒNG HĐND - UBND XÃ QUẢNG LA"
+      - "VP HĐND VÀ UBND XÃ QUẢNG LA"
+      - "VP HĐND&UBND XÃ QUẢNG LA"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ QUẢNG LA"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ QUẢNG LA"
+      - "PHÒNG VH-XH XÃ QUẢNG LA"
+      - "PHÒNG VHXH XÃ QUẢNG LA"
+
+  - name: "PHÒNG KINH TẾ XÃ QUẢNG LA"
+    aliases:
+      - "PHÒNG KT XÃ QUẢNG LA"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG LA"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ QUẢNG LA"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ QUẢNG LA"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ QUẢNG LA"
+      - "TRUNG TÂM CƯDVSNC XÃ QUẢNG LA"
+      - "TRUNG TÂM CUDVSNC XÃ QUẢNG LA"
+      - "TTCƯDVSNC XÃ QUẢNG LA"
+      - "TTCUDVSNC XÃ QUẢNG LA"
+      - "TT CƯDVSNC XÃ QUẢNG LA"
+      - "TT CUDVSNC XÃ QUẢNG LA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ QUẢNG LA"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ QUẢNG LA"
+      - "TTPVHCC XÃ QUẢNG LA"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ QUẢNG LA"
+
+  - name: "ĐẢNG ỦY XÃ THỐNG NHẤT"
+    aliases:
+      - "ĐẢNG UỶ XÃ THỐNG NHẤT"
+      - "ĐU XÃ THỐNG NHẤT"
+      - "ĐẢNG BỘ XÃ THỐNG NHẤT"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ THỐNG NHẤT"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ THỐNG NHẤT"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ THỐNG NHẤT"
+      - "ỦY BAN MTTQVN XÃ THỐNG NHẤT"
+      - "UBMTTQ VIỆT NAM XÃ THỐNG NHẤT"
+      - "UBMTTQVN XÃ THỐNG NHẤT"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ THỐNG NHẤT"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ THỐNG NHẤT"
+
+  - name: "CÔNG AN XÃ THỐNG NHẤT"
+    aliases:
+      - "CA XÃ THỐNG NHẤT"
+      - "CÔNG AN CẤP XÃ XÃ THỐNG NHẤT"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ THỐNG NHẤT"
+    aliases:
+      - "BAN CHQS XÃ THỐNG NHẤT"
+      - "BCHQS XÃ THỐNG NHẤT"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ THỐNG NHẤT"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ THỐNG NHẤT"
+      - "VĂN PHÒNG HĐND - UBND XÃ THỐNG NHẤT"
+      - "VP HĐND VÀ UBND XÃ THỐNG NHẤT"
+      - "VP HĐND&UBND XÃ THỐNG NHẤT"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ THỐNG NHẤT"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ THỐNG NHẤT"
+      - "PHÒNG VH-XH XÃ THỐNG NHẤT"
+      - "PHÒNG VHXH XÃ THỐNG NHẤT"
+
+  - name: "PHÒNG KINH TẾ XÃ THỐNG NHẤT"
+    aliases:
+      - "PHÒNG KT XÃ THỐNG NHẤT"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ THỐNG NHẤT"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ THỐNG NHẤT"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ THỐNG NHẤT"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ THỐNG NHẤT"
+      - "TRUNG TÂM CƯDVSNC XÃ THỐNG NHẤT"
+      - "TRUNG TÂM CUDVSNC XÃ THỐNG NHẤT"
+      - "TTCƯDVSNC XÃ THỐNG NHẤT"
+      - "TTCUDVSNC XÃ THỐNG NHẤT"
+      - "TT CƯDVSNC XÃ THỐNG NHẤT"
+      - "TT CUDVSNC XÃ THỐNG NHẤT"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ THỐNG NHẤT"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ THỐNG NHẤT"
+      - "TTPVHCC XÃ THỐNG NHẤT"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ THỐNG NHẤT"
+
+  - name: "ĐẢNG ỦY PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG MÔNG DƯƠNG"
+      - "ĐU PHƯỜNG MÔNG DƯƠNG"
+      - "ĐẢNG BỘ PHƯỜNG MÔNG DƯƠNG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÔNG DƯƠNG"
+      - "ỦY BAN MTTQVN PHƯỜNG MÔNG DƯƠNG"
+      - "UBMTTQ VIỆT NAM PHƯỜNG MÔNG DƯƠNG"
+      - "UBMTTQVN PHƯỜNG MÔNG DƯƠNG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÔNG DƯƠNG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "CÔNG AN PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "CA PHƯỜNG MÔNG DƯƠNG"
+      - "CÔNG AN CẤP XÃ PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "BAN CHQS PHƯỜNG MÔNG DƯƠNG"
+      - "BCHQS PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG MÔNG DƯƠNG"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG MÔNG DƯƠNG"
+      - "VP HĐND VÀ UBND PHƯỜNG MÔNG DƯƠNG"
+      - "VP HĐND&UBND PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG MÔNG DƯƠNG"
+      - "PHÒNG VH-XH PHƯỜNG MÔNG DƯƠNG"
+      - "PHÒNG VHXH PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÔNG DƯƠNG"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÔNG DƯƠNG"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG MÔNG DƯƠNG"
+      - "PHÒNG KTHTĐT PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG MÔNG DƯƠNG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG MÔNG DƯƠNG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG MÔNG DƯƠNG"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG MÔNG DƯƠNG"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG MÔNG DƯƠNG"
+      - "TTCƯDVSNC PHƯỜNG MÔNG DƯƠNG"
+      - "TTCUDVSNC PHƯỜNG MÔNG DƯƠNG"
+      - "TT CƯDVSNC PHƯỜNG MÔNG DƯƠNG"
+      - "TT CUDVSNC PHƯỜNG MÔNG DƯƠNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG MÔNG DƯƠNG"
+      - "TTPVHCC PHƯỜNG MÔNG DƯƠNG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "ĐẢNG ỦY PHƯỜNG QUANG HANH"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG QUANG HANH"
+      - "ĐU PHƯỜNG QUANG HANH"
+      - "ĐẢNG BỘ PHƯỜNG QUANG HANH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG QUANG HANH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG QUANG HANH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG QUANG HANH"
+      - "ỦY BAN MTTQVN PHƯỜNG QUANG HANH"
+      - "UBMTTQ VIỆT NAM PHƯỜNG QUANG HANH"
+      - "UBMTTQVN PHƯỜNG QUANG HANH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG QUANG HANH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG QUANG HANH"
+
+  - name: "CÔNG AN PHƯỜNG QUANG HANH"
+    aliases:
+      - "CA PHƯỜNG QUANG HANH"
+      - "CÔNG AN CẤP XÃ PHƯỜNG QUANG HANH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG QUANG HANH"
+    aliases:
+      - "BAN CHQS PHƯỜNG QUANG HANH"
+      - "BCHQS PHƯỜNG QUANG HANH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG QUANG HANH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG QUANG HANH"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG QUANG HANH"
+      - "VP HĐND VÀ UBND PHƯỜNG QUANG HANH"
+      - "VP HĐND&UBND PHƯỜNG QUANG HANH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG QUANG HANH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG QUANG HANH"
+      - "PHÒNG VH-XH PHƯỜNG QUANG HANH"
+      - "PHÒNG VHXH PHƯỜNG QUANG HANH"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUANG HANH"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUANG HANH"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG QUANG HANH"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG QUANG HANH"
+      - "PHÒNG KTHTĐT PHƯỜNG QUANG HANH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG QUANG HANH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG QUANG HANH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG QUANG HANH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG QUANG HANH"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG QUANG HANH"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG QUANG HANH"
+      - "TTCƯDVSNC PHƯỜNG QUANG HANH"
+      - "TTCUDVSNC PHƯỜNG QUANG HANH"
+      - "TT CƯDVSNC PHƯỜNG QUANG HANH"
+      - "TT CUDVSNC PHƯỜNG QUANG HANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG QUANG HANH"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG QUANG HANH"
+      - "TTPVHCC PHƯỜNG QUANG HANH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG QUANG HANH"
+
+  - name: "ĐẢNG ỦY PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG CẨM PHẢ"
+      - "ĐU PHƯỜNG CẨM PHẢ"
+      - "ĐẢNG BỘ PHƯỜNG CẨM PHẢ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG CẨM PHẢ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG CẨM PHẢ"
+      - "ỦY BAN MTTQVN PHƯỜNG CẨM PHẢ"
+      - "UBMTTQ VIỆT NAM PHƯỜNG CẨM PHẢ"
+      - "UBMTTQVN PHƯỜNG CẨM PHẢ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CẨM PHẢ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG CẨM PHẢ"
+
+  - name: "CÔNG AN PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "CA PHƯỜNG CẨM PHẢ"
+      - "CÔNG AN CẤP XÃ PHƯỜNG CẨM PHẢ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "BAN CHQS PHƯỜNG CẨM PHẢ"
+      - "BCHQS PHƯỜNG CẨM PHẢ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG CẨM PHẢ"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG CẨM PHẢ"
+      - "VP HĐND VÀ UBND PHƯỜNG CẨM PHẢ"
+      - "VP HĐND&UBND PHƯỜNG CẨM PHẢ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG CẨM PHẢ"
+      - "PHÒNG VH-XH PHƯỜNG CẨM PHẢ"
+      - "PHÒNG VHXH PHƯỜNG CẨM PHẢ"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CẨM PHẢ"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CẨM PHẢ"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG CẨM PHẢ"
+      - "PHÒNG KTHTĐT PHƯỜNG CẨM PHẢ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG CẨM PHẢ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG CẨM PHẢ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG CẨM PHẢ"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG CẨM PHẢ"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG CẨM PHẢ"
+      - "TTCƯDVSNC PHƯỜNG CẨM PHẢ"
+      - "TTCUDVSNC PHƯỜNG CẨM PHẢ"
+      - "TT CƯDVSNC PHƯỜNG CẨM PHẢ"
+      - "TT CUDVSNC PHƯỜNG CẨM PHẢ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG CẨM PHẢ"
+      - "TTPVHCC PHƯỜNG CẨM PHẢ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG CẨM PHẢ"
+
+  - name: "ĐẢNG ỦY PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG CỬA ÔNG"
+      - "ĐU PHƯỜNG CỬA ÔNG"
+      - "ĐẢNG BỘ PHƯỜNG CỬA ÔNG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG CỬA ÔNG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG CỬA ÔNG"
+      - "ỦY BAN MTTQVN PHƯỜNG CỬA ÔNG"
+      - "UBMTTQ VIỆT NAM PHƯỜNG CỬA ÔNG"
+      - "UBMTTQVN PHƯỜNG CỬA ÔNG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG CỬA ÔNG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG CỬA ÔNG"
+
+  - name: "CÔNG AN PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "CA PHƯỜNG CỬA ÔNG"
+      - "CÔNG AN CẤP XÃ PHƯỜNG CỬA ÔNG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "BAN CHQS PHƯỜNG CỬA ÔNG"
+      - "BCHQS PHƯỜNG CỬA ÔNG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG CỬA ÔNG"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG CỬA ÔNG"
+      - "VP HĐND VÀ UBND PHƯỜNG CỬA ÔNG"
+      - "VP HĐND&UBND PHƯỜNG CỬA ÔNG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG CỬA ÔNG"
+      - "PHÒNG VH-XH PHƯỜNG CỬA ÔNG"
+      - "PHÒNG VHXH PHƯỜNG CỬA ÔNG"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CỬA ÔNG"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG CỬA ÔNG"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG CỬA ÔNG"
+      - "PHÒNG KTHTĐT PHƯỜNG CỬA ÔNG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG CỬA ÔNG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG CỬA ÔNG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG CỬA ÔNG"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG CỬA ÔNG"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG CỬA ÔNG"
+      - "TTCƯDVSNC PHƯỜNG CỬA ÔNG"
+      - "TTCUDVSNC PHƯỜNG CỬA ÔNG"
+      - "TT CƯDVSNC PHƯỜNG CỬA ÔNG"
+      - "TT CUDVSNC PHƯỜNG CỬA ÔNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG CỬA ÔNG"
+      - "TTPVHCC PHƯỜNG CỬA ÔNG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG CỬA ÔNG"
+
+  - name: "ĐẢNG ỦY XÃ HẢI HÒA"
+    aliases:
+      - "ĐẢNG UỶ XÃ HẢI HÒA"
+      - "ĐU XÃ HẢI HÒA"
+      - "ĐẢNG BỘ XÃ HẢI HÒA"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ HẢI HÒA"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI HÒA"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ HẢI HÒA"
+      - "ỦY BAN MTTQVN XÃ HẢI HÒA"
+      - "UBMTTQ VIỆT NAM XÃ HẢI HÒA"
+      - "UBMTTQVN XÃ HẢI HÒA"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI HÒA"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ HẢI HÒA"
+
+  - name: "CÔNG AN XÃ HẢI HÒA"
+    aliases:
+      - "CA XÃ HẢI HÒA"
+      - "CÔNG AN CẤP XÃ XÃ HẢI HÒA"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ HẢI HÒA"
+    aliases:
+      - "BAN CHQS XÃ HẢI HÒA"
+      - "BCHQS XÃ HẢI HÒA"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ HẢI HÒA"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ HẢI HÒA"
+      - "VĂN PHÒNG HĐND - UBND XÃ HẢI HÒA"
+      - "VP HĐND VÀ UBND XÃ HẢI HÒA"
+      - "VP HĐND&UBND XÃ HẢI HÒA"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ HẢI HÒA"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ HẢI HÒA"
+      - "PHÒNG VH-XH XÃ HẢI HÒA"
+      - "PHÒNG VHXH XÃ HẢI HÒA"
+
+  - name: "PHÒNG KINH TẾ XÃ HẢI HÒA"
+    aliases:
+      - "PHÒNG KT XÃ HẢI HÒA"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI HÒA"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ HẢI HÒA"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ HẢI HÒA"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ HẢI HÒA"
+      - "TRUNG TÂM CƯDVSNC XÃ HẢI HÒA"
+      - "TRUNG TÂM CUDVSNC XÃ HẢI HÒA"
+      - "TTCƯDVSNC XÃ HẢI HÒA"
+      - "TTCUDVSNC XÃ HẢI HÒA"
+      - "TT CƯDVSNC XÃ HẢI HÒA"
+      - "TT CUDVSNC XÃ HẢI HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ HẢI HÒA"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ HẢI HÒA"
+      - "TTPVHCC XÃ HẢI HÒA"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ HẢI HÒA"
+
+  - name: "ĐẢNG ỦY XÃ TIÊN YÊN"
+    aliases:
+      - "ĐẢNG UỶ XÃ TIÊN YÊN"
+      - "ĐU XÃ TIÊN YÊN"
+      - "ĐẢNG BỘ XÃ TIÊN YÊN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ TIÊN YÊN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ TIÊN YÊN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ TIÊN YÊN"
+      - "ỦY BAN MTTQVN XÃ TIÊN YÊN"
+      - "UBMTTQ VIỆT NAM XÃ TIÊN YÊN"
+      - "UBMTTQVN XÃ TIÊN YÊN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ TIÊN YÊN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ TIÊN YÊN"
+
+  - name: "CÔNG AN XÃ TIÊN YÊN"
+    aliases:
+      - "CA XÃ TIÊN YÊN"
+      - "CÔNG AN CẤP XÃ XÃ TIÊN YÊN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ TIÊN YÊN"
+    aliases:
+      - "BAN CHQS XÃ TIÊN YÊN"
+      - "BCHQS XÃ TIÊN YÊN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ TIÊN YÊN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ TIÊN YÊN"
+      - "VĂN PHÒNG HĐND - UBND XÃ TIÊN YÊN"
+      - "VP HĐND VÀ UBND XÃ TIÊN YÊN"
+      - "VP HĐND&UBND XÃ TIÊN YÊN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ TIÊN YÊN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ TIÊN YÊN"
+      - "PHÒNG VH-XH XÃ TIÊN YÊN"
+      - "PHÒNG VHXH XÃ TIÊN YÊN"
+
+  - name: "PHÒNG KINH TẾ XÃ TIÊN YÊN"
+    aliases:
+      - "PHÒNG KT XÃ TIÊN YÊN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ TIÊN YÊN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ TIÊN YÊN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ TIÊN YÊN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ TIÊN YÊN"
+      - "TRUNG TÂM CƯDVSNC XÃ TIÊN YÊN"
+      - "TRUNG TÂM CUDVSNC XÃ TIÊN YÊN"
+      - "TTCƯDVSNC XÃ TIÊN YÊN"
+      - "TTCUDVSNC XÃ TIÊN YÊN"
+      - "TT CƯDVSNC XÃ TIÊN YÊN"
+      - "TT CUDVSNC XÃ TIÊN YÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ TIÊN YÊN"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ TIÊN YÊN"
+      - "TTPVHCC XÃ TIÊN YÊN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ TIÊN YÊN"
+
+  - name: "ĐẢNG ỦY XÃ ĐIỀN XÁ"
+    aliases:
+      - "ĐẢNG UỶ XÃ ĐIỀN XÁ"
+      - "ĐU XÃ ĐIỀN XÁ"
+      - "ĐẢNG BỘ XÃ ĐIỀN XÁ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ ĐIỀN XÁ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐIỀN XÁ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ ĐIỀN XÁ"
+      - "ỦY BAN MTTQVN XÃ ĐIỀN XÁ"
+      - "UBMTTQ VIỆT NAM XÃ ĐIỀN XÁ"
+      - "UBMTTQVN XÃ ĐIỀN XÁ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐIỀN XÁ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐIỀN XÁ"
+
+  - name: "CÔNG AN XÃ ĐIỀN XÁ"
+    aliases:
+      - "CA XÃ ĐIỀN XÁ"
+      - "CÔNG AN CẤP XÃ XÃ ĐIỀN XÁ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ ĐIỀN XÁ"
+    aliases:
+      - "BAN CHQS XÃ ĐIỀN XÁ"
+      - "BCHQS XÃ ĐIỀN XÁ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ ĐIỀN XÁ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ ĐIỀN XÁ"
+      - "VĂN PHÒNG HĐND - UBND XÃ ĐIỀN XÁ"
+      - "VP HĐND VÀ UBND XÃ ĐIỀN XÁ"
+      - "VP HĐND&UBND XÃ ĐIỀN XÁ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ ĐIỀN XÁ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ ĐIỀN XÁ"
+      - "PHÒNG VH-XH XÃ ĐIỀN XÁ"
+      - "PHÒNG VHXH XÃ ĐIỀN XÁ"
+
+  - name: "PHÒNG KINH TẾ XÃ ĐIỀN XÁ"
+    aliases:
+      - "PHÒNG KT XÃ ĐIỀN XÁ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐIỀN XÁ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ ĐIỀN XÁ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ ĐIỀN XÁ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ ĐIỀN XÁ"
+      - "TRUNG TÂM CƯDVSNC XÃ ĐIỀN XÁ"
+      - "TRUNG TÂM CUDVSNC XÃ ĐIỀN XÁ"
+      - "TTCƯDVSNC XÃ ĐIỀN XÁ"
+      - "TTCUDVSNC XÃ ĐIỀN XÁ"
+      - "TT CƯDVSNC XÃ ĐIỀN XÁ"
+      - "TT CUDVSNC XÃ ĐIỀN XÁ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ ĐIỀN XÁ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ ĐIỀN XÁ"
+      - "TTPVHCC XÃ ĐIỀN XÁ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ ĐIỀN XÁ"
+
+  - name: "ĐẢNG ỦY XÃ ĐÔNG NGŨ"
+    aliases:
+      - "ĐẢNG UỶ XÃ ĐÔNG NGŨ"
+      - "ĐU XÃ ĐÔNG NGŨ"
+      - "ĐẢNG BỘ XÃ ĐÔNG NGŨ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ ĐÔNG NGŨ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐÔNG NGŨ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ ĐÔNG NGŨ"
+      - "ỦY BAN MTTQVN XÃ ĐÔNG NGŨ"
+      - "UBMTTQ VIỆT NAM XÃ ĐÔNG NGŨ"
+      - "UBMTTQVN XÃ ĐÔNG NGŨ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐÔNG NGŨ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐÔNG NGŨ"
+
+  - name: "CÔNG AN XÃ ĐÔNG NGŨ"
+    aliases:
+      - "CA XÃ ĐÔNG NGŨ"
+      - "CÔNG AN CẤP XÃ XÃ ĐÔNG NGŨ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ ĐÔNG NGŨ"
+    aliases:
+      - "BAN CHQS XÃ ĐÔNG NGŨ"
+      - "BCHQS XÃ ĐÔNG NGŨ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ ĐÔNG NGŨ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ ĐÔNG NGŨ"
+      - "VĂN PHÒNG HĐND - UBND XÃ ĐÔNG NGŨ"
+      - "VP HĐND VÀ UBND XÃ ĐÔNG NGŨ"
+      - "VP HĐND&UBND XÃ ĐÔNG NGŨ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ ĐÔNG NGŨ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ ĐÔNG NGŨ"
+      - "PHÒNG VH-XH XÃ ĐÔNG NGŨ"
+      - "PHÒNG VHXH XÃ ĐÔNG NGŨ"
+
+  - name: "PHÒNG KINH TẾ XÃ ĐÔNG NGŨ"
+    aliases:
+      - "PHÒNG KT XÃ ĐÔNG NGŨ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐÔNG NGŨ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ ĐÔNG NGŨ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ ĐÔNG NGŨ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ ĐÔNG NGŨ"
+      - "TRUNG TÂM CƯDVSNC XÃ ĐÔNG NGŨ"
+      - "TRUNG TÂM CUDVSNC XÃ ĐÔNG NGŨ"
+      - "TTCƯDVSNC XÃ ĐÔNG NGŨ"
+      - "TTCUDVSNC XÃ ĐÔNG NGŨ"
+      - "TT CƯDVSNC XÃ ĐÔNG NGŨ"
+      - "TT CUDVSNC XÃ ĐÔNG NGŨ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ ĐÔNG NGŨ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ ĐÔNG NGŨ"
+      - "TTPVHCC XÃ ĐÔNG NGŨ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ ĐÔNG NGŨ"
+
+  - name: "ĐẢNG ỦY XÃ HẢI LẠNG"
+    aliases:
+      - "ĐẢNG UỶ XÃ HẢI LẠNG"
+      - "ĐU XÃ HẢI LẠNG"
+      - "ĐẢNG BỘ XÃ HẢI LẠNG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ HẢI LẠNG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI LẠNG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ HẢI LẠNG"
+      - "ỦY BAN MTTQVN XÃ HẢI LẠNG"
+      - "UBMTTQ VIỆT NAM XÃ HẢI LẠNG"
+      - "UBMTTQVN XÃ HẢI LẠNG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI LẠNG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ HẢI LẠNG"
+
+  - name: "CÔNG AN XÃ HẢI LẠNG"
+    aliases:
+      - "CA XÃ HẢI LẠNG"
+      - "CÔNG AN CẤP XÃ XÃ HẢI LẠNG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ HẢI LẠNG"
+    aliases:
+      - "BAN CHQS XÃ HẢI LẠNG"
+      - "BCHQS XÃ HẢI LẠNG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ HẢI LẠNG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ HẢI LẠNG"
+      - "VĂN PHÒNG HĐND - UBND XÃ HẢI LẠNG"
+      - "VP HĐND VÀ UBND XÃ HẢI LẠNG"
+      - "VP HĐND&UBND XÃ HẢI LẠNG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ HẢI LẠNG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ HẢI LẠNG"
+      - "PHÒNG VH-XH XÃ HẢI LẠNG"
+      - "PHÒNG VHXH XÃ HẢI LẠNG"
+
+  - name: "PHÒNG KINH TẾ XÃ HẢI LẠNG"
+    aliases:
+      - "PHÒNG KT XÃ HẢI LẠNG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI LẠNG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ HẢI LẠNG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ HẢI LẠNG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ HẢI LẠNG"
+      - "TRUNG TÂM CƯDVSNC XÃ HẢI LẠNG"
+      - "TRUNG TÂM CUDVSNC XÃ HẢI LẠNG"
+      - "TTCƯDVSNC XÃ HẢI LẠNG"
+      - "TTCUDVSNC XÃ HẢI LẠNG"
+      - "TT CƯDVSNC XÃ HẢI LẠNG"
+      - "TT CUDVSNC XÃ HẢI LẠNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ HẢI LẠNG"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ HẢI LẠNG"
+      - "TTPVHCC XÃ HẢI LẠNG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ HẢI LẠNG"
+
+  - name: "ĐẢNG ỦY XÃ LƯƠNG MINH"
+    aliases:
+      - "ĐẢNG UỶ XÃ LƯƠNG MINH"
+      - "ĐU XÃ LƯƠNG MINH"
+      - "ĐẢNG BỘ XÃ LƯƠNG MINH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ LƯƠNG MINH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ LƯƠNG MINH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ LƯƠNG MINH"
+      - "ỦY BAN MTTQVN XÃ LƯƠNG MINH"
+      - "UBMTTQ VIỆT NAM XÃ LƯƠNG MINH"
+      - "UBMTTQVN XÃ LƯƠNG MINH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ LƯƠNG MINH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ LƯƠNG MINH"
+
+  - name: "CÔNG AN XÃ LƯƠNG MINH"
+    aliases:
+      - "CA XÃ LƯƠNG MINH"
+      - "CÔNG AN CẤP XÃ XÃ LƯƠNG MINH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ LƯƠNG MINH"
+    aliases:
+      - "BAN CHQS XÃ LƯƠNG MINH"
+      - "BCHQS XÃ LƯƠNG MINH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ LƯƠNG MINH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ LƯƠNG MINH"
+      - "VĂN PHÒNG HĐND - UBND XÃ LƯƠNG MINH"
+      - "VP HĐND VÀ UBND XÃ LƯƠNG MINH"
+      - "VP HĐND&UBND XÃ LƯƠNG MINH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ LƯƠNG MINH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ LƯƠNG MINH"
+      - "PHÒNG VH-XH XÃ LƯƠNG MINH"
+      - "PHÒNG VHXH XÃ LƯƠNG MINH"
+
+  - name: "PHÒNG KINH TẾ XÃ LƯƠNG MINH"
+    aliases:
+      - "PHÒNG KT XÃ LƯƠNG MINH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ LƯƠNG MINH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ LƯƠNG MINH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ LƯƠNG MINH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ LƯƠNG MINH"
+      - "TRUNG TÂM CƯDVSNC XÃ LƯƠNG MINH"
+      - "TRUNG TÂM CUDVSNC XÃ LƯƠNG MINH"
+      - "TTCƯDVSNC XÃ LƯƠNG MINH"
+      - "TTCUDVSNC XÃ LƯƠNG MINH"
+      - "TT CƯDVSNC XÃ LƯƠNG MINH"
+      - "TT CUDVSNC XÃ LƯƠNG MINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ LƯƠNG MINH"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ LƯƠNG MINH"
+      - "TTPVHCC XÃ LƯƠNG MINH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ LƯƠNG MINH"
+
+  - name: "ĐẢNG ỦY XÃ KỲ THƯỢNG"
+    aliases:
+      - "ĐẢNG UỶ XÃ KỲ THƯỢNG"
+      - "ĐU XÃ KỲ THƯỢNG"
+      - "ĐẢNG BỘ XÃ KỲ THƯỢNG"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ KỲ THƯỢNG"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ KỲ THƯỢNG"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ KỲ THƯỢNG"
+      - "ỦY BAN MTTQVN XÃ KỲ THƯỢNG"
+      - "UBMTTQ VIỆT NAM XÃ KỲ THƯỢNG"
+      - "UBMTTQVN XÃ KỲ THƯỢNG"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ KỲ THƯỢNG"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ KỲ THƯỢNG"
+
+  - name: "CÔNG AN XÃ KỲ THƯỢNG"
+    aliases:
+      - "CA XÃ KỲ THƯỢNG"
+      - "CÔNG AN CẤP XÃ XÃ KỲ THƯỢNG"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ KỲ THƯỢNG"
+    aliases:
+      - "BAN CHQS XÃ KỲ THƯỢNG"
+      - "BCHQS XÃ KỲ THƯỢNG"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ KỲ THƯỢNG"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ KỲ THƯỢNG"
+      - "VĂN PHÒNG HĐND - UBND XÃ KỲ THƯỢNG"
+      - "VP HĐND VÀ UBND XÃ KỲ THƯỢNG"
+      - "VP HĐND&UBND XÃ KỲ THƯỢNG"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ KỲ THƯỢNG"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ KỲ THƯỢNG"
+      - "PHÒNG VH-XH XÃ KỲ THƯỢNG"
+      - "PHÒNG VHXH XÃ KỲ THƯỢNG"
+
+  - name: "PHÒNG KINH TẾ XÃ KỲ THƯỢNG"
+    aliases:
+      - "PHÒNG KT XÃ KỲ THƯỢNG"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ KỲ THƯỢNG"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ KỲ THƯỢNG"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ KỲ THƯỢNG"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ KỲ THƯỢNG"
+      - "TRUNG TÂM CƯDVSNC XÃ KỲ THƯỢNG"
+      - "TRUNG TÂM CUDVSNC XÃ KỲ THƯỢNG"
+      - "TTCƯDVSNC XÃ KỲ THƯỢNG"
+      - "TTCUDVSNC XÃ KỲ THƯỢNG"
+      - "TT CƯDVSNC XÃ KỲ THƯỢNG"
+      - "TT CUDVSNC XÃ KỲ THƯỢNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ KỲ THƯỢNG"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ KỲ THƯỢNG"
+      - "TTPVHCC XÃ KỲ THƯỢNG"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ KỲ THƯỢNG"
+
+  - name: "ĐẢNG ỦY XÃ BA CHẼ"
+    aliases:
+      - "ĐẢNG UỶ XÃ BA CHẼ"
+      - "ĐU XÃ BA CHẼ"
+      - "ĐẢNG BỘ XÃ BA CHẼ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ BA CHẼ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ BA CHẼ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ BA CHẼ"
+      - "ỦY BAN MTTQVN XÃ BA CHẼ"
+      - "UBMTTQ VIỆT NAM XÃ BA CHẼ"
+      - "UBMTTQVN XÃ BA CHẼ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ BA CHẼ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ BA CHẼ"
+
+  - name: "CÔNG AN XÃ BA CHẼ"
+    aliases:
+      - "CA XÃ BA CHẼ"
+      - "CÔNG AN CẤP XÃ XÃ BA CHẼ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ BA CHẼ"
+    aliases:
+      - "BAN CHQS XÃ BA CHẼ"
+      - "BCHQS XÃ BA CHẼ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ BA CHẼ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ BA CHẼ"
+      - "VĂN PHÒNG HĐND - UBND XÃ BA CHẼ"
+      - "VP HĐND VÀ UBND XÃ BA CHẼ"
+      - "VP HĐND&UBND XÃ BA CHẼ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ BA CHẼ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ BA CHẼ"
+      - "PHÒNG VH-XH XÃ BA CHẼ"
+      - "PHÒNG VHXH XÃ BA CHẼ"
+
+  - name: "PHÒNG KINH TẾ XÃ BA CHẼ"
+    aliases:
+      - "PHÒNG KT XÃ BA CHẼ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ BA CHẼ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ BA CHẼ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ BA CHẼ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ BA CHẼ"
+      - "TRUNG TÂM CƯDVSNC XÃ BA CHẼ"
+      - "TRUNG TÂM CUDVSNC XÃ BA CHẼ"
+      - "TTCƯDVSNC XÃ BA CHẼ"
+      - "TTCUDVSNC XÃ BA CHẼ"
+      - "TT CƯDVSNC XÃ BA CHẼ"
+      - "TT CUDVSNC XÃ BA CHẼ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ BA CHẼ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ BA CHẼ"
+      - "TTPVHCC XÃ BA CHẼ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ BA CHẼ"
+
+  - name: "ĐẢNG ỦY XÃ QUẢNG TÂN"
+    aliases:
+      - "ĐẢNG UỶ XÃ QUẢNG TÂN"
+      - "ĐU XÃ QUẢNG TÂN"
+      - "ĐẢNG BỘ XÃ QUẢNG TÂN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ QUẢNG TÂN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG TÂN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG TÂN"
+      - "ỦY BAN MTTQVN XÃ QUẢNG TÂN"
+      - "UBMTTQ VIỆT NAM XÃ QUẢNG TÂN"
+      - "UBMTTQVN XÃ QUẢNG TÂN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG TÂN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG TÂN"
+
+  - name: "CÔNG AN XÃ QUẢNG TÂN"
+    aliases:
+      - "CA XÃ QUẢNG TÂN"
+      - "CÔNG AN CẤP XÃ XÃ QUẢNG TÂN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ QUẢNG TÂN"
+    aliases:
+      - "BAN CHQS XÃ QUẢNG TÂN"
+      - "BCHQS XÃ QUẢNG TÂN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ QUẢNG TÂN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ QUẢNG TÂN"
+      - "VĂN PHÒNG HĐND - UBND XÃ QUẢNG TÂN"
+      - "VP HĐND VÀ UBND XÃ QUẢNG TÂN"
+      - "VP HĐND&UBND XÃ QUẢNG TÂN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ QUẢNG TÂN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ QUẢNG TÂN"
+      - "PHÒNG VH-XH XÃ QUẢNG TÂN"
+      - "PHÒNG VHXH XÃ QUẢNG TÂN"
+
+  - name: "PHÒNG KINH TẾ XÃ QUẢNG TÂN"
+    aliases:
+      - "PHÒNG KT XÃ QUẢNG TÂN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG TÂN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ QUẢNG TÂN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ QUẢNG TÂN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ QUẢNG TÂN"
+      - "TRUNG TÂM CƯDVSNC XÃ QUẢNG TÂN"
+      - "TRUNG TÂM CUDVSNC XÃ QUẢNG TÂN"
+      - "TTCƯDVSNC XÃ QUẢNG TÂN"
+      - "TTCUDVSNC XÃ QUẢNG TÂN"
+      - "TT CƯDVSNC XÃ QUẢNG TÂN"
+      - "TT CUDVSNC XÃ QUẢNG TÂN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ QUẢNG TÂN"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ QUẢNG TÂN"
+      - "TTPVHCC XÃ QUẢNG TÂN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ QUẢNG TÂN"
+
+  - name: "ĐẢNG ỦY XÃ ĐẦM HÀ"
+    aliases:
+      - "ĐẢNG UỶ XÃ ĐẦM HÀ"
+      - "ĐU XÃ ĐẦM HÀ"
+      - "ĐẢNG BỘ XÃ ĐẦM HÀ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ ĐẦM HÀ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐẦM HÀ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ ĐẦM HÀ"
+      - "ỦY BAN MTTQVN XÃ ĐẦM HÀ"
+      - "UBMTTQ VIỆT NAM XÃ ĐẦM HÀ"
+      - "UBMTTQVN XÃ ĐẦM HÀ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐẦM HÀ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐẦM HÀ"
+
+  - name: "CÔNG AN XÃ ĐẦM HÀ"
+    aliases:
+      - "CA XÃ ĐẦM HÀ"
+      - "CÔNG AN CẤP XÃ XÃ ĐẦM HÀ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ ĐẦM HÀ"
+    aliases:
+      - "BAN CHQS XÃ ĐẦM HÀ"
+      - "BCHQS XÃ ĐẦM HÀ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ ĐẦM HÀ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ ĐẦM HÀ"
+      - "VĂN PHÒNG HĐND - UBND XÃ ĐẦM HÀ"
+      - "VP HĐND VÀ UBND XÃ ĐẦM HÀ"
+      - "VP HĐND&UBND XÃ ĐẦM HÀ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ ĐẦM HÀ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ ĐẦM HÀ"
+      - "PHÒNG VH-XH XÃ ĐẦM HÀ"
+      - "PHÒNG VHXH XÃ ĐẦM HÀ"
+
+  - name: "PHÒNG KINH TẾ XÃ ĐẦM HÀ"
+    aliases:
+      - "PHÒNG KT XÃ ĐẦM HÀ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐẦM HÀ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ ĐẦM HÀ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ ĐẦM HÀ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ ĐẦM HÀ"
+      - "TRUNG TÂM CƯDVSNC XÃ ĐẦM HÀ"
+      - "TRUNG TÂM CUDVSNC XÃ ĐẦM HÀ"
+      - "TTCƯDVSNC XÃ ĐẦM HÀ"
+      - "TTCUDVSNC XÃ ĐẦM HÀ"
+      - "TT CƯDVSNC XÃ ĐẦM HÀ"
+      - "TT CUDVSNC XÃ ĐẦM HÀ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ ĐẦM HÀ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ ĐẦM HÀ"
+      - "TTPVHCC XÃ ĐẦM HÀ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ ĐẦM HÀ"
+
+  - name: "ĐẢNG ỦY XÃ QUẢNG HÀ"
+    aliases:
+      - "ĐẢNG UỶ XÃ QUẢNG HÀ"
+      - "ĐU XÃ QUẢNG HÀ"
+      - "ĐẢNG BỘ XÃ QUẢNG HÀ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ QUẢNG HÀ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG HÀ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG HÀ"
+      - "ỦY BAN MTTQVN XÃ QUẢNG HÀ"
+      - "UBMTTQ VIỆT NAM XÃ QUẢNG HÀ"
+      - "UBMTTQVN XÃ QUẢNG HÀ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG HÀ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG HÀ"
+
+  - name: "CÔNG AN XÃ QUẢNG HÀ"
+    aliases:
+      - "CA XÃ QUẢNG HÀ"
+      - "CÔNG AN CẤP XÃ XÃ QUẢNG HÀ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ QUẢNG HÀ"
+    aliases:
+      - "BAN CHQS XÃ QUẢNG HÀ"
+      - "BCHQS XÃ QUẢNG HÀ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ QUẢNG HÀ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ QUẢNG HÀ"
+      - "VĂN PHÒNG HĐND - UBND XÃ QUẢNG HÀ"
+      - "VP HĐND VÀ UBND XÃ QUẢNG HÀ"
+      - "VP HĐND&UBND XÃ QUẢNG HÀ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ QUẢNG HÀ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ QUẢNG HÀ"
+      - "PHÒNG VH-XH XÃ QUẢNG HÀ"
+      - "PHÒNG VHXH XÃ QUẢNG HÀ"
+
+  - name: "PHÒNG KINH TẾ XÃ QUẢNG HÀ"
+    aliases:
+      - "PHÒNG KT XÃ QUẢNG HÀ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG HÀ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ QUẢNG HÀ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ QUẢNG HÀ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ QUẢNG HÀ"
+      - "TRUNG TÂM CƯDVSNC XÃ QUẢNG HÀ"
+      - "TRUNG TÂM CUDVSNC XÃ QUẢNG HÀ"
+      - "TTCƯDVSNC XÃ QUẢNG HÀ"
+      - "TTCUDVSNC XÃ QUẢNG HÀ"
+      - "TT CƯDVSNC XÃ QUẢNG HÀ"
+      - "TT CUDVSNC XÃ QUẢNG HÀ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ QUẢNG HÀ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ QUẢNG HÀ"
+      - "TTPVHCC XÃ QUẢNG HÀ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ QUẢNG HÀ"
+
+  - name: "ĐẢNG ỦY XÃ ĐƯỜNG HOA"
+    aliases:
+      - "ĐẢNG UỶ XÃ ĐƯỜNG HOA"
+      - "ĐU XÃ ĐƯỜNG HOA"
+      - "ĐẢNG BỘ XÃ ĐƯỜNG HOA"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ ĐƯỜNG HOA"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐƯỜNG HOA"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ ĐƯỜNG HOA"
+      - "ỦY BAN MTTQVN XÃ ĐƯỜNG HOA"
+      - "UBMTTQ VIỆT NAM XÃ ĐƯỜNG HOA"
+      - "UBMTTQVN XÃ ĐƯỜNG HOA"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ ĐƯỜNG HOA"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐƯỜNG HOA"
+
+  - name: "CÔNG AN XÃ ĐƯỜNG HOA"
+    aliases:
+      - "CA XÃ ĐƯỜNG HOA"
+      - "CÔNG AN CẤP XÃ XÃ ĐƯỜNG HOA"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ ĐƯỜNG HOA"
+    aliases:
+      - "BAN CHQS XÃ ĐƯỜNG HOA"
+      - "BCHQS XÃ ĐƯỜNG HOA"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ ĐƯỜNG HOA"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ ĐƯỜNG HOA"
+      - "VĂN PHÒNG HĐND - UBND XÃ ĐƯỜNG HOA"
+      - "VP HĐND VÀ UBND XÃ ĐƯỜNG HOA"
+      - "VP HĐND&UBND XÃ ĐƯỜNG HOA"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ ĐƯỜNG HOA"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ ĐƯỜNG HOA"
+      - "PHÒNG VH-XH XÃ ĐƯỜNG HOA"
+      - "PHÒNG VHXH XÃ ĐƯỜNG HOA"
+
+  - name: "PHÒNG KINH TẾ XÃ ĐƯỜNG HOA"
+    aliases:
+      - "PHÒNG KT XÃ ĐƯỜNG HOA"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐƯỜNG HOA"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ ĐƯỜNG HOA"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ ĐƯỜNG HOA"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ ĐƯỜNG HOA"
+      - "TRUNG TÂM CƯDVSNC XÃ ĐƯỜNG HOA"
+      - "TRUNG TÂM CUDVSNC XÃ ĐƯỜNG HOA"
+      - "TTCƯDVSNC XÃ ĐƯỜNG HOA"
+      - "TTCUDVSNC XÃ ĐƯỜNG HOA"
+      - "TT CƯDVSNC XÃ ĐƯỜNG HOA"
+      - "TT CUDVSNC XÃ ĐƯỜNG HOA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ ĐƯỜNG HOA"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ ĐƯỜNG HOA"
+      - "TTPVHCC XÃ ĐƯỜNG HOA"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ ĐƯỜNG HOA"
+
+  - name: "ĐẢNG ỦY XÃ QUẢNG ĐỨC"
+    aliases:
+      - "ĐẢNG UỶ XÃ QUẢNG ĐỨC"
+      - "ĐU XÃ QUẢNG ĐỨC"
+      - "ĐẢNG BỘ XÃ QUẢNG ĐỨC"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ QUẢNG ĐỨC"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG ĐỨC"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG ĐỨC"
+      - "ỦY BAN MTTQVN XÃ QUẢNG ĐỨC"
+      - "UBMTTQ VIỆT NAM XÃ QUẢNG ĐỨC"
+      - "UBMTTQVN XÃ QUẢNG ĐỨC"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ QUẢNG ĐỨC"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ QUẢNG ĐỨC"
+
+  - name: "CÔNG AN XÃ QUẢNG ĐỨC"
+    aliases:
+      - "CA XÃ QUẢNG ĐỨC"
+      - "CÔNG AN CẤP XÃ XÃ QUẢNG ĐỨC"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ QUẢNG ĐỨC"
+    aliases:
+      - "BAN CHQS XÃ QUẢNG ĐỨC"
+      - "BCHQS XÃ QUẢNG ĐỨC"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ QUẢNG ĐỨC"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ QUẢNG ĐỨC"
+      - "VĂN PHÒNG HĐND - UBND XÃ QUẢNG ĐỨC"
+      - "VP HĐND VÀ UBND XÃ QUẢNG ĐỨC"
+      - "VP HĐND&UBND XÃ QUẢNG ĐỨC"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ QUẢNG ĐỨC"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ QUẢNG ĐỨC"
+      - "PHÒNG VH-XH XÃ QUẢNG ĐỨC"
+      - "PHÒNG VHXH XÃ QUẢNG ĐỨC"
+
+  - name: "PHÒNG KINH TẾ XÃ QUẢNG ĐỨC"
+    aliases:
+      - "PHÒNG KT XÃ QUẢNG ĐỨC"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG ĐỨC"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ QUẢNG ĐỨC"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ QUẢNG ĐỨC"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ QUẢNG ĐỨC"
+      - "TRUNG TÂM CƯDVSNC XÃ QUẢNG ĐỨC"
+      - "TRUNG TÂM CUDVSNC XÃ QUẢNG ĐỨC"
+      - "TTCƯDVSNC XÃ QUẢNG ĐỨC"
+      - "TTCUDVSNC XÃ QUẢNG ĐỨC"
+      - "TT CƯDVSNC XÃ QUẢNG ĐỨC"
+      - "TT CUDVSNC XÃ QUẢNG ĐỨC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ QUẢNG ĐỨC"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ QUẢNG ĐỨC"
+      - "TTPVHCC XÃ QUẢNG ĐỨC"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ QUẢNG ĐỨC"
+
+  - name: "ĐẢNG ỦY XÃ HOÀNH MÔ"
+    aliases:
+      - "ĐẢNG UỶ XÃ HOÀNH MÔ"
+      - "ĐU XÃ HOÀNH MÔ"
+      - "ĐẢNG BỘ XÃ HOÀNH MÔ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ HOÀNH MÔ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HOÀNH MÔ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ HOÀNH MÔ"
+      - "ỦY BAN MTTQVN XÃ HOÀNH MÔ"
+      - "UBMTTQ VIỆT NAM XÃ HOÀNH MÔ"
+      - "UBMTTQVN XÃ HOÀNH MÔ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HOÀNH MÔ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ HOÀNH MÔ"
+
+  - name: "CÔNG AN XÃ HOÀNH MÔ"
+    aliases:
+      - "CA XÃ HOÀNH MÔ"
+      - "CÔNG AN CẤP XÃ XÃ HOÀNH MÔ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ HOÀNH MÔ"
+    aliases:
+      - "BAN CHQS XÃ HOÀNH MÔ"
+      - "BCHQS XÃ HOÀNH MÔ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ HOÀNH MÔ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ HOÀNH MÔ"
+      - "VĂN PHÒNG HĐND - UBND XÃ HOÀNH MÔ"
+      - "VP HĐND VÀ UBND XÃ HOÀNH MÔ"
+      - "VP HĐND&UBND XÃ HOÀNH MÔ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ HOÀNH MÔ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ HOÀNH MÔ"
+      - "PHÒNG VH-XH XÃ HOÀNH MÔ"
+      - "PHÒNG VHXH XÃ HOÀNH MÔ"
+
+  - name: "PHÒNG KINH TẾ XÃ HOÀNH MÔ"
+    aliases:
+      - "PHÒNG KT XÃ HOÀNH MÔ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HOÀNH MÔ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ HOÀNH MÔ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ HOÀNH MÔ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ HOÀNH MÔ"
+      - "TRUNG TÂM CƯDVSNC XÃ HOÀNH MÔ"
+      - "TRUNG TÂM CUDVSNC XÃ HOÀNH MÔ"
+      - "TTCƯDVSNC XÃ HOÀNH MÔ"
+      - "TTCUDVSNC XÃ HOÀNH MÔ"
+      - "TT CƯDVSNC XÃ HOÀNH MÔ"
+      - "TT CUDVSNC XÃ HOÀNH MÔ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ HOÀNH MÔ"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ HOÀNH MÔ"
+      - "TTPVHCC XÃ HOÀNH MÔ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ HOÀNH MÔ"
+
+  - name: "ĐẢNG ỦY XÃ LỤC HỒN"
+    aliases:
+      - "ĐẢNG UỶ XÃ LỤC HỒN"
+      - "ĐU XÃ LỤC HỒN"
+      - "ĐẢNG BỘ XÃ LỤC HỒN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ LỤC HỒN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ LỤC HỒN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ LỤC HỒN"
+      - "ỦY BAN MTTQVN XÃ LỤC HỒN"
+      - "UBMTTQ VIỆT NAM XÃ LỤC HỒN"
+      - "UBMTTQVN XÃ LỤC HỒN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ LỤC HỒN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ LỤC HỒN"
+
+  - name: "CÔNG AN XÃ LỤC HỒN"
+    aliases:
+      - "CA XÃ LỤC HỒN"
+      - "CÔNG AN CẤP XÃ XÃ LỤC HỒN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ LỤC HỒN"
+    aliases:
+      - "BAN CHQS XÃ LỤC HỒN"
+      - "BCHQS XÃ LỤC HỒN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ LỤC HỒN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ LỤC HỒN"
+      - "VĂN PHÒNG HĐND - UBND XÃ LỤC HỒN"
+      - "VP HĐND VÀ UBND XÃ LỤC HỒN"
+      - "VP HĐND&UBND XÃ LỤC HỒN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ LỤC HỒN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ LỤC HỒN"
+      - "PHÒNG VH-XH XÃ LỤC HỒN"
+      - "PHÒNG VHXH XÃ LỤC HỒN"
+
+  - name: "PHÒNG KINH TẾ XÃ LỤC HỒN"
+    aliases:
+      - "PHÒNG KT XÃ LỤC HỒN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ LỤC HỒN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ LỤC HỒN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ LỤC HỒN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ LỤC HỒN"
+      - "TRUNG TÂM CƯDVSNC XÃ LỤC HỒN"
+      - "TRUNG TÂM CUDVSNC XÃ LỤC HỒN"
+      - "TTCƯDVSNC XÃ LỤC HỒN"
+      - "TTCUDVSNC XÃ LỤC HỒN"
+      - "TT CƯDVSNC XÃ LỤC HỒN"
+      - "TT CUDVSNC XÃ LỤC HỒN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ LỤC HỒN"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ LỤC HỒN"
+      - "TTPVHCC XÃ LỤC HỒN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ LỤC HỒN"
+
+  - name: "ĐẢNG ỦY XÃ BÌNH LIÊU"
+    aliases:
+      - "ĐẢNG UỶ XÃ BÌNH LIÊU"
+      - "ĐU XÃ BÌNH LIÊU"
+      - "ĐẢNG BỘ XÃ BÌNH LIÊU"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ BÌNH LIÊU"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ BÌNH LIÊU"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ BÌNH LIÊU"
+      - "ỦY BAN MTTQVN XÃ BÌNH LIÊU"
+      - "UBMTTQ VIỆT NAM XÃ BÌNH LIÊU"
+      - "UBMTTQVN XÃ BÌNH LIÊU"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ BÌNH LIÊU"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ BÌNH LIÊU"
+
+  - name: "CÔNG AN XÃ BÌNH LIÊU"
+    aliases:
+      - "CA XÃ BÌNH LIÊU"
+      - "CÔNG AN CẤP XÃ XÃ BÌNH LIÊU"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ BÌNH LIÊU"
+    aliases:
+      - "BAN CHQS XÃ BÌNH LIÊU"
+      - "BCHQS XÃ BÌNH LIÊU"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ BÌNH LIÊU"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ BÌNH LIÊU"
+      - "VĂN PHÒNG HĐND - UBND XÃ BÌNH LIÊU"
+      - "VP HĐND VÀ UBND XÃ BÌNH LIÊU"
+      - "VP HĐND&UBND XÃ BÌNH LIÊU"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ BÌNH LIÊU"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ BÌNH LIÊU"
+      - "PHÒNG VH-XH XÃ BÌNH LIÊU"
+      - "PHÒNG VHXH XÃ BÌNH LIÊU"
+
+  - name: "PHÒNG KINH TẾ XÃ BÌNH LIÊU"
+    aliases:
+      - "PHÒNG KT XÃ BÌNH LIÊU"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ BÌNH LIÊU"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ BÌNH LIÊU"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ BÌNH LIÊU"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ BÌNH LIÊU"
+      - "TRUNG TÂM CƯDVSNC XÃ BÌNH LIÊU"
+      - "TRUNG TÂM CUDVSNC XÃ BÌNH LIÊU"
+      - "TTCƯDVSNC XÃ BÌNH LIÊU"
+      - "TTCUDVSNC XÃ BÌNH LIÊU"
+      - "TT CƯDVSNC XÃ BÌNH LIÊU"
+      - "TT CUDVSNC XÃ BÌNH LIÊU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ BÌNH LIÊU"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ BÌNH LIÊU"
+      - "TTPVHCC XÃ BÌNH LIÊU"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ BÌNH LIÊU"
+
+  - name: "ĐẢNG ỦY XÃ HẢI SƠN"
+    aliases:
+      - "ĐẢNG UỶ XÃ HẢI SƠN"
+      - "ĐU XÃ HẢI SƠN"
+      - "ĐẢNG BỘ XÃ HẢI SƠN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ HẢI SƠN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI SƠN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ HẢI SƠN"
+      - "ỦY BAN MTTQVN XÃ HẢI SƠN"
+      - "UBMTTQ VIỆT NAM XÃ HẢI SƠN"
+      - "UBMTTQVN XÃ HẢI SƠN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI SƠN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ HẢI SƠN"
+
+  - name: "CÔNG AN XÃ HẢI SƠN"
+    aliases:
+      - "CA XÃ HẢI SƠN"
+      - "CÔNG AN CẤP XÃ XÃ HẢI SƠN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ HẢI SƠN"
+    aliases:
+      - "BAN CHQS XÃ HẢI SƠN"
+      - "BCHQS XÃ HẢI SƠN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ HẢI SƠN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ HẢI SƠN"
+      - "VĂN PHÒNG HĐND - UBND XÃ HẢI SƠN"
+      - "VP HĐND VÀ UBND XÃ HẢI SƠN"
+      - "VP HĐND&UBND XÃ HẢI SƠN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ HẢI SƠN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ HẢI SƠN"
+      - "PHÒNG VH-XH XÃ HẢI SƠN"
+      - "PHÒNG VHXH XÃ HẢI SƠN"
+
+  - name: "PHÒNG KINH TẾ XÃ HẢI SƠN"
+    aliases:
+      - "PHÒNG KT XÃ HẢI SƠN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI SƠN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ HẢI SƠN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ HẢI SƠN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ HẢI SƠN"
+      - "TRUNG TÂM CƯDVSNC XÃ HẢI SƠN"
+      - "TRUNG TÂM CUDVSNC XÃ HẢI SƠN"
+      - "TTCƯDVSNC XÃ HẢI SƠN"
+      - "TTCUDVSNC XÃ HẢI SƠN"
+      - "TT CƯDVSNC XÃ HẢI SƠN"
+      - "TT CUDVSNC XÃ HẢI SƠN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ HẢI SƠN"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ HẢI SƠN"
+      - "TTPVHCC XÃ HẢI SƠN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ HẢI SƠN"
+
+  - name: "ĐẢNG ỦY XÃ HẢI NINH"
+    aliases:
+      - "ĐẢNG UỶ XÃ HẢI NINH"
+      - "ĐU XÃ HẢI NINH"
+      - "ĐẢNG BỘ XÃ HẢI NINH"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ HẢI NINH"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI NINH"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ HẢI NINH"
+      - "ỦY BAN MTTQVN XÃ HẢI NINH"
+      - "UBMTTQ VIỆT NAM XÃ HẢI NINH"
+      - "UBMTTQVN XÃ HẢI NINH"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ HẢI NINH"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ HẢI NINH"
+
+  - name: "CÔNG AN XÃ HẢI NINH"
+    aliases:
+      - "CA XÃ HẢI NINH"
+      - "CÔNG AN CẤP XÃ XÃ HẢI NINH"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ HẢI NINH"
+    aliases:
+      - "BAN CHQS XÃ HẢI NINH"
+      - "BCHQS XÃ HẢI NINH"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ HẢI NINH"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ HẢI NINH"
+      - "VĂN PHÒNG HĐND - UBND XÃ HẢI NINH"
+      - "VP HĐND VÀ UBND XÃ HẢI NINH"
+      - "VP HĐND&UBND XÃ HẢI NINH"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ HẢI NINH"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ HẢI NINH"
+      - "PHÒNG VH-XH XÃ HẢI NINH"
+      - "PHÒNG VHXH XÃ HẢI NINH"
+
+  - name: "PHÒNG KINH TẾ XÃ HẢI NINH"
+    aliases:
+      - "PHÒNG KT XÃ HẢI NINH"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI NINH"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ HẢI NINH"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ HẢI NINH"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ HẢI NINH"
+      - "TRUNG TÂM CƯDVSNC XÃ HẢI NINH"
+      - "TRUNG TÂM CUDVSNC XÃ HẢI NINH"
+      - "TTCƯDVSNC XÃ HẢI NINH"
+      - "TTCUDVSNC XÃ HẢI NINH"
+      - "TT CƯDVSNC XÃ HẢI NINH"
+      - "TT CUDVSNC XÃ HẢI NINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ HẢI NINH"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ HẢI NINH"
+      - "TTPVHCC XÃ HẢI NINH"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ HẢI NINH"
+
+  - name: "ĐẢNG ỦY XÃ VĨNH THỰC"
+    aliases:
+      - "ĐẢNG UỶ XÃ VĨNH THỰC"
+      - "ĐU XÃ VĨNH THỰC"
+      - "ĐẢNG BỘ XÃ VĨNH THỰC"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ VĨNH THỰC"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ VĨNH THỰC"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ VĨNH THỰC"
+      - "ỦY BAN MTTQVN XÃ VĨNH THỰC"
+      - "UBMTTQ VIỆT NAM XÃ VĨNH THỰC"
+      - "UBMTTQVN XÃ VĨNH THỰC"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ VĨNH THỰC"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ VĨNH THỰC"
+
+  - name: "CÔNG AN XÃ VĨNH THỰC"
+    aliases:
+      - "CA XÃ VĨNH THỰC"
+      - "CÔNG AN CẤP XÃ XÃ VĨNH THỰC"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ VĨNH THỰC"
+    aliases:
+      - "BAN CHQS XÃ VĨNH THỰC"
+      - "BCHQS XÃ VĨNH THỰC"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ VĨNH THỰC"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ VĨNH THỰC"
+      - "VĂN PHÒNG HĐND - UBND XÃ VĨNH THỰC"
+      - "VP HĐND VÀ UBND XÃ VĨNH THỰC"
+      - "VP HĐND&UBND XÃ VĨNH THỰC"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ VĨNH THỰC"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ VĨNH THỰC"
+      - "PHÒNG VH-XH XÃ VĨNH THỰC"
+      - "PHÒNG VHXH XÃ VĨNH THỰC"
+
+  - name: "PHÒNG KINH TẾ XÃ VĨNH THỰC"
+    aliases:
+      - "PHÒNG KT XÃ VĨNH THỰC"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ VĨNH THỰC"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ VĨNH THỰC"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ VĨNH THỰC"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ VĨNH THỰC"
+      - "TRUNG TÂM CƯDVSNC XÃ VĨNH THỰC"
+      - "TRUNG TÂM CUDVSNC XÃ VĨNH THỰC"
+      - "TTCƯDVSNC XÃ VĨNH THỰC"
+      - "TTCUDVSNC XÃ VĨNH THỰC"
+      - "TT CƯDVSNC XÃ VĨNH THỰC"
+      - "TT CUDVSNC XÃ VĨNH THỰC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ VĨNH THỰC"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ VĨNH THỰC"
+      - "TTPVHCC XÃ VĨNH THỰC"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ VĨNH THỰC"
+
+  - name: "ĐẢNG ỦY PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG MÓNG CÁI 1"
+      - "ĐU PHƯỜNG MÓNG CÁI 1"
+      - "ĐẢNG BỘ PHƯỜNG MÓNG CÁI 1"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG MÓNG CÁI 1"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 1"
+      - "ỦY BAN MTTQVN PHƯỜNG MÓNG CÁI 1"
+      - "UBMTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 1"
+      - "UBMTTQVN PHƯỜNG MÓNG CÁI 1"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 1"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 1"
+
+  - name: "CÔNG AN PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "CA PHƯỜNG MÓNG CÁI 1"
+      - "CÔNG AN CẤP XÃ PHƯỜNG MÓNG CÁI 1"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "BAN CHQS PHƯỜNG MÓNG CÁI 1"
+      - "BCHQS PHƯỜNG MÓNG CÁI 1"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG MÓNG CÁI 1"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG MÓNG CÁI 1"
+      - "VP HĐND VÀ UBND PHƯỜNG MÓNG CÁI 1"
+      - "VP HĐND&UBND PHƯỜNG MÓNG CÁI 1"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG MÓNG CÁI 1"
+      - "PHÒNG VH-XH PHƯỜNG MÓNG CÁI 1"
+      - "PHÒNG VHXH PHƯỜNG MÓNG CÁI 1"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 1"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 1"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG MÓNG CÁI 1"
+      - "PHÒNG KTHTĐT PHƯỜNG MÓNG CÁI 1"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG MÓNG CÁI 1"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG MÓNG CÁI 1"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 1"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 1"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 1"
+      - "TTCƯDVSNC PHƯỜNG MÓNG CÁI 1"
+      - "TTCUDVSNC PHƯỜNG MÓNG CÁI 1"
+      - "TT CƯDVSNC PHƯỜNG MÓNG CÁI 1"
+      - "TT CUDVSNC PHƯỜNG MÓNG CÁI 1"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG MÓNG CÁI 1"
+      - "TTPVHCC PHƯỜNG MÓNG CÁI 1"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 1"
+
+  - name: "ĐẢNG ỦY PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG MÓNG CÁI 2"
+      - "ĐU PHƯỜNG MÓNG CÁI 2"
+      - "ĐẢNG BỘ PHƯỜNG MÓNG CÁI 2"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG MÓNG CÁI 2"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 2"
+      - "ỦY BAN MTTQVN PHƯỜNG MÓNG CÁI 2"
+      - "UBMTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 2"
+      - "UBMTTQVN PHƯỜNG MÓNG CÁI 2"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 2"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 2"
+
+  - name: "CÔNG AN PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "CA PHƯỜNG MÓNG CÁI 2"
+      - "CÔNG AN CẤP XÃ PHƯỜNG MÓNG CÁI 2"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "BAN CHQS PHƯỜNG MÓNG CÁI 2"
+      - "BCHQS PHƯỜNG MÓNG CÁI 2"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG MÓNG CÁI 2"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG MÓNG CÁI 2"
+      - "VP HĐND VÀ UBND PHƯỜNG MÓNG CÁI 2"
+      - "VP HĐND&UBND PHƯỜNG MÓNG CÁI 2"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG MÓNG CÁI 2"
+      - "PHÒNG VH-XH PHƯỜNG MÓNG CÁI 2"
+      - "PHÒNG VHXH PHƯỜNG MÓNG CÁI 2"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 2"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 2"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG MÓNG CÁI 2"
+      - "PHÒNG KTHTĐT PHƯỜNG MÓNG CÁI 2"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG MÓNG CÁI 2"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG MÓNG CÁI 2"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 2"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 2"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 2"
+      - "TTCƯDVSNC PHƯỜNG MÓNG CÁI 2"
+      - "TTCUDVSNC PHƯỜNG MÓNG CÁI 2"
+      - "TT CƯDVSNC PHƯỜNG MÓNG CÁI 2"
+      - "TT CUDVSNC PHƯỜNG MÓNG CÁI 2"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG MÓNG CÁI 2"
+      - "TTPVHCC PHƯỜNG MÓNG CÁI 2"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 2"
+
+  - name: "ĐẢNG ỦY PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "ĐẢNG UỶ PHƯỜNG MÓNG CÁI 3"
+      - "ĐU PHƯỜNG MÓNG CÁI 3"
+      - "ĐẢNG BỘ PHƯỜNG MÓNG CÁI 3"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ PHƯỜNG MÓNG CÁI 3"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 3"
+      - "ỦY BAN MTTQVN PHƯỜNG MÓNG CÁI 3"
+      - "UBMTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 3"
+      - "UBMTTQVN PHƯỜNG MÓNG CÁI 3"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM PHƯỜNG MÓNG CÁI 3"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM PHƯỜNG MÓNG CÁI 3"
+
+  - name: "CÔNG AN PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "CA PHƯỜNG MÓNG CÁI 3"
+      - "CÔNG AN CẤP XÃ PHƯỜNG MÓNG CÁI 3"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "BAN CHQS PHƯỜNG MÓNG CÁI 3"
+      - "BCHQS PHƯỜNG MÓNG CÁI 3"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND PHƯỜNG MÓNG CÁI 3"
+      - "VĂN PHÒNG HĐND - UBND PHƯỜNG MÓNG CÁI 3"
+      - "VP HĐND VÀ UBND PHƯỜNG MÓNG CÁI 3"
+      - "VP HĐND&UBND PHƯỜNG MÓNG CÁI 3"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI PHƯỜNG MÓNG CÁI 3"
+      - "PHÒNG VH-XH PHƯỜNG MÓNG CÁI 3"
+      - "PHÒNG VHXH PHƯỜNG MÓNG CÁI 3"
+
+  - name: "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "PHÒNG KINH TẾ HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 3"
+      - "PHÒNG KINH TẾ - HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG MÓNG CÁI 3"
+      - "PHÒNG KT-HT-ĐT PHƯỜNG MÓNG CÁI 3"
+      - "PHÒNG KTHTĐT PHƯỜNG MÓNG CÁI 3"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG PHƯỜNG MÓNG CÁI 3"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP PHƯỜNG MÓNG CÁI 3"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 3"
+      - "TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 3"
+      - "TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 3"
+      - "TTCƯDVSNC PHƯỜNG MÓNG CÁI 3"
+      - "TTCUDVSNC PHƯỜNG MÓNG CÁI 3"
+      - "TT CƯDVSNC PHƯỜNG MÓNG CÁI 3"
+      - "TT CUDVSNC PHƯỜNG MÓNG CÁI 3"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "TRUNG TÂM PVHCC PHƯỜNG MÓNG CÁI 3"
+      - "TTPVHCC PHƯỜNG MÓNG CÁI 3"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG PHƯỜNG MÓNG CÁI 3"
+
+  - name: "ĐẢNG ỦY ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "ĐẢNG UỶ ĐẶC KHU VÂN ĐỒN"
+      - "ĐU ĐẶC KHU VÂN ĐỒN"
+      - "ĐẢNG BỘ ĐẶC KHU VÂN ĐỒN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ ĐẶC KHU VÂN ĐỒN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM ĐẶC KHU VÂN ĐỒN"
+      - "ỦY BAN MTTQVN ĐẶC KHU VÂN ĐỒN"
+      - "UBMTTQ VIỆT NAM ĐẶC KHU VÂN ĐỒN"
+      - "UBMTTQVN ĐẶC KHU VÂN ĐỒN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM ĐẶC KHU VÂN ĐỒN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM ĐẶC KHU VÂN ĐỒN"
+
+  - name: "CÔNG AN ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "CA ĐẶC KHU VÂN ĐỒN"
+      - "CÔNG AN CẤP XÃ ĐẶC KHU VÂN ĐỒN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "BAN CHQS ĐẶC KHU VÂN ĐỒN"
+      - "BCHQS ĐẶC KHU VÂN ĐỒN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND ĐẶC KHU VÂN ĐỒN"
+      - "VĂN PHÒNG HĐND - UBND ĐẶC KHU VÂN ĐỒN"
+      - "VP HĐND VÀ UBND ĐẶC KHU VÂN ĐỒN"
+      - "VP HĐND&UBND ĐẶC KHU VÂN ĐỒN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI ĐẶC KHU VÂN ĐỒN"
+      - "PHÒNG VH-XH ĐẶC KHU VÂN ĐỒN"
+      - "PHÒNG VHXH ĐẶC KHU VÂN ĐỒN"
+
+  - name: "PHÒNG KINH TẾ ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "PHÒNG KT ĐẶC KHU VÂN ĐỒN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG ĐẶC KHU VÂN ĐỒN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP ĐẶC KHU VÂN ĐỒN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG ĐẶC KHU VÂN ĐỒN"
+      - "TRUNG TÂM CƯDVSNC ĐẶC KHU VÂN ĐỒN"
+      - "TRUNG TÂM CUDVSNC ĐẶC KHU VÂN ĐỒN"
+      - "TTCƯDVSNC ĐẶC KHU VÂN ĐỒN"
+      - "TTCUDVSNC ĐẶC KHU VÂN ĐỒN"
+      - "TT CƯDVSNC ĐẶC KHU VÂN ĐỒN"
+      - "TT CUDVSNC ĐẶC KHU VÂN ĐỒN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "TRUNG TÂM PVHCC ĐẶC KHU VÂN ĐỒN"
+      - "TTPVHCC ĐẶC KHU VÂN ĐỒN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG ĐẶC KHU VÂN ĐỒN"
+
+  - name: "ĐẢNG ỦY ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "ĐẢNG UỶ ĐẶC KHU CÔ TÔ"
+      - "ĐU ĐẶC KHU CÔ TÔ"
+      - "ĐẢNG BỘ ĐẶC KHU CÔ TÔ"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ ĐẶC KHU CÔ TÔ"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM ĐẶC KHU CÔ TÔ"
+      - "ỦY BAN MTTQVN ĐẶC KHU CÔ TÔ"
+      - "UBMTTQ VIỆT NAM ĐẶC KHU CÔ TÔ"
+      - "UBMTTQVN ĐẶC KHU CÔ TÔ"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM ĐẶC KHU CÔ TÔ"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM ĐẶC KHU CÔ TÔ"
+
+  - name: "CÔNG AN ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "CA ĐẶC KHU CÔ TÔ"
+      - "CÔNG AN CẤP XÃ ĐẶC KHU CÔ TÔ"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "BAN CHQS ĐẶC KHU CÔ TÔ"
+      - "BCHQS ĐẶC KHU CÔ TÔ"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND ĐẶC KHU CÔ TÔ"
+      - "VĂN PHÒNG HĐND - UBND ĐẶC KHU CÔ TÔ"
+      - "VP HĐND VÀ UBND ĐẶC KHU CÔ TÔ"
+      - "VP HĐND&UBND ĐẶC KHU CÔ TÔ"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI ĐẶC KHU CÔ TÔ"
+      - "PHÒNG VH-XH ĐẶC KHU CÔ TÔ"
+      - "PHÒNG VHXH ĐẶC KHU CÔ TÔ"
+
+  - name: "PHÒNG KINH TẾ ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "PHÒNG KT ĐẶC KHU CÔ TÔ"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG ĐẶC KHU CÔ TÔ"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP ĐẶC KHU CÔ TÔ"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG ĐẶC KHU CÔ TÔ"
+      - "TRUNG TÂM CƯDVSNC ĐẶC KHU CÔ TÔ"
+      - "TRUNG TÂM CUDVSNC ĐẶC KHU CÔ TÔ"
+      - "TTCƯDVSNC ĐẶC KHU CÔ TÔ"
+      - "TTCUDVSNC ĐẶC KHU CÔ TÔ"
+      - "TT CƯDVSNC ĐẶC KHU CÔ TÔ"
+      - "TT CUDVSNC ĐẶC KHU CÔ TÔ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "TRUNG TÂM PVHCC ĐẶC KHU CÔ TÔ"
+      - "TTPVHCC ĐẶC KHU CÔ TÔ"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG ĐẶC KHU CÔ TÔ"
+
+  - name: "ĐẢNG ỦY XÃ CÁI CHIÊN"
+    aliases:
+      - "ĐẢNG UỶ XÃ CÁI CHIÊN"
+      - "ĐU XÃ CÁI CHIÊN"
+      - "ĐẢNG BỘ XÃ CÁI CHIÊN"
+      - "BAN CHẤP HÀNH ĐẢNG BỘ XÃ CÁI CHIÊN"
+
+  - name: "ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ CÁI CHIÊN"
+    aliases:
+      - "ỦY BAN MTTQ VIỆT NAM XÃ CÁI CHIÊN"
+      - "ỦY BAN MTTQVN XÃ CÁI CHIÊN"
+      - "UBMTTQ VIỆT NAM XÃ CÁI CHIÊN"
+      - "UBMTTQVN XÃ CÁI CHIÊN"
+      - "MẶT TRẬN TỔ QUỐC VIỆT NAM XÃ CÁI CHIÊN"
+      - "BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ CÁI CHIÊN"
+
+  - name: "CÔNG AN XÃ CÁI CHIÊN"
+    aliases:
+      - "CA XÃ CÁI CHIÊN"
+      - "CÔNG AN CẤP XÃ XÃ CÁI CHIÊN"
+
+  - name: "BAN CHỈ HUY QUÂN SỰ XÃ CÁI CHIÊN"
+    aliases:
+      - "BAN CHQS XÃ CÁI CHIÊN"
+      - "BCHQS XÃ CÁI CHIÊN"
+
+  - name: "VĂN PHÒNG HĐND VÀ UBND XÃ CÁI CHIÊN"
+    aliases:
+      - "VĂN PHÒNG HĐND&UBND XÃ CÁI CHIÊN"
+      - "VĂN PHÒNG HĐND - UBND XÃ CÁI CHIÊN"
+      - "VP HĐND VÀ UBND XÃ CÁI CHIÊN"
+      - "VP HĐND&UBND XÃ CÁI CHIÊN"
+
+  - name: "PHÒNG VĂN HÓA - XÃ HỘI XÃ CÁI CHIÊN"
+    aliases:
+      - "PHÒNG VĂN HÓA – XÃ HỘI XÃ CÁI CHIÊN"
+      - "PHÒNG VH-XH XÃ CÁI CHIÊN"
+      - "PHÒNG VHXH XÃ CÁI CHIÊN"
+
+  - name: "PHÒNG KINH TẾ XÃ CÁI CHIÊN"
+    aliases:
+      - "PHÒNG KT XÃ CÁI CHIÊN"
+
+  - name: "TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ CÁI CHIÊN"
+    aliases:
+      - "TRUNG TÂM CUNG ỨNG DỊCH VỤ CÔNG XÃ CÁI CHIÊN"
+      - "TRUNG TÂM DỊCH VỤ TỔNG HỢP XÃ CÁI CHIÊN"
+      - "TRUNG TÂM SỰ NGHIỆP CÔNG XÃ CÁI CHIÊN"
+      - "TRUNG TÂM CƯDVSNC XÃ CÁI CHIÊN"
+      - "TRUNG TÂM CUDVSNC XÃ CÁI CHIÊN"
+      - "TTCƯDVSNC XÃ CÁI CHIÊN"
+      - "TTCUDVSNC XÃ CÁI CHIÊN"
+      - "TT CƯDVSNC XÃ CÁI CHIÊN"
+      - "TT CUDVSNC XÃ CÁI CHIÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "20/CV-BCĐ 17/10/2025; national model, exact local naming not checked"
+
+  - name: "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ CÁI CHIÊN"
+    aliases:
+      - "TRUNG TÂM PVHCC XÃ CÁI CHIÊN"
+      - "TTPVHCC XÃ CÁI CHIÊN"
+      - "TRUNG TÂM HÀNH CHÍNH CÔNG XÃ CÁI CHIÊN"
+
+
+# Bổ sung Trạm Y tế, Ban QLDA và biến thể phòng chuyên môn; xem CATALOG_RESEARCH_2026-12.md
+  - name: "TRẠM Y TẾ PHƯỜNG AN SINH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG AN SINH"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG AN SINH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG AN SINH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG AN SINH"
+      - "BAN QLDA ĐTXD PHƯỜNG AN SINH"
+      - "BAN QLDA PHƯỜNG AN SINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG ĐÔNG TRIỀU"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG ĐÔNG TRIỀU"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG ĐÔNG TRIỀU"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG ĐÔNG TRIỀU"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG ĐÔNG TRIỀU"
+      - "BAN QLDA ĐTXD PHƯỜNG ĐÔNG TRIỀU"
+      - "BAN QLDA PHƯỜNG ĐÔNG TRIỀU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG BÌNH KHÊ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG BÌNH KHÊ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG BÌNH KHÊ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG BÌNH KHÊ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG BÌNH KHÊ"
+      - "BAN QLDA ĐTXD PHƯỜNG BÌNH KHÊ"
+      - "BAN QLDA PHƯỜNG BÌNH KHÊ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG MẠO KHÊ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG MẠO KHÊ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG MẠO KHÊ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG MẠO KHÊ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG MẠO KHÊ"
+      - "BAN QLDA ĐTXD PHƯỜNG MẠO KHÊ"
+      - "BAN QLDA PHƯỜNG MẠO KHÊ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HOÀNG QUẾ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HOÀNG QUẾ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HOÀNG QUẾ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HOÀNG QUẾ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HOÀNG QUẾ"
+      - "BAN QLDA ĐTXD PHƯỜNG HOÀNG QUẾ"
+      - "BAN QLDA PHƯỜNG HOÀNG QUẾ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG YÊN TỬ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG YÊN TỬ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG YÊN TỬ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG YÊN TỬ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG YÊN TỬ"
+      - "BAN QLDA ĐTXD PHƯỜNG YÊN TỬ"
+      - "BAN QLDA PHƯỜNG YÊN TỬ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG VÀNG DANH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG VÀNG DANH"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG VÀNG DANH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG VÀNG DANH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG VÀNG DANH"
+      - "BAN QLDA ĐTXD PHƯỜNG VÀNG DANH"
+      - "BAN QLDA PHƯỜNG VÀNG DANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG UÔNG BÍ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG UÔNG BÍ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG UÔNG BÍ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG UÔNG BÍ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG UÔNG BÍ"
+      - "BAN QLDA ĐTXD PHƯỜNG UÔNG BÍ"
+      - "BAN QLDA PHƯỜNG UÔNG BÍ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG ĐÔNG MAI"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG ĐÔNG MAI"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG ĐÔNG MAI"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG ĐÔNG MAI"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG ĐÔNG MAI"
+      - "BAN QLDA ĐTXD PHƯỜNG ĐÔNG MAI"
+      - "BAN QLDA PHƯỜNG ĐÔNG MAI"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HIỆP HÒA"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HIỆP HÒA"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HIỆP HÒA"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HIỆP HÒA"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HIỆP HÒA"
+      - "BAN QLDA ĐTXD PHƯỜNG HIỆP HÒA"
+      - "BAN QLDA PHƯỜNG HIỆP HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG QUẢNG YÊN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG QUẢNG YÊN"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG QUẢNG YÊN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG QUẢNG YÊN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG QUẢNG YÊN"
+      - "BAN QLDA ĐTXD PHƯỜNG QUẢNG YÊN"
+      - "BAN QLDA PHƯỜNG QUẢNG YÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HÀ AN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HÀ AN"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HÀ AN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HÀ AN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HÀ AN"
+      - "BAN QLDA ĐTXD PHƯỜNG HÀ AN"
+      - "BAN QLDA PHƯỜNG HÀ AN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG PHONG CỐC"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG PHONG CỐC"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG PHONG CỐC"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG PHONG CỐC"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG PHONG CỐC"
+      - "BAN QLDA ĐTXD PHƯỜNG PHONG CỐC"
+      - "BAN QLDA PHƯỜNG PHONG CỐC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG LIÊN HÒA"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG LIÊN HÒA"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG LIÊN HÒA"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG LIÊN HÒA"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG LIÊN HÒA"
+      - "BAN QLDA ĐTXD PHƯỜNG LIÊN HÒA"
+      - "BAN QLDA PHƯỜNG LIÊN HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG TUẦN CHÂU"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG TUẦN CHÂU"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG TUẦN CHÂU"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG TUẦN CHÂU"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG TUẦN CHÂU"
+      - "BAN QLDA ĐTXD PHƯỜNG TUẦN CHÂU"
+      - "BAN QLDA PHƯỜNG TUẦN CHÂU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG VIỆT HƯNG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG VIỆT HƯNG"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG VIỆT HƯNG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG VIỆT HƯNG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG VIỆT HƯNG"
+      - "BAN QLDA ĐTXD PHƯỜNG VIỆT HƯNG"
+      - "BAN QLDA PHƯỜNG VIỆT HƯNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG BÃI CHÁY"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG BÃI CHÁY"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG BÃI CHÁY"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG BÃI CHÁY"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG BÃI CHÁY"
+      - "BAN QLDA ĐTXD PHƯỜNG BÃI CHÁY"
+      - "BAN QLDA PHƯỜNG BÃI CHÁY"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HÀ TU"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HÀ TU"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HÀ TU"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HÀ TU"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HÀ TU"
+      - "BAN QLDA ĐTXD PHƯỜNG HÀ TU"
+      - "BAN QLDA PHƯỜNG HÀ TU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HÀ LẦM"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HÀ LẦM"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HÀ LẦM"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HÀ LẦM"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HÀ LẦM"
+      - "BAN QLDA ĐTXD PHƯỜNG HÀ LẦM"
+      - "BAN QLDA PHƯỜNG HÀ LẦM"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG CAO XANH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG CAO XANH"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG CAO XANH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG CAO XANH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG CAO XANH"
+      - "BAN QLDA ĐTXD PHƯỜNG CAO XANH"
+      - "BAN QLDA PHƯỜNG CAO XANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HỒNG GAI"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HỒNG GAI"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HỒNG GAI"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HỒNG GAI"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HỒNG GAI"
+      - "BAN QLDA ĐTXD PHƯỜNG HỒNG GAI"
+      - "BAN QLDA PHƯỜNG HỒNG GAI"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HẠ LONG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HẠ LONG"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HẠ LONG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HẠ LONG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HẠ LONG"
+      - "BAN QLDA ĐTXD PHƯỜNG HẠ LONG"
+      - "BAN QLDA PHƯỜNG HẠ LONG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG HOÀNH BỒ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG HOÀNH BỒ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG HOÀNH BỒ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG HOÀNH BỒ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG HOÀNH BỒ"
+      - "BAN QLDA ĐTXD PHƯỜNG HOÀNH BỒ"
+      - "BAN QLDA PHƯỜNG HOÀNH BỒ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ QUẢNG LA"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ QUẢNG LA"
+      - "TRẠM Y TẾ CẤP XÃ XÃ QUẢNG LA"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ QUẢNG LA"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ QUẢNG LA"
+      - "BAN QLDA ĐTXD XÃ QUẢNG LA"
+      - "BAN QLDA XÃ QUẢNG LA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ THỐNG NHẤT"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ THỐNG NHẤT"
+      - "TRẠM Y TẾ CẤP XÃ XÃ THỐNG NHẤT"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ THỐNG NHẤT"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ THỐNG NHẤT"
+      - "BAN QLDA ĐTXD XÃ THỐNG NHẤT"
+      - "BAN QLDA XÃ THỐNG NHẤT"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG MÔNG DƯƠNG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG MÔNG DƯƠNG"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG MÔNG DƯƠNG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG MÔNG DƯƠNG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG MÔNG DƯƠNG"
+      - "BAN QLDA ĐTXD PHƯỜNG MÔNG DƯƠNG"
+      - "BAN QLDA PHƯỜNG MÔNG DƯƠNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG QUANG HANH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG QUANG HANH"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG QUANG HANH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG QUANG HANH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG QUANG HANH"
+      - "BAN QLDA ĐTXD PHƯỜNG QUANG HANH"
+      - "BAN QLDA PHƯỜNG QUANG HANH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG CẨM PHẢ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG CẨM PHẢ"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG CẨM PHẢ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG CẨM PHẢ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG CẨM PHẢ"
+      - "BAN QLDA ĐTXD PHƯỜNG CẨM PHẢ"
+      - "BAN QLDA PHƯỜNG CẨM PHẢ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG CỬA ÔNG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG CỬA ÔNG"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG CỬA ÔNG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG CỬA ÔNG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG CỬA ÔNG"
+      - "BAN QLDA ĐTXD PHƯỜNG CỬA ÔNG"
+      - "BAN QLDA PHƯỜNG CỬA ÔNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ HẢI HÒA"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ HẢI HÒA"
+      - "TRẠM Y TẾ CẤP XÃ XÃ HẢI HÒA"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ HẢI HÒA"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ HẢI HÒA"
+      - "BAN QLDA ĐTXD XÃ HẢI HÒA"
+      - "BAN QLDA XÃ HẢI HÒA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ TIÊN YÊN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ TIÊN YÊN"
+      - "TRẠM Y TẾ CẤP XÃ XÃ TIÊN YÊN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ TIÊN YÊN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ TIÊN YÊN"
+      - "BAN QLDA ĐTXD XÃ TIÊN YÊN"
+      - "BAN QLDA XÃ TIÊN YÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ ĐIỀN XÁ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ ĐIỀN XÁ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ ĐIỀN XÁ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ ĐIỀN XÁ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ ĐIỀN XÁ"
+      - "BAN QLDA ĐTXD XÃ ĐIỀN XÁ"
+      - "BAN QLDA XÃ ĐIỀN XÁ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ ĐÔNG NGŨ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ ĐÔNG NGŨ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ ĐÔNG NGŨ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ ĐÔNG NGŨ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ ĐÔNG NGŨ"
+      - "BAN QLDA ĐTXD XÃ ĐÔNG NGŨ"
+      - "BAN QLDA XÃ ĐÔNG NGŨ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ HẢI LẠNG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ HẢI LẠNG"
+      - "TRẠM Y TẾ CẤP XÃ XÃ HẢI LẠNG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ HẢI LẠNG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ HẢI LẠNG"
+      - "BAN QLDA ĐTXD XÃ HẢI LẠNG"
+      - "BAN QLDA XÃ HẢI LẠNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ LƯƠNG MINH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ LƯƠNG MINH"
+      - "TRẠM Y TẾ CẤP XÃ XÃ LƯƠNG MINH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ LƯƠNG MINH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ LƯƠNG MINH"
+      - "BAN QLDA ĐTXD XÃ LƯƠNG MINH"
+      - "BAN QLDA XÃ LƯƠNG MINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ KỲ THƯỢNG"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ KỲ THƯỢNG"
+      - "TRẠM Y TẾ CẤP XÃ XÃ KỲ THƯỢNG"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ KỲ THƯỢNG"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ KỲ THƯỢNG"
+      - "BAN QLDA ĐTXD XÃ KỲ THƯỢNG"
+      - "BAN QLDA XÃ KỲ THƯỢNG"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ BA CHẼ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ BA CHẼ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ BA CHẼ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ BA CHẼ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ BA CHẼ"
+      - "BAN QLDA ĐTXD XÃ BA CHẼ"
+      - "BAN QLDA XÃ BA CHẼ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ QUẢNG TÂN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ QUẢNG TÂN"
+      - "TRẠM Y TẾ CẤP XÃ XÃ QUẢNG TÂN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ QUẢNG TÂN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ QUẢNG TÂN"
+      - "BAN QLDA ĐTXD XÃ QUẢNG TÂN"
+      - "BAN QLDA XÃ QUẢNG TÂN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ ĐẦM HÀ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ ĐẦM HÀ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ ĐẦM HÀ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ ĐẦM HÀ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ ĐẦM HÀ"
+      - "BAN QLDA ĐTXD XÃ ĐẦM HÀ"
+      - "BAN QLDA XÃ ĐẦM HÀ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ QUẢNG HÀ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ QUẢNG HÀ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ QUẢNG HÀ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ QUẢNG HÀ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ QUẢNG HÀ"
+      - "BAN QLDA ĐTXD XÃ QUẢNG HÀ"
+      - "BAN QLDA XÃ QUẢNG HÀ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ ĐƯỜNG HOA"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ ĐƯỜNG HOA"
+      - "TRẠM Y TẾ CẤP XÃ XÃ ĐƯỜNG HOA"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ ĐƯỜNG HOA"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ ĐƯỜNG HOA"
+      - "BAN QLDA ĐTXD XÃ ĐƯỜNG HOA"
+      - "BAN QLDA XÃ ĐƯỜNG HOA"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ QUẢNG ĐỨC"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ QUẢNG ĐỨC"
+      - "TRẠM Y TẾ CẤP XÃ XÃ QUẢNG ĐỨC"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ QUẢNG ĐỨC"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ QUẢNG ĐỨC"
+      - "BAN QLDA ĐTXD XÃ QUẢNG ĐỨC"
+      - "BAN QLDA XÃ QUẢNG ĐỨC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ HOÀNH MÔ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ HOÀNH MÔ"
+      - "TRẠM Y TẾ CẤP XÃ XÃ HOÀNH MÔ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ HOÀNH MÔ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ HOÀNH MÔ"
+      - "BAN QLDA ĐTXD XÃ HOÀNH MÔ"
+      - "BAN QLDA XÃ HOÀNH MÔ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ LỤC HỒN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ LỤC HỒN"
+      - "TRẠM Y TẾ CẤP XÃ XÃ LỤC HỒN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ LỤC HỒN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ LỤC HỒN"
+      - "BAN QLDA ĐTXD XÃ LỤC HỒN"
+      - "BAN QLDA XÃ LỤC HỒN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ BÌNH LIÊU"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ BÌNH LIÊU"
+      - "TRẠM Y TẾ CẤP XÃ XÃ BÌNH LIÊU"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ BÌNH LIÊU"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ BÌNH LIÊU"
+      - "BAN QLDA ĐTXD XÃ BÌNH LIÊU"
+      - "BAN QLDA XÃ BÌNH LIÊU"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ HẢI SƠN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ HẢI SƠN"
+      - "TRẠM Y TẾ CẤP XÃ XÃ HẢI SƠN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ HẢI SƠN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ HẢI SƠN"
+      - "BAN QLDA ĐTXD XÃ HẢI SƠN"
+      - "BAN QLDA XÃ HẢI SƠN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ HẢI NINH"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ HẢI NINH"
+      - "TRẠM Y TẾ CẤP XÃ XÃ HẢI NINH"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ HẢI NINH"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ HẢI NINH"
+      - "BAN QLDA ĐTXD XÃ HẢI NINH"
+      - "BAN QLDA XÃ HẢI NINH"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ VĨNH THỰC"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ VĨNH THỰC"
+      - "TRẠM Y TẾ CẤP XÃ XÃ VĨNH THỰC"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ VĨNH THỰC"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ VĨNH THỰC"
+      - "BAN QLDA ĐTXD XÃ VĨNH THỰC"
+      - "BAN QLDA XÃ VĨNH THỰC"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG MÓNG CÁI 1"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG MÓNG CÁI 1"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG MÓNG CÁI 1"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG MÓNG CÁI 1"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG MÓNG CÁI 1"
+      - "BAN QLDA ĐTXD PHƯỜNG MÓNG CÁI 1"
+      - "BAN QLDA PHƯỜNG MÓNG CÁI 1"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG MÓNG CÁI 2"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG MÓNG CÁI 2"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG MÓNG CÁI 2"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG MÓNG CÁI 2"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG MÓNG CÁI 2"
+      - "BAN QLDA ĐTXD PHƯỜNG MÓNG CÁI 2"
+      - "BAN QLDA PHƯỜNG MÓNG CÁI 2"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ PHƯỜNG MÓNG CÁI 3"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT PHƯỜNG MÓNG CÁI 3"
+      - "TRẠM Y TẾ CẤP XÃ PHƯỜNG MÓNG CÁI 3"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG PHƯỜNG MÓNG CÁI 3"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN PHƯỜNG MÓNG CÁI 3"
+      - "BAN QLDA ĐTXD PHƯỜNG MÓNG CÁI 3"
+      - "BAN QLDA PHƯỜNG MÓNG CÁI 3"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ ĐẶC KHU VÂN ĐỒN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT ĐẶC KHU VÂN ĐỒN"
+      - "TRẠM Y TẾ CẤP XÃ ĐẶC KHU VÂN ĐỒN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG ĐẶC KHU VÂN ĐỒN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN ĐẶC KHU VÂN ĐỒN"
+      - "BAN QLDA ĐTXD ĐẶC KHU VÂN ĐỒN"
+      - "BAN QLDA ĐẶC KHU VÂN ĐỒN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ ĐẶC KHU CÔ TÔ"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT ĐẶC KHU CÔ TÔ"
+      - "TRẠM Y TẾ CẤP XÃ ĐẶC KHU CÔ TÔ"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG ĐẶC KHU CÔ TÔ"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN ĐẶC KHU CÔ TÔ"
+      - "BAN QLDA ĐTXD ĐẶC KHU CÔ TÔ"
+      - "BAN QLDA ĐẶC KHU CÔ TÔ"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+  - name: "TRẠM Y TẾ XÃ CÁI CHIÊN"
+    verification_status: model_alias_requires_local_confirmation
+    source_basis: "Mẫu tên cấp xã; cơ cấu trạm y tế được sắp xếp theo quyết định địa phương, có thể tổ chức lại hoặc có điểm trạm."
+    aliases:
+      - "TYT XÃ CÁI CHIÊN"
+      - "TRẠM Y TẾ CẤP XÃ XÃ CÁI CHIÊN"
+
+  - name: "BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ CÁI CHIÊN"
+    aliases:
+      - "BAN QUẢN LÝ DỰ ÁN XÃ CÁI CHIÊN"
+      - "BAN QLDA ĐTXD XÃ CÁI CHIÊN"
+      - "BAN QLDA XÃ CÁI CHIÊN"
+    verification_status: "model_alias_requires_local_confirmation"
+    source_basis: "National/local policy permits project-management units at commune level; confirm the local establishment decision."
+
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG AN SINH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG AN SINH
+      - TRUNG TÂM CUDVSNC PHƯỜNG AN SINH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG TRIỀU
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG ĐÔNG TRIỀU
+      - TRUNG TÂM CUDVSNC PHƯỜNG ĐÔNG TRIỀU
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG BÌNH KHÊ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG BÌNH KHÊ
+      - TRUNG TÂM CUDVSNC PHƯỜNG BÌNH KHÊ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MẠO KHÊ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG MẠO KHÊ
+      - TRUNG TÂM CUDVSNC PHƯỜNG MẠO KHÊ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HOÀNG QUẾ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HOÀNG QUẾ
+      - TRUNG TÂM CUDVSNC PHƯỜNG HOÀNG QUẾ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG YÊN TỬ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG YÊN TỬ
+      - TRUNG TÂM CUDVSNC PHƯỜNG YÊN TỬ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG VÀNG DANH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG VÀNG DANH
+      - TRUNG TÂM CUDVSNC PHƯỜNG VÀNG DANH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG UÔNG BÍ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG UÔNG BÍ
+      - TRUNG TÂM CUDVSNC PHƯỜNG UÔNG BÍ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG ĐÔNG MAI
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG ĐÔNG MAI
+      - TRUNG TÂM CUDVSNC PHƯỜNG ĐÔNG MAI
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HIỆP HÒA
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HIỆP HÒA
+      - TRUNG TÂM CUDVSNC PHƯỜNG HIỆP HÒA
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG QUẢNG YÊN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG QUẢNG YÊN
+      - TRUNG TÂM CUDVSNC PHƯỜNG QUẢNG YÊN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ AN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HÀ AN
+      - TRUNG TÂM CUDVSNC PHƯỜNG HÀ AN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG PHONG CỐC
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG PHONG CỐC
+      - TRUNG TÂM CUDVSNC PHƯỜNG PHONG CỐC
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG LIÊN HÒA
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG LIÊN HÒA
+      - TRUNG TÂM CUDVSNC PHƯỜNG LIÊN HÒA
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG TUẦN CHÂU
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG TUẦN CHÂU
+      - TRUNG TÂM CUDVSNC PHƯỜNG TUẦN CHÂU
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG VIỆT HƯNG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG VIỆT HƯNG
+      - TRUNG TÂM CUDVSNC PHƯỜNG VIỆT HƯNG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG BÃI CHÁY
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG BÃI CHÁY
+      - TRUNG TÂM CUDVSNC PHƯỜNG BÃI CHÁY
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ TU
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HÀ TU
+      - TRUNG TÂM CUDVSNC PHƯỜNG HÀ TU
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HÀ LẦM
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HÀ LẦM
+      - TRUNG TÂM CUDVSNC PHƯỜNG HÀ LẦM
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CAO XANH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG CAO XANH
+      - TRUNG TÂM CUDVSNC PHƯỜNG CAO XANH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HỒNG GAI
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HỒNG GAI
+      - TRUNG TÂM CUDVSNC PHƯỜNG HỒNG GAI
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HẠ LONG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HẠ LONG
+      - TRUNG TÂM CUDVSNC PHƯỜNG HẠ LONG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG HOÀNH BỒ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG HOÀNH BỒ
+      - TRUNG TÂM CUDVSNC PHƯỜNG HOÀNH BỒ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG LA
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ QUẢNG LA
+      - TRUNG TÂM CUDVSNC XÃ QUẢNG LA
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ THỐNG NHẤT
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ THỐNG NHẤT
+      - TRUNG TÂM CUDVSNC XÃ THỐNG NHẤT
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÔNG DƯƠNG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG MÔNG DƯƠNG
+      - TRUNG TÂM CUDVSNC PHƯỜNG MÔNG DƯƠNG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG QUANG HANH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG QUANG HANH
+      - TRUNG TÂM CUDVSNC PHƯỜNG QUANG HANH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CẨM PHẢ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG CẨM PHẢ
+      - TRUNG TÂM CUDVSNC PHƯỜNG CẨM PHẢ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG CỬA ÔNG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG CỬA ÔNG
+      - TRUNG TÂM CUDVSNC PHƯỜNG CỬA ÔNG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI HÒA
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ HẢI HÒA
+      - TRUNG TÂM CUDVSNC XÃ HẢI HÒA
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ TIÊN YÊN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ TIÊN YÊN
+      - TRUNG TÂM CUDVSNC XÃ TIÊN YÊN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐIỀN XÁ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ ĐIỀN XÁ
+      - TRUNG TÂM CUDVSNC XÃ ĐIỀN XÁ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐÔNG NGŨ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ ĐÔNG NGŨ
+      - TRUNG TÂM CUDVSNC XÃ ĐÔNG NGŨ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI LẠNG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ HẢI LẠNG
+      - TRUNG TÂM CUDVSNC XÃ HẢI LẠNG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ LƯƠNG MINH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ LƯƠNG MINH
+      - TRUNG TÂM CUDVSNC XÃ LƯƠNG MINH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ KỲ THƯỢNG
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ KỲ THƯỢNG
+      - TRUNG TÂM CUDVSNC XÃ KỲ THƯỢNG
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ BA CHẼ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ BA CHẼ
+      - TRUNG TÂM CUDVSNC XÃ BA CHẼ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG TÂN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ QUẢNG TÂN
+      - TRUNG TÂM CUDVSNC XÃ QUẢNG TÂN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐẦM HÀ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ ĐẦM HÀ
+      - TRUNG TÂM CUDVSNC XÃ ĐẦM HÀ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG HÀ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ QUẢNG HÀ
+      - TRUNG TÂM CUDVSNC XÃ QUẢNG HÀ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ ĐƯỜNG HOA
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ ĐƯỜNG HOA
+      - TRUNG TÂM CUDVSNC XÃ ĐƯỜNG HOA
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ QUẢNG ĐỨC
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ QUẢNG ĐỨC
+      - TRUNG TÂM CUDVSNC XÃ QUẢNG ĐỨC
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HOÀNH MÔ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ HOÀNH MÔ
+      - TRUNG TÂM CUDVSNC XÃ HOÀNH MÔ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ LỤC HỒN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ LỤC HỒN
+      - TRUNG TÂM CUDVSNC XÃ LỤC HỒN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ BÌNH LIÊU
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ BÌNH LIÊU
+      - TRUNG TÂM CUDVSNC XÃ BÌNH LIÊU
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI SƠN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ HẢI SƠN
+      - TRUNG TÂM CUDVSNC XÃ HẢI SƠN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ HẢI NINH
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ HẢI NINH
+      - TRUNG TÂM CUDVSNC XÃ HẢI NINH
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ VĨNH THỰC
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ VĨNH THỰC
+      - TRUNG TÂM CUDVSNC XÃ VĨNH THỰC
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 1
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 1
+      - TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 1
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 2
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 2
+      - TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 2
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG PHƯỜNG MÓNG CÁI 3
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC PHƯỜNG MÓNG CÁI 3
+      - TRUNG TÂM CUDVSNC PHƯỜNG MÓNG CÁI 3
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG ĐẶC KHU VÂN ĐỒN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC ĐẶC KHU VÂN ĐỒN
+      - TRUNG TÂM CUDVSNC ĐẶC KHU VÂN ĐỒN
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG ĐẶC KHU CÔ TÔ
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC ĐẶC KHU CÔ TÔ
+      - TRUNG TÂM CUDVSNC ĐẶC KHU CÔ TÔ
+
+  - name: TRUNG TÂM CUNG ỨNG DỊCH VỤ SỰ NGHIỆP CÔNG XÃ CÁI CHIÊN
+    provisional_aliases:
+      - TRUNG TÂM CƯDVSNC XÃ CÁI CHIÊN
+      - TRUNG TÂM CUDVSNC XÃ CÁI CHIÊN

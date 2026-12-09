@@ -1,0 +1,25 @@
+GOI CAI DAT VANBAN AI CHO MAY KHACH
+
+1. Giai nen toan bo goi cai vao mot thu muc.
+2. Nhan dup CAI_DAT_AU.bat va cho bo cai tu kiem tra/cai Python, thu vien Python, runtime Windows, bo doc anh HEIC/HEIF, du lieu Tesseract tieng Viet va mo hinh OCR.
+3. Bo cai tao bieu tuong VANBAN AI tren Desktop. Mo bieu tuong nay de tu dong kiem tra cap nhat GitHub, khoi dong may chu OCR va mo giao dien web.
+4. Tep tai len, cache OCR, bao cao va ket qua cua may khach khong nam trong goi cai; bo cap nhat khong ghi de config.yaml va khong xoa du lieu tren may.
+
+Can Windows 64-bit va ket noi Internet trong lan cai dat dau tien. Bo cai tu tim Python 64-bit phu hop trong cac ban 3.11, 3.12 va 3.13; neu may chua co, bo cai tu cai Python 3.13 (ban moi nhat con bo cai Windows) bang winget hoac tai bo cai tu python.org. Python 3.13 la ban moi nhat duoc cac thu vien PaddleOCR/PaddlePaddle hien tai cua ung dung ho tro. Bo cai cung tu tim Microsoft Visual C++ Redistributable x64, Tesseract, du lieu OCR tieng Viet, LibreOffice va cac thu vien Python con thieu. Ung dung quet PDF, tai lieu van phong, anh PNG/JPEG/JFIF/TIFF/BMP/GIF/WebP/AVIF/HEIC/HEIF/ICO; HEIC/HEIF duoc doc bang pillow-heif. Bo cai uu tien winget; neu khong co winget hoac winget gap loi, no tai bo cai tu cac trang chinh thuc va xac minh cac thanh phan da san sang truoc khi tao ung dung.
+
+Ung dung va moi truong Python duoc cai trong tai khoan nguoi dung. Mot so runtime Windows co the yeu cau xac nhan quyen quan tri/UAC. Neu Windows tu choi quyen cai dat, hay chay lai CAI_DAT_AU.bat bang tai khoan duoc phep cai ung dung; loi chi tiet duoc ghi trong setup.log.
+
+Cap nhat tu GitHub:
+- Ung dung kiem tra GitHub Releases cua Capser-1105/VANBAN_AI moi lan mo.
+- Chi ap dung ban stable co so phien ban cao hon ban dang cai; prerelease va ban cu hon se bi bo qua.
+- Khi co OCR dang chay, cap nhat duoc tai truoc nhung chi cai sau khi cong viec OCR hoan tat.
+- Goi cai CAI_DAT_AU.zip la goi cai dat moi; VANBAN_AI-client-update.zip la tai san cap nhat do quy trinh phat hanh tao.
+
+Phat hanh ban moi:
+- Chay PHAT_HANH_AU.bat tu thu muc goc cua mot ban sao Git (checkout) cua VANBAN AI, tren nhanh mac dinh cua repository. May can co Git, Python 3.10+, GitHub CLI (gh), ket noi GitHub va tai khoan co quyen ghi repository.
+- Hay commit cac thay doi muon phat hanh truoc khi chay. Batch dung neu working tree con thay doi chua commit, sai repository/nhanh, hoac commit local chua cap nhat tu GitHub; batch khong tu dong commit thay ban.
+- Neu kiem tra hop le, batch chon so patch cao hon cac release va tag da co, day commit len nhanh mac dinh, tao va day tag stable moi tai dung commit do. GitHub Actions se checkout chinh xac tag nay, tao CAI_DAT_AU.zip, VANBAN_AI-client-update.zip va tep SHA-256, sau do tao Release tuong ung.
+- Cho workflow Build VANBAN AI client release chay thanh cong, roi mo Releases tren GitHub va kiem tra du ba tai san truoc khi thong bao ban moi cho may khach. Neu Actions that bai, sua loi va chay lai workflow voi tag da tao de dung lai goi; khong tao tag khac cho cung mot phien ban.
+- Khong dung lai tag phien ban da ton tai. May khach chon ban stable cao nhat theo so phien ban, khong chon theo thu tu tao Release.
+
+Khong gui folder nguon co ThuMucVanBan, ket_qua, cache OCR, log rieng hoac .venv lam goi cai khach hang.

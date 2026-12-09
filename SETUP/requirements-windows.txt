@@ -1,0 +1,14 @@
+# Python 3.11-3.13 x64 runtimes are supported by the pinned Windows OCR packages.
+PyYAML==6.0.2
+rapidfuzz==3.14.6
+PyMuPDF==1.28.2
+Pillow==13.0.0
+pillow-heif==1.9.0
+numpy==2.3.5
+pytesseract==0.3.13
+python-docx==1.2.0
+openpyxl==3.1.5
+paddlepaddle==3.3.1
+paddlex==3.7.2
+paddleocr==3.7.0
+pyinstaller==6.22.3

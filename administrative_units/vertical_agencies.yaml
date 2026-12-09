@@ -1,0 +1,1658 @@
+# Cơ quan ngành dọc cấp tỉnh và mẫu cơ quan cơ sở cần rà soát.
+organizations:
+- name: THUẾ THÀNH PHỐ HÀ NỘI
+  aliases:
+  - THUẾ TP HÀ NỘI
+  - THUẾ HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ HÀ NỘI
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ HÀ NỘI
+  aliases:
+  - KBNN TP HÀ NỘI
+  - KHO BẠC THÀNH PHỐ HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HÀ NỘI
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ HÀ NỘI
+  aliases:
+  - BHXH TP HÀ NỘI
+  - BHXH HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HÀ NỘI
+- name: THỐNG KÊ THÀNH PHỐ HÀ NỘI
+  aliases:
+  - THỐNG KÊ TP HÀ NỘI
+  - THỐNG KÊ HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ HÀ NỘI
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ HÀ NỘI
+  aliases:
+  - TAND TP HÀ NỘI
+  - TAND HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ HÀ NỘI
+  aliases:
+  - VKSND TP HÀ NỘI
+  - VKSND HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ HÀ NỘI
+  aliases:
+  - THADS TP HÀ NỘI
+  - THADS HÀ NỘI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH CAO BẰNG
+  aliases:
+  - THUẾ CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH CAO BẰNG
+- name: KHO BẠC NHÀ NƯỚC TỈNH CAO BẰNG
+  aliases:
+  - KBNN TỈNH CAO BẰNG
+  - KHO BẠC TỈNH CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC CAO BẰNG
+- name: BẢO HIỂM XÃ HỘI TỈNH CAO BẰNG
+  aliases:
+  - BHXH TỈNH CAO BẰNG
+  - BHXH CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC CAO BẰNG
+- name: THỐNG KÊ TỈNH CAO BẰNG
+  aliases:
+  - THỐNG KÊ CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH CAO BẰNG
+- name: TÒA ÁN NHÂN DÂN TỈNH CAO BẰNG
+  aliases:
+  - TAND TỈNH CAO BẰNG
+  - TAND CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH CAO BẰNG
+  aliases:
+  - VKSND TỈNH CAO BẰNG
+  - VKSND CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH CAO BẰNG
+  aliases:
+  - THADS TỈNH CAO BẰNG
+  - THADS CAO BẰNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH TUYÊN QUANG
+  aliases:
+  - THUẾ TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH TUYÊN QUANG
+- name: KHO BẠC NHÀ NƯỚC TỈNH TUYÊN QUANG
+  aliases:
+  - KBNN TỈNH TUYÊN QUANG
+  - KHO BẠC TỈNH TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC TUYÊN QUANG
+- name: BẢO HIỂM XÃ HỘI TỈNH TUYÊN QUANG
+  aliases:
+  - BHXH TỈNH TUYÊN QUANG
+  - BHXH TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC TUYÊN QUANG
+- name: THỐNG KÊ TỈNH TUYÊN QUANG
+  aliases:
+  - THỐNG KÊ TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH TUYÊN QUANG
+- name: TÒA ÁN NHÂN DÂN TỈNH TUYÊN QUANG
+  aliases:
+  - TAND TỈNH TUYÊN QUANG
+  - TAND TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH TUYÊN QUANG
+  aliases:
+  - VKSND TỈNH TUYÊN QUANG
+  - VKSND TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH TUYÊN QUANG
+  aliases:
+  - THADS TỈNH TUYÊN QUANG
+  - THADS TUYÊN QUANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH ĐIỆN BIÊN
+  aliases:
+  - THUẾ ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH ĐIỆN BIÊN
+- name: KHO BẠC NHÀ NƯỚC TỈNH ĐIỆN BIÊN
+  aliases:
+  - KBNN TỈNH ĐIỆN BIÊN
+  - KHO BẠC TỈNH ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC ĐIỆN BIÊN
+- name: BẢO HIỂM XÃ HỘI TỈNH ĐIỆN BIÊN
+  aliases:
+  - BHXH TỈNH ĐIỆN BIÊN
+  - BHXH ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC ĐIỆN BIÊN
+- name: THỐNG KÊ TỈNH ĐIỆN BIÊN
+  aliases:
+  - THỐNG KÊ ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH ĐIỆN BIÊN
+- name: TÒA ÁN NHÂN DÂN TỈNH ĐIỆN BIÊN
+  aliases:
+  - TAND TỈNH ĐIỆN BIÊN
+  - TAND ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH ĐIỆN BIÊN
+  aliases:
+  - VKSND TỈNH ĐIỆN BIÊN
+  - VKSND ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH ĐIỆN BIÊN
+  aliases:
+  - THADS TỈNH ĐIỆN BIÊN
+  - THADS ĐIỆN BIÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH LAI CHÂU
+  aliases:
+  - THUẾ LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH LAI CHÂU
+- name: KHO BẠC NHÀ NƯỚC TỈNH LAI CHÂU
+  aliases:
+  - KBNN TỈNH LAI CHÂU
+  - KHO BẠC TỈNH LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC LAI CHÂU
+- name: BẢO HIỂM XÃ HỘI TỈNH LAI CHÂU
+  aliases:
+  - BHXH TỈNH LAI CHÂU
+  - BHXH LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC LAI CHÂU
+- name: THỐNG KÊ TỈNH LAI CHÂU
+  aliases:
+  - THỐNG KÊ LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH LAI CHÂU
+- name: TÒA ÁN NHÂN DÂN TỈNH LAI CHÂU
+  aliases:
+  - TAND TỈNH LAI CHÂU
+  - TAND LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH LAI CHÂU
+  aliases:
+  - VKSND TỈNH LAI CHÂU
+  - VKSND LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH LAI CHÂU
+  aliases:
+  - THADS TỈNH LAI CHÂU
+  - THADS LAI CHÂU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH SƠN LA
+  aliases:
+  - THUẾ SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH SƠN LA
+- name: KHO BẠC NHÀ NƯỚC TỈNH SƠN LA
+  aliases:
+  - KBNN TỈNH SƠN LA
+  - KHO BẠC TỈNH SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC SƠN LA
+- name: BẢO HIỂM XÃ HỘI TỈNH SƠN LA
+  aliases:
+  - BHXH TỈNH SƠN LA
+  - BHXH SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC SƠN LA
+- name: THỐNG KÊ TỈNH SƠN LA
+  aliases:
+  - THỐNG KÊ SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH SƠN LA
+- name: TÒA ÁN NHÂN DÂN TỈNH SƠN LA
+  aliases:
+  - TAND TỈNH SƠN LA
+  - TAND SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH SƠN LA
+  aliases:
+  - VKSND TỈNH SƠN LA
+  - VKSND SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH SƠN LA
+  aliases:
+  - THADS TỈNH SƠN LA
+  - THADS SƠN LA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH LÀO CAI
+  aliases:
+  - THUẾ LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH LÀO CAI
+- name: KHO BẠC NHÀ NƯỚC TỈNH LÀO CAI
+  aliases:
+  - KBNN TỈNH LÀO CAI
+  - KHO BẠC TỈNH LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC LÀO CAI
+- name: BẢO HIỂM XÃ HỘI TỈNH LÀO CAI
+  aliases:
+  - BHXH TỈNH LÀO CAI
+  - BHXH LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC LÀO CAI
+- name: THỐNG KÊ TỈNH LÀO CAI
+  aliases:
+  - THỐNG KÊ LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH LÀO CAI
+- name: TÒA ÁN NHÂN DÂN TỈNH LÀO CAI
+  aliases:
+  - TAND TỈNH LÀO CAI
+  - TAND LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH LÀO CAI
+  aliases:
+  - VKSND TỈNH LÀO CAI
+  - VKSND LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH LÀO CAI
+  aliases:
+  - THADS TỈNH LÀO CAI
+  - THADS LÀO CAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH THÁI NGUYÊN
+  aliases:
+  - THUẾ THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH THÁI NGUYÊN
+- name: KHO BẠC NHÀ NƯỚC TỈNH THÁI NGUYÊN
+  aliases:
+  - KBNN TỈNH THÁI NGUYÊN
+  - KHO BẠC TỈNH THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC THÁI NGUYÊN
+- name: BẢO HIỂM XÃ HỘI TỈNH THÁI NGUYÊN
+  aliases:
+  - BHXH TỈNH THÁI NGUYÊN
+  - BHXH THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC THÁI NGUYÊN
+- name: THỐNG KÊ TỈNH THÁI NGUYÊN
+  aliases:
+  - THỐNG KÊ THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH THÁI NGUYÊN
+- name: TÒA ÁN NHÂN DÂN TỈNH THÁI NGUYÊN
+  aliases:
+  - TAND TỈNH THÁI NGUYÊN
+  - TAND THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH THÁI NGUYÊN
+  aliases:
+  - VKSND TỈNH THÁI NGUYÊN
+  - VKSND THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH THÁI NGUYÊN
+  aliases:
+  - THADS TỈNH THÁI NGUYÊN
+  - THADS THÁI NGUYÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH LẠNG SƠN
+  aliases:
+  - THUẾ LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH LẠNG SƠN
+- name: KHO BẠC NHÀ NƯỚC TỈNH LẠNG SƠN
+  aliases:
+  - KBNN TỈNH LẠNG SƠN
+  - KHO BẠC TỈNH LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC LẠNG SƠN
+- name: BẢO HIỂM XÃ HỘI TỈNH LẠNG SƠN
+  aliases:
+  - BHXH TỈNH LẠNG SƠN
+  - BHXH LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC LẠNG SƠN
+- name: THỐNG KÊ TỈNH LẠNG SƠN
+  aliases:
+  - THỐNG KÊ LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH LẠNG SƠN
+- name: TÒA ÁN NHÂN DÂN TỈNH LẠNG SƠN
+  aliases:
+  - TAND TỈNH LẠNG SƠN
+  - TAND LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH LẠNG SƠN
+  aliases:
+  - VKSND TỈNH LẠNG SƠN
+  - VKSND LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH LẠNG SƠN
+  aliases:
+  - THADS TỈNH LẠNG SƠN
+  - THADS LẠNG SƠN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH QUẢNG NINH
+  aliases:
+  - THUẾ QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH QUẢNG NINH
+- name: KHO BẠC NHÀ NƯỚC TỈNH QUẢNG NINH
+  aliases:
+  - KBNN TỈNH QUẢNG NINH
+  - KHO BẠC TỈNH QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC QUẢNG NINH
+- name: BẢO HIỂM XÃ HỘI TỈNH QUẢNG NINH
+  aliases:
+  - BHXH TỈNH QUẢNG NINH
+  - BHXH QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC QUẢNG NINH
+- name: THỐNG KÊ TỈNH QUẢNG NINH
+  aliases:
+  - THỐNG KÊ QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH QUẢNG NINH
+- name: TÒA ÁN NHÂN DÂN TỈNH QUẢNG NINH
+  aliases:
+  - TAND TỈNH QUẢNG NINH
+  - TAND QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH QUẢNG NINH
+  aliases:
+  - VKSND TỈNH QUẢNG NINH
+  - VKSND QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH QUẢNG NINH
+  aliases:
+  - THADS TỈNH QUẢNG NINH
+  - THADS QUẢNG NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH BẮC NINH
+  aliases:
+  - THUẾ BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH BẮC NINH
+- name: KHO BẠC NHÀ NƯỚC TỈNH BẮC NINH
+  aliases:
+  - KBNN TỈNH BẮC NINH
+  - KHO BẠC TỈNH BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC BẮC NINH
+- name: BẢO HIỂM XÃ HỘI TỈNH BẮC NINH
+  aliases:
+  - BHXH TỈNH BẮC NINH
+  - BHXH BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC BẮC NINH
+- name: THỐNG KÊ TỈNH BẮC NINH
+  aliases:
+  - THỐNG KÊ BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH BẮC NINH
+- name: TÒA ÁN NHÂN DÂN TỈNH BẮC NINH
+  aliases:
+  - TAND TỈNH BẮC NINH
+  - TAND BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH BẮC NINH
+  aliases:
+  - VKSND TỈNH BẮC NINH
+  - VKSND BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH BẮC NINH
+  aliases:
+  - THADS TỈNH BẮC NINH
+  - THADS BẮC NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH PHÚ THỌ
+  aliases:
+  - THUẾ PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH PHÚ THỌ
+- name: KHO BẠC NHÀ NƯỚC TỈNH PHÚ THỌ
+  aliases:
+  - KBNN TỈNH PHÚ THỌ
+  - KHO BẠC TỈNH PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC PHÚ THỌ
+- name: BẢO HIỂM XÃ HỘI TỈNH PHÚ THỌ
+  aliases:
+  - BHXH TỈNH PHÚ THỌ
+  - BHXH PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC PHÚ THỌ
+- name: THỐNG KÊ TỈNH PHÚ THỌ
+  aliases:
+  - THỐNG KÊ PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH PHÚ THỌ
+- name: TÒA ÁN NHÂN DÂN TỈNH PHÚ THỌ
+  aliases:
+  - TAND TỈNH PHÚ THỌ
+  - TAND PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH PHÚ THỌ
+  aliases:
+  - VKSND TỈNH PHÚ THỌ
+  - VKSND PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH PHÚ THỌ
+  aliases:
+  - THADS TỈNH PHÚ THỌ
+  - THADS PHÚ THỌ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - THUẾ TP HẢI PHÒNG
+  - THUẾ HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ HẢI PHÒNG
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - KBNN TP HẢI PHÒNG
+  - KHO BẠC THÀNH PHỐ HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HẢI PHÒNG
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - BHXH TP HẢI PHÒNG
+  - BHXH HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HẢI PHÒNG
+- name: THỐNG KÊ THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - THỐNG KÊ TP HẢI PHÒNG
+  - THỐNG KÊ HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ HẢI PHÒNG
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - TAND TP HẢI PHÒNG
+  - TAND HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - VKSND TP HẢI PHÒNG
+  - VKSND HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ HẢI PHÒNG
+  aliases:
+  - THADS TP HẢI PHÒNG
+  - THADS HẢI PHÒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH HƯNG YÊN
+  aliases:
+  - THUẾ HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH HƯNG YÊN
+- name: KHO BẠC NHÀ NƯỚC TỈNH HƯNG YÊN
+  aliases:
+  - KBNN TỈNH HƯNG YÊN
+  - KHO BẠC TỈNH HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HƯNG YÊN
+- name: BẢO HIỂM XÃ HỘI TỈNH HƯNG YÊN
+  aliases:
+  - BHXH TỈNH HƯNG YÊN
+  - BHXH HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HƯNG YÊN
+- name: THỐNG KÊ TỈNH HƯNG YÊN
+  aliases:
+  - THỐNG KÊ HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH HƯNG YÊN
+- name: TÒA ÁN NHÂN DÂN TỈNH HƯNG YÊN
+  aliases:
+  - TAND TỈNH HƯNG YÊN
+  - TAND HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH HƯNG YÊN
+  aliases:
+  - VKSND TỈNH HƯNG YÊN
+  - VKSND HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH HƯNG YÊN
+  aliases:
+  - THADS TỈNH HƯNG YÊN
+  - THADS HƯNG YÊN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH NINH BÌNH
+  aliases:
+  - THUẾ NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH NINH BÌNH
+- name: KHO BẠC NHÀ NƯỚC TỈNH NINH BÌNH
+  aliases:
+  - KBNN TỈNH NINH BÌNH
+  - KHO BẠC TỈNH NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC NINH BÌNH
+- name: BẢO HIỂM XÃ HỘI TỈNH NINH BÌNH
+  aliases:
+  - BHXH TỈNH NINH BÌNH
+  - BHXH NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC NINH BÌNH
+- name: THỐNG KÊ TỈNH NINH BÌNH
+  aliases:
+  - THỐNG KÊ NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH NINH BÌNH
+- name: TÒA ÁN NHÂN DÂN TỈNH NINH BÌNH
+  aliases:
+  - TAND TỈNH NINH BÌNH
+  - TAND NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH NINH BÌNH
+  aliases:
+  - VKSND TỈNH NINH BÌNH
+  - VKSND NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH NINH BÌNH
+  aliases:
+  - THADS TỈNH NINH BÌNH
+  - THADS NINH BÌNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH THANH HÓA
+  aliases:
+  - THUẾ THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH THANH HÓA
+- name: KHO BẠC NHÀ NƯỚC TỈNH THANH HÓA
+  aliases:
+  - KBNN TỈNH THANH HÓA
+  - KHO BẠC TỈNH THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC THANH HÓA
+- name: BẢO HIỂM XÃ HỘI TỈNH THANH HÓA
+  aliases:
+  - BHXH TỈNH THANH HÓA
+  - BHXH THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC THANH HÓA
+- name: THỐNG KÊ TỈNH THANH HÓA
+  aliases:
+  - THỐNG KÊ THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH THANH HÓA
+- name: TÒA ÁN NHÂN DÂN TỈNH THANH HÓA
+  aliases:
+  - TAND TỈNH THANH HÓA
+  - TAND THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH THANH HÓA
+  aliases:
+  - VKSND TỈNH THANH HÓA
+  - VKSND THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH THANH HÓA
+  aliases:
+  - THADS TỈNH THANH HÓA
+  - THADS THANH HÓA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH NGHỆ AN
+  aliases:
+  - THUẾ NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH NGHỆ AN
+- name: KHO BẠC NHÀ NƯỚC TỈNH NGHỆ AN
+  aliases:
+  - KBNN TỈNH NGHỆ AN
+  - KHO BẠC TỈNH NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC NGHỆ AN
+- name: BẢO HIỂM XÃ HỘI TỈNH NGHỆ AN
+  aliases:
+  - BHXH TỈNH NGHỆ AN
+  - BHXH NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC NGHỆ AN
+- name: THỐNG KÊ TỈNH NGHỆ AN
+  aliases:
+  - THỐNG KÊ NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH NGHỆ AN
+- name: TÒA ÁN NHÂN DÂN TỈNH NGHỆ AN
+  aliases:
+  - TAND TỈNH NGHỆ AN
+  - TAND NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH NGHỆ AN
+  aliases:
+  - VKSND TỈNH NGHỆ AN
+  - VKSND NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH NGHỆ AN
+  aliases:
+  - THADS TỈNH NGHỆ AN
+  - THADS NGHỆ AN
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH HÀ TĨNH
+  aliases:
+  - THUẾ HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH HÀ TĨNH
+- name: KHO BẠC NHÀ NƯỚC TỈNH HÀ TĨNH
+  aliases:
+  - KBNN TỈNH HÀ TĨNH
+  - KHO BẠC TỈNH HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HÀ TĨNH
+- name: BẢO HIỂM XÃ HỘI TỈNH HÀ TĨNH
+  aliases:
+  - BHXH TỈNH HÀ TĨNH
+  - BHXH HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HÀ TĨNH
+- name: THỐNG KÊ TỈNH HÀ TĨNH
+  aliases:
+  - THỐNG KÊ HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH HÀ TĨNH
+- name: TÒA ÁN NHÂN DÂN TỈNH HÀ TĨNH
+  aliases:
+  - TAND TỈNH HÀ TĨNH
+  - TAND HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH HÀ TĨNH
+  aliases:
+  - VKSND TỈNH HÀ TĨNH
+  - VKSND HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH HÀ TĨNH
+  aliases:
+  - THADS TỈNH HÀ TĨNH
+  - THADS HÀ TĨNH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH QUẢNG TRỊ
+  aliases:
+  - THUẾ QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH QUẢNG TRỊ
+- name: KHO BẠC NHÀ NƯỚC TỈNH QUẢNG TRỊ
+  aliases:
+  - KBNN TỈNH QUẢNG TRỊ
+  - KHO BẠC TỈNH QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC QUẢNG TRỊ
+- name: BẢO HIỂM XÃ HỘI TỈNH QUẢNG TRỊ
+  aliases:
+  - BHXH TỈNH QUẢNG TRỊ
+  - BHXH QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC QUẢNG TRỊ
+- name: THỐNG KÊ TỈNH QUẢNG TRỊ
+  aliases:
+  - THỐNG KÊ QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH QUẢNG TRỊ
+- name: TÒA ÁN NHÂN DÂN TỈNH QUẢNG TRỊ
+  aliases:
+  - TAND TỈNH QUẢNG TRỊ
+  - TAND QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH QUẢNG TRỊ
+  aliases:
+  - VKSND TỈNH QUẢNG TRỊ
+  - VKSND QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH QUẢNG TRỊ
+  aliases:
+  - THADS TỈNH QUẢNG TRỊ
+  - THADS QUẢNG TRỊ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ THÀNH PHỐ HUẾ
+  aliases:
+  - THUẾ TP HUẾ
+  - THUẾ HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ HUẾ
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ HUẾ
+  aliases:
+  - KBNN TP HUẾ
+  - KHO BẠC THÀNH PHỐ HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HUẾ
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ HUẾ
+  aliases:
+  - BHXH TP HUẾ
+  - BHXH HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HUẾ
+- name: THỐNG KÊ THÀNH PHỐ HUẾ
+  aliases:
+  - THỐNG KÊ TP HUẾ
+  - THỐNG KÊ HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ HUẾ
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ HUẾ
+  aliases:
+  - TAND TP HUẾ
+  - TAND HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ HUẾ
+  aliases:
+  - VKSND TP HUẾ
+  - VKSND HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ HUẾ
+  aliases:
+  - THADS TP HUẾ
+  - THADS HUẾ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - THUẾ TP ĐÀ NẴNG
+  - THUẾ ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ ĐÀ NẴNG
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - KBNN TP ĐÀ NẴNG
+  - KHO BẠC THÀNH PHỐ ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC ĐÀ NẴNG
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - BHXH TP ĐÀ NẴNG
+  - BHXH ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC ĐÀ NẴNG
+- name: THỐNG KÊ THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - THỐNG KÊ TP ĐÀ NẴNG
+  - THỐNG KÊ ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ ĐÀ NẴNG
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - TAND TP ĐÀ NẴNG
+  - TAND ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - VKSND TP ĐÀ NẴNG
+  - VKSND ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ ĐÀ NẴNG
+  aliases:
+  - THADS TP ĐÀ NẴNG
+  - THADS ĐÀ NẴNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH QUẢNG NGÃI
+  aliases:
+  - THUẾ QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH QUẢNG NGÃI
+- name: KHO BẠC NHÀ NƯỚC TỈNH QUẢNG NGÃI
+  aliases:
+  - KBNN TỈNH QUẢNG NGÃI
+  - KHO BẠC TỈNH QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC QUẢNG NGÃI
+- name: BẢO HIỂM XÃ HỘI TỈNH QUẢNG NGÃI
+  aliases:
+  - BHXH TỈNH QUẢNG NGÃI
+  - BHXH QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC QUẢNG NGÃI
+- name: THỐNG KÊ TỈNH QUẢNG NGÃI
+  aliases:
+  - THỐNG KÊ QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH QUẢNG NGÃI
+- name: TÒA ÁN NHÂN DÂN TỈNH QUẢNG NGÃI
+  aliases:
+  - TAND TỈNH QUẢNG NGÃI
+  - TAND QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH QUẢNG NGÃI
+  aliases:
+  - VKSND TỈNH QUẢNG NGÃI
+  - VKSND QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH QUẢNG NGÃI
+  aliases:
+  - THADS TỈNH QUẢNG NGÃI
+  - THADS QUẢNG NGÃI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH GIA LAI
+  aliases:
+  - THUẾ GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH GIA LAI
+- name: KHO BẠC NHÀ NƯỚC TỈNH GIA LAI
+  aliases:
+  - KBNN TỈNH GIA LAI
+  - KHO BẠC TỈNH GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC GIA LAI
+- name: BẢO HIỂM XÃ HỘI TỈNH GIA LAI
+  aliases:
+  - BHXH TỈNH GIA LAI
+  - BHXH GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC GIA LAI
+- name: THỐNG KÊ TỈNH GIA LAI
+  aliases:
+  - THỐNG KÊ GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH GIA LAI
+- name: TÒA ÁN NHÂN DÂN TỈNH GIA LAI
+  aliases:
+  - TAND TỈNH GIA LAI
+  - TAND GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH GIA LAI
+  aliases:
+  - VKSND TỈNH GIA LAI
+  - VKSND GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH GIA LAI
+  aliases:
+  - THADS TỈNH GIA LAI
+  - THADS GIA LAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH KHÁNH HÒA
+  aliases:
+  - THUẾ KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH KHÁNH HÒA
+- name: KHO BẠC NHÀ NƯỚC TỈNH KHÁNH HÒA
+  aliases:
+  - KBNN TỈNH KHÁNH HÒA
+  - KHO BẠC TỈNH KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC KHÁNH HÒA
+- name: BẢO HIỂM XÃ HỘI TỈNH KHÁNH HÒA
+  aliases:
+  - BHXH TỈNH KHÁNH HÒA
+  - BHXH KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC KHÁNH HÒA
+- name: THỐNG KÊ TỈNH KHÁNH HÒA
+  aliases:
+  - THỐNG KÊ KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH KHÁNH HÒA
+- name: TÒA ÁN NHÂN DÂN TỈNH KHÁNH HÒA
+  aliases:
+  - TAND TỈNH KHÁNH HÒA
+  - TAND KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH KHÁNH HÒA
+  aliases:
+  - VKSND TỈNH KHÁNH HÒA
+  - VKSND KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH KHÁNH HÒA
+  aliases:
+  - THADS TỈNH KHÁNH HÒA
+  - THADS KHÁNH HÒA
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH ĐẮK LẮK
+  aliases:
+  - THUẾ ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH ĐẮK LẮK
+- name: KHO BẠC NHÀ NƯỚC TỈNH ĐẮK LẮK
+  aliases:
+  - KBNN TỈNH ĐẮK LẮK
+  - KHO BẠC TỈNH ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC ĐẮK LẮK
+- name: BẢO HIỂM XÃ HỘI TỈNH ĐẮK LẮK
+  aliases:
+  - BHXH TỈNH ĐẮK LẮK
+  - BHXH ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC ĐẮK LẮK
+- name: THỐNG KÊ TỈNH ĐẮK LẮK
+  aliases:
+  - THỐNG KÊ ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH ĐẮK LẮK
+- name: TÒA ÁN NHÂN DÂN TỈNH ĐẮK LẮK
+  aliases:
+  - TAND TỈNH ĐẮK LẮK
+  - TAND ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH ĐẮK LẮK
+  aliases:
+  - VKSND TỈNH ĐẮK LẮK
+  - VKSND ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH ĐẮK LẮK
+  aliases:
+  - THADS TỈNH ĐẮK LẮK
+  - THADS ĐẮK LẮK
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH LÂM ĐỒNG
+  aliases:
+  - THUẾ LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH LÂM ĐỒNG
+- name: KHO BẠC NHÀ NƯỚC TỈNH LÂM ĐỒNG
+  aliases:
+  - KBNN TỈNH LÂM ĐỒNG
+  - KHO BẠC TỈNH LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC LÂM ĐỒNG
+- name: BẢO HIỂM XÃ HỘI TỈNH LÂM ĐỒNG
+  aliases:
+  - BHXH TỈNH LÂM ĐỒNG
+  - BHXH LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC LÂM ĐỒNG
+- name: THỐNG KÊ TỈNH LÂM ĐỒNG
+  aliases:
+  - THỐNG KÊ LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH LÂM ĐỒNG
+- name: TÒA ÁN NHÂN DÂN TỈNH LÂM ĐỒNG
+  aliases:
+  - TAND TỈNH LÂM ĐỒNG
+  - TAND LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH LÂM ĐỒNG
+  aliases:
+  - VKSND TỈNH LÂM ĐỒNG
+  - VKSND LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH LÂM ĐỒNG
+  aliases:
+  - THADS TỈNH LÂM ĐỒNG
+  - THADS LÂM ĐỒNG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH ĐỒNG NAI
+  aliases:
+  - THUẾ ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH ĐỒNG NAI
+- name: KHO BẠC NHÀ NƯỚC TỈNH ĐỒNG NAI
+  aliases:
+  - KBNN TỈNH ĐỒNG NAI
+  - KHO BẠC TỈNH ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC ĐỒNG NAI
+- name: BẢO HIỂM XÃ HỘI TỈNH ĐỒNG NAI
+  aliases:
+  - BHXH TỈNH ĐỒNG NAI
+  - BHXH ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC ĐỒNG NAI
+- name: THỐNG KÊ TỈNH ĐỒNG NAI
+  aliases:
+  - THỐNG KÊ ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH ĐỒNG NAI
+- name: TÒA ÁN NHÂN DÂN TỈNH ĐỒNG NAI
+  aliases:
+  - TAND TỈNH ĐỒNG NAI
+  - TAND ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH ĐỒNG NAI
+  aliases:
+  - VKSND TỈNH ĐỒNG NAI
+  - VKSND ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH ĐỒNG NAI
+  aliases:
+  - THADS TỈNH ĐỒNG NAI
+  - THADS ĐỒNG NAI
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - THUẾ TP HỒ CHÍ MINH
+  - THUẾ HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ HỒ CHÍ MINH
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - KBNN TP HỒ CHÍ MINH
+  - KHO BẠC THÀNH PHỐ HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC HỒ CHÍ MINH
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - BHXH TP HỒ CHÍ MINH
+  - BHXH HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC HỒ CHÍ MINH
+- name: THỐNG KÊ THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - THỐNG KÊ TP HỒ CHÍ MINH
+  - THỐNG KÊ HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ HỒ CHÍ MINH
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - TAND TP HỒ CHÍ MINH
+  - TAND HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - VKSND TP HỒ CHÍ MINH
+  - VKSND HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ HỒ CHÍ MINH
+  aliases:
+  - THADS TP HỒ CHÍ MINH
+  - THADS HỒ CHÍ MINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH TÂY NINH
+  aliases:
+  - THUẾ TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH TÂY NINH
+- name: KHO BẠC NHÀ NƯỚC TỈNH TÂY NINH
+  aliases:
+  - KBNN TỈNH TÂY NINH
+  - KHO BẠC TỈNH TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC TÂY NINH
+- name: BẢO HIỂM XÃ HỘI TỈNH TÂY NINH
+  aliases:
+  - BHXH TỈNH TÂY NINH
+  - BHXH TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC TÂY NINH
+- name: THỐNG KÊ TỈNH TÂY NINH
+  aliases:
+  - THỐNG KÊ TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH TÂY NINH
+- name: TÒA ÁN NHÂN DÂN TỈNH TÂY NINH
+  aliases:
+  - TAND TỈNH TÂY NINH
+  - TAND TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH TÂY NINH
+  aliases:
+  - VKSND TỈNH TÂY NINH
+  - VKSND TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH TÂY NINH
+  aliases:
+  - THADS TỈNH TÂY NINH
+  - THADS TÂY NINH
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH ĐỒNG THÁP
+  aliases:
+  - THUẾ ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH ĐỒNG THÁP
+- name: KHO BẠC NHÀ NƯỚC TỈNH ĐỒNG THÁP
+  aliases:
+  - KBNN TỈNH ĐỒNG THÁP
+  - KHO BẠC TỈNH ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC ĐỒNG THÁP
+- name: BẢO HIỂM XÃ HỘI TỈNH ĐỒNG THÁP
+  aliases:
+  - BHXH TỈNH ĐỒNG THÁP
+  - BHXH ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC ĐỒNG THÁP
+- name: THỐNG KÊ TỈNH ĐỒNG THÁP
+  aliases:
+  - THỐNG KÊ ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH ĐỒNG THÁP
+- name: TÒA ÁN NHÂN DÂN TỈNH ĐỒNG THÁP
+  aliases:
+  - TAND TỈNH ĐỒNG THÁP
+  - TAND ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH ĐỒNG THÁP
+  aliases:
+  - VKSND TỈNH ĐỒNG THÁP
+  - VKSND ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH ĐỒNG THÁP
+  aliases:
+  - THADS TỈNH ĐỒNG THÁP
+  - THADS ĐỒNG THÁP
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH VĨNH LONG
+  aliases:
+  - THUẾ VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH VĨNH LONG
+- name: KHO BẠC NHÀ NƯỚC TỈNH VĨNH LONG
+  aliases:
+  - KBNN TỈNH VĨNH LONG
+  - KHO BẠC TỈNH VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC VĨNH LONG
+- name: BẢO HIỂM XÃ HỘI TỈNH VĨNH LONG
+  aliases:
+  - BHXH TỈNH VĨNH LONG
+  - BHXH VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC VĨNH LONG
+- name: THỐNG KÊ TỈNH VĨNH LONG
+  aliases:
+  - THỐNG KÊ VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH VĨNH LONG
+- name: TÒA ÁN NHÂN DÂN TỈNH VĨNH LONG
+  aliases:
+  - TAND TỈNH VĨNH LONG
+  - TAND VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH VĨNH LONG
+  aliases:
+  - VKSND TỈNH VĨNH LONG
+  - VKSND VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH VĨNH LONG
+  aliases:
+  - THADS TỈNH VĨNH LONG
+  - THADS VĨNH LONG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH AN GIANG
+  aliases:
+  - THUẾ AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH AN GIANG
+- name: KHO BẠC NHÀ NƯỚC TỈNH AN GIANG
+  aliases:
+  - KBNN TỈNH AN GIANG
+  - KHO BẠC TỈNH AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC AN GIANG
+- name: BẢO HIỂM XÃ HỘI TỈNH AN GIANG
+  aliases:
+  - BHXH TỈNH AN GIANG
+  - BHXH AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC AN GIANG
+- name: THỐNG KÊ TỈNH AN GIANG
+  aliases:
+  - THỐNG KÊ AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH AN GIANG
+- name: TÒA ÁN NHÂN DÂN TỈNH AN GIANG
+  aliases:
+  - TAND TỈNH AN GIANG
+  - TAND AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH AN GIANG
+  aliases:
+  - VKSND TỈNH AN GIANG
+  - VKSND AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH AN GIANG
+  aliases:
+  - THADS TỈNH AN GIANG
+  - THADS AN GIANG
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ THÀNH PHỐ CẦN THƠ
+  aliases:
+  - THUẾ TP CẦN THƠ
+  - THUẾ CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ THÀNH PHỐ CẦN THƠ
+- name: KHO BẠC NHÀ NƯỚC THÀNH PHỐ CẦN THƠ
+  aliases:
+  - KBNN TP CẦN THƠ
+  - KHO BẠC THÀNH PHỐ CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC CẦN THƠ
+- name: BẢO HIỂM XÃ HỘI THÀNH PHỐ CẦN THƠ
+  aliases:
+  - BHXH TP CẦN THƠ
+  - BHXH CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC CẦN THƠ
+- name: THỐNG KÊ THÀNH PHỐ CẦN THƠ
+  aliases:
+  - THỐNG KÊ TP CẦN THƠ
+  - THỐNG KÊ CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ THÀNH PHỐ CẦN THƠ
+- name: TÒA ÁN NHÂN DÂN THÀNH PHỐ CẦN THƠ
+  aliases:
+  - TAND TP CẦN THƠ
+  - TAND CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN THÀNH PHỐ CẦN THƠ
+  aliases:
+  - VKSND TP CẦN THƠ
+  - VKSND CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ THÀNH PHỐ CẦN THƠ
+  aliases:
+  - THADS TP CẦN THƠ
+  - THADS CẦN THƠ
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ TỈNH CÀ MAU
+  aliases:
+  - THUẾ CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THUẾ TỈNH CÀ MAU
+- name: KHO BẠC NHÀ NƯỚC TỈNH CÀ MAU
+  aliases:
+  - KBNN TỈNH CÀ MAU
+  - KHO BẠC TỈNH CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - KHO BẠC NHÀ NƯỚC KHU VỰC CÀ MAU
+- name: BẢO HIỂM XÃ HỘI TỈNH CÀ MAU
+  aliases:
+  - BHXH TỈNH CÀ MAU
+  - BHXH CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - BẢO HIỂM XÃ HỘI KHU VỰC CÀ MAU
+- name: THỐNG KÊ TỈNH CÀ MAU
+  aliases:
+  - THỐNG KÊ CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+  provisional_aliases:
+  - CỤC THỐNG KÊ TỈNH CÀ MAU
+- name: TÒA ÁN NHÂN DÂN TỈNH CÀ MAU
+  aliases:
+  - TAND TỈNH CÀ MAU
+  - TAND CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: VIỆN KIỂM SÁT NHÂN DÂN TỈNH CÀ MAU
+  aliases:
+  - VKSND TỈNH CÀ MAU
+  - VKSND CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THI HÀNH ÁN DÂN SỰ TỈNH CÀ MAU
+  aliases:
+  - THADS TỈNH CÀ MAU
+  - THADS CÀ MAU
+  source_basis: Cơ cấu cấp tỉnh sau sắp xếp năm 2025; tên chuẩn theo địa giới hành
+    chính hiện hành.
+- name: THUẾ CƠ SỞ
+  aliases:
+  - THUẾ CƠ SỞ SỐ
+  verification_status: model_alias_requires_local_confirmation
+  source_basis: Cục Thuế công bố 350 Thuế cơ sở thuộc 34 Thuế tỉnh/thành; số hiệu
+    và phạm vi phải đối chiếu danh sách hiện hành.
+- name: BẢO HIỂM XÃ HỘI CƠ SỞ
+  aliases:
+  - BHXH CƠ SỞ
+  verification_status: model_alias_requires_local_confirmation
+  source_basis: BHXH cơ sở quản lý địa bàn một số xã; số lượng và địa bàn do BHXH
+    Việt Nam phân cấp, không suy đoán từ tên xã.

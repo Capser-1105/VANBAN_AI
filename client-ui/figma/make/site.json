@@ -1,0 +1,12 @@
+{
+  "title": "Văn bản AI | Quản trị tài liệu",
+  "language": "vi",
+  "description": "Trung tâm xử lý, nhận dạng OCR và phân loại văn bản hành chính trên máy khách.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
