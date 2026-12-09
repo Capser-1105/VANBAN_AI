@@ -112,8 +112,8 @@ function Install-CompatiblePython {
         Write-Host "Khong tim thay Python tuong thich; dang cai Python 3.13 bang winget..."
         $previousErrorAction = $ErrorActionPreference
         $ErrorActionPreference = "Continue"
-        & $winget install --exact --id "Python.Python.3.13" --silent `
-            --accept-package-agreements --accept-source-agreements
+        & $winget install --exact --id "Python.Python.3.13" --source winget --silent `
+            --accept-package-agreements --accept-source-agreements 2>&1 | Out-Host
         $wingetExitCode = $LASTEXITCODE
         $ErrorActionPreference = $previousErrorAction
         if ($wingetExitCode -eq 0) {
@@ -184,8 +184,8 @@ function Install-WingetPackage([string]$PackageId) {
         Write-Host "Khong tim thay winget; se thu bo cai chinh thuc cho $PackageId."
         return $false
     }
-    & $winget install --exact --id $PackageId --silent `
-        --accept-package-agreements --accept-source-agreements
+    & $winget install --exact --id $PackageId --source winget --silent `
+        --accept-package-agreements --accept-source-agreements 2>&1 | Out-Host
     if ($LASTEXITCODE -ne 0) {
         Write-Host "winget khong cai duoc $PackageId (ma loi $LASTEXITCODE); se thu bo cai chinh thuc."
         return $false

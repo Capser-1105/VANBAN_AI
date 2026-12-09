@@ -8,16 +8,30 @@ Start-Transcript -Path $logPath -Append | Out-Null
 function Find-Python311 {
     $launcher = Get-Command py.exe -ErrorAction SilentlyContinue
     if ($launcher) {
-        $candidate = & $launcher.Source -3.11 -c "import sys; print(sys.executable)" 2>$null
-        if ($LASTEXITCODE -eq 0 -and $candidate) {
+        $previousErrorAction = $ErrorActionPreference
+        try {
+            $ErrorActionPreference = "Continue"
+            $candidate = & $launcher.Source -3.11 -c "import sys; print(sys.executable)" 2>$null
+            $candidateExitCode = $LASTEXITCODE
+        }
+        catch { $candidate = ""; $candidateExitCode = 1 }
+        finally { $ErrorActionPreference = $previousErrorAction }
+        if ($candidateExitCode -eq 0 -and $candidate) {
             return [string]$candidate
         }
     }
 
     $pythonCommand = Get-Command python.exe -ErrorAction SilentlyContinue
     if ($pythonCommand) {
-        $candidate = & $pythonCommand.Source -c "import sys; print(sys.executable if sys.version_info[:2] == (3, 11) else '')" 2>$null
-        if ($LASTEXITCODE -eq 0 -and $candidate) {
+        $previousErrorAction = $ErrorActionPreference
+        try {
+            $ErrorActionPreference = "Continue"
+            $candidate = & $pythonCommand.Source -c "import sys; print(sys.executable if sys.version_info[:2] == (3, 11) else '')" 2>$null
+            $candidateExitCode = $LASTEXITCODE
+        }
+        catch { $candidate = ""; $candidateExitCode = 1 }
+        finally { $ErrorActionPreference = $previousErrorAction }
+        if ($candidateExitCode -eq 0 -and $candidate) {
             return [string]$candidate
         }
     }
@@ -34,8 +48,8 @@ function Install-WingetPackage([string]$PackageId) {
     if (-not $winget) {
         throw "Khong tim thay winget. Cai ung dung can thiet thu cong: $PackageId"
     }
-    & $winget.Source install --exact --id $PackageId --silent `
-        --accept-package-agreements --accept-source-agreements
+    & $winget.Source install --exact --id $PackageId --source winget --silent `
+        --accept-package-agreements --accept-source-agreements 2>&1 | Out-Host
     if ($LASTEXITCODE -ne 0) {
         throw "winget khong cai duoc $PackageId (ma loi $LASTEXITCODE)."
     }
@@ -45,9 +59,10 @@ function Install-Python311 {
     $winget = Get-Command winget.exe -ErrorAction SilentlyContinue
     if ($winget) {
         Write-Host "Chua co Python 3.11; dang tu cai qua winget..."
-        & $winget.Source install --exact --id "Python.Python.3.11" --silent `
-            --accept-package-agreements --accept-source-agreements
-        if ($LASTEXITCODE -eq 0) {
+        & $winget.Source install --exact --id "Python.Python.3.11" --source winget --silent `
+            --accept-package-agreements --accept-source-agreements 2>&1 | Out-Host
+        $wingetExitCode = $LASTEXITCODE
+        if ($wingetExitCode -eq 0) {
             for ($attempt = 0; $attempt -lt 20; $attempt++) {
                 $installed = Find-Python311
                 if ($installed) {
