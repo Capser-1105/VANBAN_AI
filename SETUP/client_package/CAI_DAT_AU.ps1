@@ -34,7 +34,7 @@ function Get-PythonCandidates {
     }
     finally { $ErrorActionPreference = $previousErrorAction }
 
-    foreach ($version in @("313", "312", "311")) {
+    foreach ($version in @("312", "311")) {
         foreach ($base in @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}, "C:")) {
             if (-not $base) { continue }
             foreach ($relative in @("Programs\Python\Python$version\python.exe", "Python$version\python.exe")) {
@@ -50,7 +50,7 @@ function Get-PythonCandidates {
     )) {
         if (-not (Test-Path -LiteralPath $registryRoot)) { continue }
         foreach ($versionKey in Get-ChildItem -LiteralPath $registryRoot -ErrorAction SilentlyContinue) {
-            if ($versionKey.PSChildName -notmatch '^3\.(11|12|13)') { continue }
+            if ($versionKey.PSChildName -notmatch '^3\.(11|12)') { continue }
             $installKey = Join-Path $versionKey.PSPath "InstallPath"
             if (-not (Test-Path -LiteralPath $installKey)) { continue }
             $directory = (Get-Item -LiteralPath $installKey).GetValue("")
@@ -70,12 +70,12 @@ function Find-CompatiblePython {
         $previousErrorAction = $ErrorActionPreference
         try {
             $ErrorActionPreference = "Continue"
-            $version = & $candidatePath -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}' if sys.platform == 'win32' and sys.maxsize > 2**32 and (3, 11) <= sys.version_info[:2] < (3, 14) else '')" 2>$null
+            $version = & $candidatePath -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}' if sys.platform == 'win32' and sys.maxsize > 2**32 and (3, 11) <= sys.version_info[:2] < (3, 13) else '')" 2>$null
             $exitCode = $LASTEXITCODE
         }
         catch { $version = ""; $exitCode = 1 }
         finally { $ErrorActionPreference = $previousErrorAction }
-        if ($exitCode -eq 0 -and $version -match '^3\.(11|12|13)$') {
+        if ($exitCode -eq 0 -and $version -match '^3\.(11|12)$') {
             $compatible += [pscustomobject]@{ Version = [version]$version; Path = [string]$candidatePath }
         }
     }
@@ -109,10 +109,10 @@ function Find-Winget {
 function Install-CompatiblePython {
     $winget = Find-Winget
     if ($winget) {
-        Write-Host "Khong tim thay Python tuong thich; dang cai Python 3.13 bang winget..."
+        Write-Host "Khong tim thay Python tuong thich; dang cai Python 3.12 bang winget..."
         $previousErrorAction = $ErrorActionPreference
         $ErrorActionPreference = "Continue"
-        & $winget install --exact --id "Python.Python.3.13" --source winget --silent `
+        & $winget install --exact --id "Python.Python.3.12" --source winget --silent `
             --accept-package-agreements --accept-source-agreements 2>&1 | Out-Host
         $wingetExitCode = $LASTEXITCODE
         $ErrorActionPreference = $previousErrorAction
@@ -131,14 +131,14 @@ function Install-CompatiblePython {
     }
 
     $installerPath = $null
-    $installDirectory = Join-Path $env:LOCALAPPDATA "Programs\Python\Python313"
+    $installDirectory = Join-Path $env:LOCALAPPDATA "Programs\Python\Python312"
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
     try {
-        Write-Host "Dang tim ban Python 3.13 x64 moi nhat tren python.org..."
+        Write-Host "Dang tim ban Python 3.12 x64 moi nhat tren python.org..."
         $index = Invoke-WebRequest -Uri "https://www.python.org/ftp/python/" `
             -UseBasicParsing -TimeoutSec 60
         $versions = @(
-            [regex]::Matches($index.Content, 'href="(?<version>3\.13\.\d+)/"') |
+            [regex]::Matches($index.Content, 'href="(?<version>3\.12\.\d+)/"') |
                 ForEach-Object { $_.Groups["version"].Value } |
                 Sort-Object -Unique
         ) | Sort-Object { [version]$_ } -Descending
@@ -153,7 +153,7 @@ function Install-CompatiblePython {
                 break
             }
         }
-        if (-not $version) { throw "Khong tim thay bo cai Python 3.13 x64 tren python.org." }
+        if (-not $version) { throw "Khong tim thay bo cai Python 3.12 x64 tren python.org." }
 
         $installerPath = Join-Path $env:TEMP ("python-{0}-amd64.exe" -f $version)
         $installerUri = "https://www.python.org/ftp/python/$version/python-$version-amd64.exe"
@@ -173,7 +173,7 @@ function Install-CompatiblePython {
 
     $installed = Find-CompatiblePython
     if (-not $installed) {
-        throw "Khong tim thay Python 3.11, 3.12 hoac 3.13 64-bit sau khi cai dat."
+        throw "Khong tim thay Python 3.11 hoac 3.12 64-bit sau khi cai dat."
     }
     return $installed
 }
@@ -511,7 +511,7 @@ try {
         throw "LibreOffice khong khoi dong duoc sau khi cai dat."
     }
 
-    & $venvPython -c "import yaml, rapidfuzz, pymupdf, PIL, pillow_heif, numpy, pytesseract, paddle, paddlex, paddleocr, docx, openpyxl"
+    & $venvPython -c "import yaml, rapidfuzz, pymupdf, PIL, pillow_heif, numpy, pytesseract, paddle, paddlex, paddleocr, torch, docx, openpyxl"
     if ($LASTEXITCODE -ne 0) {
         throw "Mot hoac nhieu thu vien OCR chua san sang."
     }

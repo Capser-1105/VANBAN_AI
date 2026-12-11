@@ -1,4 +1,5 @@
-# Python 3.11-3.13 x64 runtimes are supported by the pinned Windows OCR packages.
+# Python 3.11-3.12 x64 runtimes are supported by the pinned Windows OCR packages.
+--extra-index-url https://download.pytorch.org/whl/cpu
 PyYAML==6.0.2
 rapidfuzz==3.14.6
 PyMuPDF==1.28.2
@@ -11,4 +12,5 @@ openpyxl==3.1.5
 paddlepaddle==3.3.1
 paddlex==3.7.2
 paddleocr==3.7.0
+torch==2.15.0
 pyinstaller==6.22.3

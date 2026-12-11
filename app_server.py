@@ -284,7 +284,9 @@ def _merged_completed_report() -> dict:
     merged["files"] = list(files_by_key.values())
     summary = dict(merged.get("summary") or {})
     summary["input_files"] = len(merged["files"])
-    summary["processed_files"] = len(merged["files"])
+    summary["processed_files"] = sum(
+        entry.get("status") == "processed" for entry in merged["files"]
+    )
     merged["summary"] = summary
     if any(report.get("status") == "completed_with_errors" for _, report in reports):
         merged["status"] = "completed_with_errors"
@@ -664,6 +666,25 @@ class VanBanHandler(SimpleHTTPRequestHandler):
             self.end_headers()
             return
 
+        index_root = (PROJECT_ROOT / "index").resolve()
+        try:
+            resolved_static = (PROJECT_ROOT / path.lstrip("/\\")).resolve()
+            allowed_static = (
+                (path == "/index" or path.startswith("/index/"))
+                and (
+                    resolved_static == index_root
+                    or resolved_static.is_relative_to(index_root)
+                )
+            )
+        except (OSError, ValueError):
+            allowed_static = False
+        if not allowed_static:
+            self.send_json(
+                {"error": "Truy cập không được phép."},
+                HTTPStatus.FORBIDDEN,
+            )
+            return
+
         super().do_GET()
 
     def do_POST(self) -> None:
@@ -817,14 +838,9 @@ class VanBanHandler(SimpleHTTPRequestHandler):
             if not input_dir.is_dir():
                 self.send_json({"error": "Khong tim thay thu muc ThuMucVanBan."}, HTTPStatus.BAD_REQUEST)
                 return
-            with jobs_lock:
-                jobs[job_id] = {
-                    "status": "running",
-                    "report": str(input_dir.parent / f"{job_id}.json"),
-                    "finished_at": 0,
-                }
-            threading.Thread(target=run_ocr_job, args=(job_id, input_dir), daemon=True).start()
-            self.send_json({"job_id": job_id})
+            existing_files = sum(p.is_file() for p in input_dir.rglob("*"))
+            _create_ocr_job(job_id, input_dir, existing_files)
+            self.send_json({"job_id": job_id, "uploaded_files": existing_files})
             return
 
         if path == "/api/upload":

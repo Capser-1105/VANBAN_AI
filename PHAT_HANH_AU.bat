@@ -10,11 +10,18 @@ if errorlevel 1 (
   goto :failed
 )
 set "GIT_ROOT="
-for /f "delims=" %%I in ('git rev-parse --show-toplevel 2^>nul') do set "GIT_ROOT=%%I"
+set "GIT_ERROR_FILE=%TEMP%\vanban-ai-git-check-%RANDOM%-%RANDOM%.txt"
+for /f "delims=" %%I in ('git rev-parse --show-toplevel 2^>"%GIT_ERROR_FILE%"') do set "GIT_ROOT=%%I"
 if not defined GIT_ROOT (
+  echo Thu muc dang chay batch: "%CD%"
+  echo Git khong tim thay checkout tai thu muc nay hoac tu choi truy cap:
+  if exist "%GIT_ERROR_FILE%" type "%GIT_ERROR_FILE%"
+  del "%GIT_ERROR_FILE%" >nul 2>nul
   echo Thu muc nay khong phai checkout Git. Khong the day commit/tag len GitHub.
+  echo Hay chay PHAT_HANH_AU.bat tu ban clone VANBAN_AI co thu muc .git.
   goto :failed
 )
+del "%GIT_ERROR_FILE%" >nul 2>nul
 set "REPO_PREFIX="
 for /f "delims=" %%I in ('git rev-parse --show-prefix 2^>nul') do set "REPO_PREFIX=%%I"
 if defined REPO_PREFIX (
@@ -44,15 +51,24 @@ if errorlevel 1 (
 )
 "%GH_EXE%" auth status --hostname github.com >nul 2>nul
 if errorlevel 1 (
-  echo Tai khoan GitHub chua dang nhap hoac token khong hop le.
-  "%GH_EXE%" auth login --hostname github.com
+  rem An invalid environment token overrides credentials saved by GitHub CLI.
+  set "GH_TOKEN="
+  set "GITHUB_TOKEN="
+  "%GH_EXE%" auth status --hostname github.com >nul 2>nul
+)
+if errorlevel 1 (
+  echo Chua co dang nhap GitHub duoc luu. Dang mo dang nhap mot lan...
+  "%GH_EXE%" auth login --hostname github.com --git-protocol https --web
   if errorlevel 1 goto :failed
 )
+"%GH_EXE%" auth status --hostname github.com
+if errorlevel 1 goto :failed
 "%GH_EXE%" auth setup-git
 if errorlevel 1 goto :failed
-"%GH_EXE%" repo view "%REPO%" --json nameWithOwner --jq .nameWithOwner >nul 2>nul
+"%GH_EXE%" repo view "%REPO%" --json nameWithOwner --jq .nameWithOwner >nul
 if errorlevel 1 (
-  echo Tai khoan GitHub hien tai khong truy cap duoc %REPO%.
+  echo Dang nhap da xac thuc, nhung khong doc duoc repository %REPO%.
+  echo Kiem tra dung tai khoan GitHub va quyen truy cap repository.
   goto :failed
 )
 powershell.exe -NoProfile -Command "$u=(git remote get-url origin 2>$null); if ($LASTEXITCODE -ne 0 -or $u -notmatch '(?i)github\.com[:/]Capser-1105/VANBAN_AI(?:\.git)?$') { exit 1 }"

@@ -199,7 +199,7 @@ try {
     }
 
     Write-Host "5/6 - Kiem tra thu vien va chuong trinh OCR..."
-    & $venvPython -c "import yaml, rapidfuzz, pymupdf, PIL, pillow_heif, numpy, pytesseract, paddle, paddlex, paddleocr, docx, openpyxl"
+    & $venvPython -c "import yaml, rapidfuzz, pymupdf, PIL, pillow_heif, numpy, pytesseract, paddle, paddlex, paddleocr, torch, docx, openpyxl"
     if ($LASTEXITCODE -ne 0) {
         throw "Mot hoac nhieu thu vien Python chua san sang."
     }

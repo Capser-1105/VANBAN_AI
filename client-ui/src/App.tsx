@@ -1414,7 +1414,7 @@ export default function App() {
                     </div>
                     <div>
                       <dt>Mô hình nhận dạng</dt>
-                      <dd>OCR hệ thống · báo cáo trực tiếp</dd>
+                      <dd>PP-DocLayout · Tesseract · PP-OCRv5 · VietOCR</dd>
                     </div>
                     <div>
                       <dt>Định dạng dữ liệu</dt>

@@ -51,7 +51,7 @@ CONFIG_PATH = PROJECT_ROOT / "config.yaml"
 OCR_CACHE_ROOT = PROJECT_ROOT / ".vanban_ai_ocr_cache"
 OCR_CACHE_VERSION = 1
 CLASSIFICATION_CACHE_VERSION = 8
-METADATA_OCR_VERSION = 2
+METADATA_OCR_VERSION = 3
 _YAML_SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 
@@ -103,6 +103,8 @@ _BASE_DOCUMENT_TYPE_LABELS = dict(DOCUMENT_TYPE_LABELS)
 _LAYOUT_MODEL = None
 _PADDLE_INSTANCES = {}
 _PADDLE_GUARD = threading.RLock()
+_VIETOCR_INSTANCES = {}
+_VIETOCR_GUARD = threading.RLock()
 
 
 def _configured_layout_max_pages(config: dict) -> int:
@@ -172,9 +174,23 @@ def _atomic_json(path: Path, value) -> None:
         temporary.unlink(missing_ok=True)
 
 
+_CLASSIFICATION_CONFIG_KEYS = (
+    "_administrative_hierarchy",
+    "_administrative_unit_yaml_sources",
+    "_apply_classification_copies",
+    "organizations",
+    "document_types",
+    "organization",
+    "classification",
+    "output_dir",
+    "filename_template",
+)
+
+
 def _ocr_cache_namespace(config: dict) -> str:
     cache_config = copy.deepcopy(config)
-    cache_config.pop("_administrative_hierarchy", None)
+    for key in _CLASSIFICATION_CONFIG_KEYS:
+        cache_config.pop(key, None)
     encoded = json.dumps(
         cache_config,
         ensure_ascii=False,
@@ -188,11 +204,13 @@ def _ocr_cache_namespace(config: dict) -> str:
 
 
 def _classification_cache_signature(config: dict) -> str:
+    payload = {key: config.get(key) for key in _CLASSIFICATION_CONFIG_KEYS}
     encoded = json.dumps(
-        config.get("_administrative_hierarchy", {}),
+        payload,
         ensure_ascii=False,
         sort_keys=True,
         separators=(",", ":"),
+        default=str,
     )
     return hashlib.sha256(
         f"{CLASSIFICATION_CACHE_VERSION}:{encoded}".encode("utf-8")
@@ -604,8 +622,31 @@ def _load_local_config(path: Path = CONFIG_PATH) -> dict:
             "model_dir": "",
             "max_pages": DEFAULT_LAYOUT_MAX_PAGES,
         },
-        "hybrid_ocr": {"max_region_pixels": MAX_REGION_PIXELS},
-        "backends": {"paddleocr": {"enabled": False}},
+        "hybrid_ocr": {
+            "max_region_pixels": MAX_REGION_PIXELS,
+            "max_vietocr_regions_per_document": 3,
+        },
+        "backends": {
+            "paddleocr": {"enabled": False},
+            "vietocr": {
+                "enabled": True,
+                "model_version": "vgg_seq2seq-local",
+                "config_path": "models/vietocr/vgg-seq2seq.yml",
+                "base_config_path": "models/vietocr/base.yml",
+                "checkpoint": "models/vietocr/vgg_seq2seq.pth",
+                "cpu_threads": 2,
+                "max_region_pixels": MAX_REGION_PIXELS,
+            },
+        },
+        "handwriting_ocr": {
+            "enabled": True,
+            "scan_header_fields": ["number", "date"],
+            "region_dpi": 320,
+            "tesseract_psm": 7,
+            "max_region_side": 1800,
+            "min_blue_ink_ratio": 0.00004,
+            "require_independent_agreement": True,
+        },
         "organizations": [],
         "organization": {"sorted_folder_name": "ĐÃ PHÂN LOẠI"},
         "output_dir": "ket_qua",
@@ -625,7 +666,20 @@ def _load_local_config(path: Path = CONFIG_PATH) -> dict:
 
     config = copy.deepcopy(defaults)
     for key, value in loaded.items():
-        if isinstance(value, dict) and isinstance(config.get(key), dict):
+        if key == "backends" and isinstance(value, dict):
+            merged_backends = dict(config["backends"])
+            for backend_name, backend_val in value.items():
+                if isinstance(backend_val, dict) and isinstance(
+                    merged_backends.get(backend_name), dict
+                ):
+                    merged_backends[backend_name] = {
+                        **merged_backends[backend_name],
+                        **backend_val,
+                    }
+                else:
+                    merged_backends[backend_name] = backend_val
+            config["backends"] = merged_backends
+        elif isinstance(value, dict) and isinstance(config.get(key), dict):
             config[key] = {**config[key], **value}
         else:
             config[key] = value
@@ -669,6 +723,19 @@ def _load_local_config(path: Path = CONFIG_PATH) -> dict:
             paddle_settings[key] = value
         if value and not Path(value).is_absolute():
             paddle_settings[key] = str((path.resolve().parent / value).resolve())
+    vietocr_settings = config.get("backends", {}).get("vietocr", {})
+    if not isinstance(vietocr_settings, dict):
+        raise ValueError("backends.vietocr trong cấu hình phải là mapping.")
+    for key in ("config_path", "base_config_path", "checkpoint"):
+        value = os.path.expandvars(
+            str(vietocr_settings.get(key) or "")
+        ).strip()
+        if value:
+            vietocr_settings[key] = value
+        if value and not Path(value).is_absolute():
+            vietocr_settings[key] = str(
+                (path.resolve().parent / value).resolve()
+            )
     output_dir = Path(os.path.expandvars(
         str(config.get("output_dir") or "ket_qua")
     ))
@@ -839,19 +906,17 @@ def _identity_key(value: str) -> str:
 
 _ISSUER_CATALOG_EXACT_INDEXES = {}
 _ISSUER_CATALOG_FUZZY_INDEXES = {}
+_ISSUER_CATALOG_BY_KEY_INDEXES = {}
 
 
-def _match_issuer_from_catalog(query: str, organizations: list[dict]):
-    normalized_query = _normalize(str(query or "")).strip()
-    if len(normalized_query) < 10 or not organizations:
-        return None
-
+def _ensure_issuer_catalog_indexes(organizations: list[dict]):
     cache_key = (id(organizations), len(organizations))
     exact_index = _ISSUER_CATALOG_EXACT_INDEXES.get(cache_key)
     if exact_index is None:
         exact_index = {}
         fuzzy_choices = []
         fuzzy_records = []
+        organizations_by_key = {}
         for organization in organizations:
             if not isinstance(organization, dict):
                 continue
@@ -859,6 +924,7 @@ def _match_issuer_from_catalog(query: str, organizations: list[dict]):
             if not official:
                 continue
             key = _identity_key(official)
+            organizations_by_key.setdefault(key, organization)
             aliases = organization.get("aliases") or []
             if not isinstance(aliases, list):
                 aliases = []
@@ -880,6 +946,21 @@ def _match_issuer_from_catalog(query: str, organizations: list[dict]):
         _ISSUER_CATALOG_FUZZY_INDEXES[cache_key] = (
             fuzzy_choices, fuzzy_records
         )
+        _ISSUER_CATALOG_BY_KEY_INDEXES.clear()
+        _ISSUER_CATALOG_BY_KEY_INDEXES[cache_key] = organizations_by_key
+    return (
+        exact_index,
+        _ISSUER_CATALOG_FUZZY_INDEXES.get(cache_key),
+        _ISSUER_CATALOG_BY_KEY_INDEXES.get(cache_key, {}),
+    )
+
+
+def _match_issuer_from_catalog(query: str, organizations: list[dict]):
+    normalized_query = _normalize(str(query or "")).strip()
+    if len(normalized_query) < 10 or not organizations:
+        return None
+
+    exact_index, fuzzy_index, _ = _ensure_issuer_catalog_indexes(organizations)
     exact_matches = exact_index.get(normalized_query, {})
     exact_matches = {
         key: (official, alias)
@@ -907,7 +988,6 @@ def _match_issuer_from_catalog(query: str, organizations: list[dict]):
         return None
 
     scores = {}
-    fuzzy_index = _ISSUER_CATALOG_FUZZY_INDEXES.get(cache_key)
     if fuzzy_index is None:
         return None
     fuzzy_choices, fuzzy_records = fuzzy_index
@@ -1031,7 +1111,7 @@ def _catalog_matches(
         seen_queries.add(query)
         match = _match_issuer_from_catalog(query, organizations)
         template_type = _generic_issuer_template(query)
-        if template_type and (not match or match[1] < 95.0):
+        if template_type and (not match or match[1] < 89.0):
             matches.append({
                 "query": query,
                 "evidence_text": query,
@@ -1050,12 +1130,8 @@ def _catalog_matches(
             continue
         official, similarity, matched_alias = match
         generic = _generic_authority(official)
-        catalog_row = next((
-            organization for organization in organizations
-            if isinstance(organization, dict)
-            and _identity_key(str(organization.get("name") or ""))
-            == _identity_key(official)
-        ), {})
+        _, _, organizations_by_key = _ensure_issuer_catalog_indexes(organizations)
+        catalog_row = organizations_by_key.get(_identity_key(official), {})
         provisional_alias = (
             catalog_row.get("verification_status")
             == "model_alias_requires_local_confirmation"
@@ -1736,6 +1812,15 @@ def _extract_document_fields(
                         candidate.get("engine") or "tesseract"
                     ).lower(),
                     "quality": candidate.get("quality"),
+                    "handwriting_detected": bool(
+                        candidate.get("handwriting_detected")
+                        or (block.get("handwriting_analysis") or {}).get("detected")
+                    ),
+                    "handwriting_require_agreement": bool(
+                        (block.get("handwriting_analysis") or {}).get(
+                            "require_independent_agreement", True
+                        )
+                    ),
                 })
 
     def quality_is_clear(line: dict, threshold: float = 0.78) -> bool:
@@ -1840,9 +1925,9 @@ def _extract_document_fields(
             default=float(evidence.get("similarity") or 0),
         )
         supporting_engines = set(match.get("supporting_engines") or [])
-        dual_engine_agreement = {
-            "tesseract", "paddleocr"
-        }.issubset(supporting_engines)
+        dual_engine_agreement = (
+            len(supporting_engines & {"tesseract", "paddleocr", "vietocr"}) >= 2
+        )
         primary_quality = evidence.get("ocr_quality")
         if dual_engine_agreement:
             required_similarity = 89
@@ -2023,9 +2108,20 @@ def _extract_document_fields(
                 candidate["block_orders"].append(line["block_order"])
             if line["quality"] is not None:
                 candidate["qualities"].append(float(line["quality"]))
+            if line.get("handwriting_detected"):
+                candidate["handwriting_detected"] = True
+                candidate["handwriting_require_agreement"] = bool(
+                    line.get("handwriting_require_agreement", True)
+                )
 
     number = None
-    sorted_number_candidates = list(number_candidates.values())
+    sorted_number_candidates = sorted(
+        number_candidates.values(),
+        key=lambda item: (
+            -len(item["evidence_by_engine"]),
+            min(item["block_orders"] or [10**9]),
+        ),
+    )
     excluded_signature_candidates = [
         {
             **candidate,
@@ -2038,11 +2134,22 @@ def _extract_document_fields(
         for candidate in signature_number_candidates
     ]
     if sorted_number_candidates:
-        ambiguous = len(sorted_number_candidates) > 1
+        selected_number = sorted_number_candidates[0]
+        same_block_majority = (
+            len(sorted_number_candidates) > 1
+            and len(selected_number["evidence_by_engine"]) >= 2
+            and all(
+                len(other["evidence_by_engine"]) == 1
+                and set(other["block_orders"]).issubset(
+                    set(selected_number["block_orders"])
+                )
+                for other in sorted_number_candidates[1:]
+            )
+        )
+        ambiguous = len(sorted_number_candidates) > 1 and not same_block_majority
         if ambiguous:
             for candidate in sorted_number_candidates:
                 candidate["reason"] = "multiple_number_candidates_in_header"
-        selected_number = sorted_number_candidates[0]
         number_evidence = next(
             iter(selected_number["evidence_by_engine"].values())
         )[0]
@@ -2054,10 +2161,15 @@ def _extract_document_fields(
             not selected_number["qualities"]
             or max(selected_number["qualities"]) >= 0.78
         )
+        handwriting_uncorroborated = (
+            bool(selected_number.get("handwriting_detected"))
+            and bool(selected_number.get("handwriting_require_agreement", True))
+            and set(selected_number["evidence_by_engine"]) == {"vietocr"}
+        )
         number = {
             "value": (
                 None
-                if ambiguous or not quality_clear
+                if ambiguous or not quality_clear or handwriting_uncorroborated
                 else selected_number["value"]
             ),
             "candidate": None if ambiguous else selected_number["value"],
@@ -2065,7 +2177,7 @@ def _extract_document_fields(
             "excluded_candidates": excluded_signature_candidates,
             "status": (
                 "auto_confirmed"
-                if not ambiguous and quality_clear
+                if not ambiguous and quality_clear and not handwriting_uncorroborated
                 else "needs_review"
             ),
             "ambiguity_reason": (
@@ -2075,6 +2187,8 @@ def _extract_document_fields(
                 if not visual_ocr_support
                 else "low_ocr_quality"
                 if not quality_clear
+                else "handwriting_single_engine_requires_review"
+                if handwriting_uncorroborated
                 else None
             ),
             "evidence": number_evidence["evidence"],
@@ -2145,12 +2259,18 @@ def _extract_document_fields(
             candidate["block_orders"].append(line["block_order"])
         if line["quality"] is not None:
             candidate["qualities"].append(float(line["quality"]))
+        if line.get("handwriting_detected"):
+            candidate["handwriting_detected"] = True
+            candidate["handwriting_require_agreement"] = bool(
+                line.get("handwriting_require_agreement", True)
+            )
 
     date = None
     if date_candidates:
         ordered_dates = sorted(
             date_candidates.values(),
             key=lambda item: (
+                -len(item["evidence_by_engine"]),
                 min(
                     evidence["page_number"]
                     for entries in item["evidence_by_engine"].values()
@@ -2160,7 +2280,18 @@ def _extract_document_fields(
             ),
         )
         selected_date = ordered_dates[0]
-        ambiguous = len(ordered_dates) > 1
+        same_block_majority = (
+            len(ordered_dates) > 1
+            and len(selected_date["evidence_by_engine"]) >= 2
+            and all(
+                len(other["evidence_by_engine"]) == 1
+                and set(other["block_orders"]).issubset(
+                    set(selected_date["block_orders"])
+                )
+                for other in ordered_dates[1:]
+            )
+        )
+        ambiguous = len(ordered_dates) > 1 and not same_block_majority
         date_evidence = next(
             iter(selected_date["evidence_by_engine"].values())
         )[0]
@@ -2172,7 +2303,14 @@ def _extract_document_fields(
             not selected_date["qualities"]
             or max(selected_date["qualities"]) >= 0.78
         )
-        accepted = not ambiguous and quality_clear
+        handwriting_uncorroborated = (
+            bool(selected_date.get("handwriting_detected"))
+            and bool(selected_date.get("handwriting_require_agreement", True))
+            and set(selected_date["evidence_by_engine"]) == {"vietocr"}
+        )
+        accepted = (
+            not ambiguous and quality_clear and not handwriting_uncorroborated
+        )
         date = {
             "value": selected_date["value"] if accepted else None,
             "candidate": None if ambiguous else selected_date["value"],
@@ -2184,6 +2322,8 @@ def _extract_document_fields(
                 if not visual_ocr_support
                 else "low_ocr_quality"
                 if not quality_clear
+                else "handwriting_single_engine_requires_review"
+                if handwriting_uncorroborated
                 else None
             ),
             "evidence": date_evidence["evidence"],
@@ -2336,7 +2476,7 @@ def _extract_document_fields(
         supporting_engines = list(selected_type["evidence_by_engine"])
         visual_ocr_support = bool(
             set(supporting_engines) & {
-                "tesseract", "paddleocr", "pdf_text_layer",
+                "tesseract", "paddleocr", "vietocr", "pdf_text_layer",
                 "docx_native_text", "xlsx_native_text",
             }
         )
@@ -4850,6 +4990,500 @@ class _PaddleOCRBackend:
         })
 
 
+def _detect_blue_ink_handwriting(image, config: dict) -> dict:
+    """Estimate blue pen-ink pixel ratio inside a header/signature crop."""
+    import numpy as np
+
+    hw_cfg = config.get("handwriting_ocr", {})
+    if not isinstance(hw_cfg, dict):
+        hw_cfg = {}
+    enabled = bool(hw_cfg.get("enabled", True))
+    min_ratio = max(1e-6, float(hw_cfg.get("min_blue_ink_ratio", 0.00004)))
+    require_agreement = bool(hw_cfg.get("require_independent_agreement", True))
+    rgb = np.asarray(image.convert("RGB"), dtype=np.int16)
+    if rgb.size == 0 or image.width <= 0 or image.height <= 0:
+        return {
+            "enabled": enabled,
+            "blue_ink_ratio": 0.0,
+            "threshold": min_ratio,
+            "detected": False,
+            "require_independent_agreement": require_agreement,
+        }
+    r, g, b = rgb[:, :, 0], rgb[:, :, 1], rgb[:, :, 2]
+    blue_mask = (b - np.maximum(r, g) >= 24) & (b >= 65) & (r <= 195)
+    ratio = float(blue_mask.mean())
+    return {
+        "enabled": enabled,
+        "blue_ink_ratio": round(ratio, 6),
+        "threshold": min_ratio,
+        "detected": bool(enabled and ratio >= min_ratio),
+        "require_independent_agreement": require_agreement,
+    }
+
+
+def _max_horizontal_run(binary_row) -> int:
+    best = 0
+    current = 0
+    for val in binary_row:
+        if val:
+            current += 1
+            if current > best:
+                best = current
+        else:
+            current = 0
+    return best
+
+
+def _segment_crop_lines(image, *, max_lines: int = 8) -> list[tuple[object, list[float]]]:
+    """Segment a multi-line crop into horizontal text lines preserving Vietnamese diacritics."""
+    import numpy as np
+
+    rgb = np.asarray(image.convert("RGB"), dtype=np.int16)
+    height, width = rgb.shape[:2]
+    if height <= 0 or width <= 0:
+        return []
+    r, g, b = rgb[:, :, 0], rgb[:, :, 1], rgb[:, :, 2]
+    blue_mask = (b - np.maximum(r, g) >= 20) & (b >= 60) & (r <= 200)
+    gray = 0.299 * r + 0.587 * g + 0.114 * b
+    ink_mask = ((gray < 215) | blue_mask).copy()
+
+    # Strip thin wide horizontal underline rules common in Vietnamese letterheads
+    min_row_px = max(2, int(width * 0.003))
+    raw_bands = []
+    start = None
+    for y in range(height):
+        if int(ink_mask[y].sum()) >= min_row_px:
+            if start is None:
+                start = y
+        elif start is not None:
+            raw_bands.append([start, y])
+            start = None
+    if start is not None:
+        raw_bands.append([start, height])
+
+    filtered_bands = []
+    for y0, y1 in raw_bands:
+        band_h = y1 - y0
+        if band_h <= 6 and width >= 40:
+            longest = max(
+                (_max_horizontal_run(ink_mask[row]) for row in range(y0, y1)),
+                default=0,
+            )
+            if longest >= int(width * 0.25):
+                ink_mask[y0:y1, :] = False
+                continue
+        filtered_bands.append([y0, y1])
+
+    # Merge floating Vietnamese diacritic bands (sắc/huyền/hỏi/ngã/nặng) into adjacent text line
+    diacritic_max_h = max(7, height // 18)
+    max_merge_gap = max(7, height // 20)
+    merged: list[list[int]] = []
+    idx = 0
+    while idx < len(filtered_bands):
+        y0, y1 = filtered_bands[idx]
+        band_h = y1 - y0
+        if (
+            band_h <= diacritic_max_h
+            and idx + 1 < len(filtered_bands)
+            and (filtered_bands[idx + 1][0] - y1) <= max_merge_gap
+        ):
+            filtered_bands[idx + 1][0] = y0
+            idx += 1
+            continue
+        if (
+            merged
+            and band_h <= diacritic_max_h
+            and (y0 - merged[-1][1]) <= max_merge_gap
+        ):
+            merged[-1][1] = y1
+            idx += 1
+            continue
+        merged.append([y0, y1])
+        idx += 1
+
+    valid_bands = [
+        (y0, y1)
+        for y0, y1 in merged
+        if (y1 - y0) >= 8 and int(ink_mask[y0:y1, :].sum()) >= 16
+    ]
+    if not valid_bands:
+        if int(ink_mask.sum()) >= 12:
+            return [(image.convert("RGB"), [0.0, 0.0, 1.0, 1.0])]
+        return []
+
+    results = []
+    for y0, y1 in valid_bands[:max_lines]:
+        cols = np.where(ink_mask[y0:y1, :].any(axis=0))[0]
+        if cols.size == 0:
+            continue
+        x0, x1 = int(cols[0]), int(cols[-1]) + 1
+        band_h = max(8, y1 - y0)
+        pad_y = max(4, band_h // 5)
+        pad_x = max(6, band_h // 3)
+        cy0 = max(0, y0 - pad_y)
+        cy1 = min(height, y1 + pad_y)
+        cx0 = max(0, x0 - pad_x)
+        cx1 = min(width, x1 + pad_x)
+        if cx1 - cx0 < 8 or cy1 - cy0 < 8:
+            continue
+        line_crop = image.crop((cx0, cy0, cx1, cy1)).convert("RGB")
+        norm_box = [
+            round(cx0 / width, 6),
+            round(cy0 / height, 6),
+            round(cx1 / width, 6),
+            round(cy1 / height, 6),
+        ]
+        results.append((line_crop, norm_box))
+    return results or [(image.convert("RGB"), [0.0, 0.0, 1.0, 1.0])]
+
+
+def _build_vietocr_seq2seq_runtime(
+    base_cfg: dict, seq_cfg: dict, checkpoint_path: str
+):
+    """Build native offline PyTorch VGG19-BN + Bahdanau Attention Seq2Seq recognizer."""
+    import torch
+    import torch.nn as nn
+    import torch.nn.functional as F
+
+    vocab_chars = str(base_cfg.get("vocab") or "")
+    if not vocab_chars:
+        raise ValueError("VietOCR base.yml thiếu chuỗi từ vựng tiếng Việt.")
+    vocab_size = len(vocab_chars) + 4
+    index_to_char = {idx + 4: ch for idx, ch in enumerate(vocab_chars)}
+    cnn_cfg = seq_cfg.get("cnn") or {}
+    trans_cfg = seq_cfg.get("transformer") or {}
+    dataset_cfg = base_cfg.get("dataset") or {}
+
+    class _VggBackbone(nn.Module):
+        def __init__(self, ss, ks, hidden):
+            super().__init__()
+            arch = [
+                64, 64, "M", 128, 128, "M",
+                256, 256, 256, 256, "M",
+                512, 512, 512, 512, "M",
+                512, 512, 512, 512, "M",
+            ]
+            layers = []
+            in_ch = 3
+            pool_idx = 0
+            for item in arch:
+                if item == "M":
+                    layers.append(
+                        nn.AvgPool2d(
+                            kernel_size=tuple(ks[pool_idx]),
+                            stride=tuple(ss[pool_idx]),
+                            padding=0,
+                        )
+                    )
+                    pool_idx += 1
+                else:
+                    layers.extend([
+                        nn.Conv2d(in_ch, item, 3, padding=1),
+                        nn.BatchNorm2d(item),
+                        nn.ReLU(inplace=True),
+                    ])
+                    in_ch = item
+            self.features = nn.Sequential(*layers)
+            self.dropout = nn.Dropout(0.5)
+            self.last_conv_1x1 = nn.Conv2d(512, int(hidden), 1)
+
+        def forward(self, tensor):
+            conv = self.features(tensor)
+            conv = self.dropout(conv)
+            conv = self.last_conv_1x1(conv)
+            return conv.transpose(-1, -2).flatten(2).permute(-1, 0, 1)
+
+    class _CNNWrapper(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.model = _VggBackbone(
+                cnn_cfg["ss"], cnn_cfg["ks"], int(cnn_cfg.get("hidden", 256))
+            )
+
+        def forward(self, tensor):
+            return self.model(tensor)
+
+    class _Encoder(nn.Module):
+        def __init__(self, emb_dim, enc_hid, dec_hid, dropout):
+            super().__init__()
+            self.rnn = nn.GRU(emb_dim, enc_hid, bidirectional=True)
+            self.fc = nn.Linear(enc_hid * 2, dec_hid)
+            self.dropout = nn.Dropout(dropout)
+
+        def forward(self, src):
+            outputs, hidden = self.rnn(src)
+            merged = torch.tanh(
+                self.fc(torch.cat((hidden[-2, :, :], hidden[-1, :, :]), dim=1))
+            )
+            return outputs, merged
+
+    class _Attention(nn.Module):
+        def __init__(self, enc_hid, dec_hid):
+            super().__init__()
+            self.attn = nn.Linear((enc_hid * 2) + dec_hid, dec_hid)
+            self.v = nn.Linear(dec_hid, 1, bias=False)
+
+        def forward(self, hidden, encoder_outputs):
+            src_len = encoder_outputs.shape[0]
+            repeated = hidden.unsqueeze(1).repeat(1, src_len, 1)
+            energy = torch.tanh(
+                self.attn(torch.cat((repeated, encoder_outputs.permute(1, 0, 2)), dim=2))
+            )
+            return F.softmax(self.v(energy).squeeze(2), dim=1)
+
+    class _Decoder(nn.Module):
+        def __init__(self, out_dim, emb_dim, enc_hid, dec_hid, dropout):
+            super().__init__()
+            self.embedding = nn.Embedding(out_dim, emb_dim)
+            self.attention = _Attention(enc_hid, dec_hid)
+            self.rnn = nn.GRU((enc_hid * 2) + emb_dim, dec_hid)
+            self.fc_out = nn.Linear((enc_hid * 2) + dec_hid + emb_dim, out_dim)
+            self.dropout = nn.Dropout(dropout)
+
+        def forward(self, token, hidden, encoder_outputs):
+            embedded = self.dropout(self.embedding(token.unsqueeze(0)))
+            weights = self.attention(hidden, encoder_outputs).unsqueeze(1)
+            context = torch.bmm(
+                weights, encoder_outputs.permute(1, 0, 2)
+            ).permute(1, 0, 2)
+            output, next_hidden = self.rnn(
+                torch.cat((embedded, context), dim=2), hidden.unsqueeze(0)
+            )
+            logits = self.fc_out(
+                torch.cat(
+                    (output.squeeze(0), context.squeeze(0), embedded.squeeze(0)),
+                    dim=1,
+                )
+            )
+            return logits, next_hidden.squeeze(0)
+
+    class _Seq2Seq(nn.Module):
+        def __init__(self):
+            super().__init__()
+            enc_hid = int(trans_cfg.get("encoder_hidden", 256))
+            dec_hid = int(trans_cfg.get("decoder_hidden", 256))
+            img_ch = int(trans_cfg.get("img_channel", 256))
+            dec_emb = int(trans_cfg.get("decoder_embedded", 256))
+            drop = float(trans_cfg.get("dropout", 0.1))
+            self.encoder = _Encoder(img_ch, enc_hid, dec_hid, drop)
+            self.decoder = _Decoder(vocab_size, dec_emb, enc_hid, dec_hid, drop)
+
+    class _VietOCRNet(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.cnn = _CNNWrapper()
+            self.transformer = _Seq2Seq()
+
+    model = _VietOCRNet()
+    state_dict = torch.load(
+        checkpoint_path, map_location="cpu", weights_only=True
+    )
+    model.load_state_dict(state_dict, strict=True)
+    model.eval()
+    return {
+        "model": model,
+        "index_to_char": index_to_char,
+        "image_height": max(16, int(dataset_cfg.get("image_height", 32))),
+        "image_min_width": max(16, int(dataset_cfg.get("image_min_width", 32))),
+        "image_max_width": max(64, int(dataset_cfg.get("image_max_width", 512))),
+        "max_seq_length": min(
+            160,
+            max(
+                32,
+                int(
+                    (base_cfg.get("transformer") or {}).get(
+                        "max_seq_length", 128
+                    )
+                ),
+            ),
+        ),
+    }
+
+
+class _VietOCRBackend:
+    """Offline PyTorch VGG19-BN + Seq2Seq recognizer for Vietnamese & handwritten lines."""
+
+    name = "vietocr"
+
+    def __init__(self, config: dict):
+        self.config = config
+
+    def _settings(self) -> dict:
+        value = self.config.get("backends", {}).get("vietocr", {})
+        return value if isinstance(value, dict) else {}
+
+    def _paths(self) -> tuple[str, str, str]:
+        settings = self._settings()
+        return (
+            _resolve_local_model_path(
+                settings.get("base_config_path") or "models/vietocr/base.yml"
+            ),
+            _resolve_local_model_path(
+                settings.get("config_path") or "models/vietocr/vgg-seq2seq.yml"
+            ),
+            _resolve_local_model_path(
+                settings.get("checkpoint") or "models/vietocr/vgg_seq2seq.pth"
+            ),
+        )
+
+    def availability(self) -> dict:
+        settings = self._settings()
+        if not settings.get("enabled", True):
+            return {
+                "engine": self.name,
+                "available": False,
+                "reason": "disabled in ocr_test configuration",
+            }
+        if importlib.util.find_spec("torch") is None:
+            return {
+                "engine": self.name,
+                "available": False,
+                "reason": "torch package not installed",
+            }
+        base_path, config_path, checkpoint_path = self._paths()
+        if not all(
+            item and Path(item).is_file()
+            for item in (base_path, config_path, checkpoint_path)
+        ):
+            return {
+                "engine": self.name,
+                "available": False,
+                "reason": "explicit local base.yml, vgg-seq2seq.yml, and vgg_seq2seq.pth required",
+            }
+        return {
+            "engine": self.name,
+            "available": True,
+            "reason": "explicit local vgg_seq2seq weights available",
+        }
+
+    def recognize(self, image, *, max_lines: int = 8):
+        import numpy as np
+        from PIL import Image
+        import torch
+        import torch.nn.functional as F
+
+        availability = self.availability()
+        if not availability["available"]:
+            raise RuntimeError("VIETOCR_UNAVAILABLE: " + availability["reason"])
+        settings = self._settings()
+        base_path, config_path, checkpoint_path = self._paths()
+        cpu_threads = max(1, int(settings.get("cpu_threads", 2)))
+        key = (base_path, config_path, checkpoint_path, cpu_threads)
+        with _VIETOCR_GUARD:
+            runtime = _VIETOCR_INSTANCES.get(key)
+            if runtime is None:
+                base_cfg = _safe_yaml_load(
+                    Path(base_path).read_text(encoding="utf-8-sig")
+                ) or {}
+                seq_cfg = _safe_yaml_load(
+                    Path(config_path).read_text(encoding="utf-8-sig")
+                ) or {}
+                runtime = _build_vietocr_seq2seq_runtime(
+                    base_cfg, seq_cfg, checkpoint_path
+                )
+                _VIETOCR_INSTANCES[key] = runtime
+
+            started = time.monotonic()
+            previous_threads = torch.get_num_threads()
+            if previous_threads != cpu_threads:
+                try:
+                    torch.set_num_threads(cpu_threads)
+                except RuntimeError:
+                    pass
+            try:
+                line_segments = _segment_crop_lines(image, max_lines=max_lines)
+                model = runtime["model"]
+                i2c = runtime["index_to_char"]
+                img_h = runtime["image_height"]
+                min_w = runtime["image_min_width"]
+                max_w = runtime["image_max_width"]
+                max_steps = runtime["max_seq_length"]
+
+                texts = []
+                scores = []
+                word_boxes = []
+                resampling = getattr(
+                    getattr(Image, "Resampling", Image), "LANCZOS"
+                )
+                with torch.no_grad():
+                    for line_crop, norm_box in line_segments:
+                        w, h = line_crop.size
+                        if w <= 0 or h <= 0:
+                            continue
+                        scaled_w = math.ceil((img_h * w / float(h)) / 10.0) * 10
+                        target_w = max(min_w, min(max_w, int(scaled_w)))
+                        resized = line_crop.resize((target_w, img_h), resampling)
+                        arr = (
+                            np.asarray(resized, dtype=np.float32).transpose(2, 0, 1)
+                            / 255.0
+                        )
+                        tensor = torch.from_numpy(arr).unsqueeze(0)
+                        visual_features = model.cnn(tensor)
+                        enc_out, hidden = model.transformer.encoder(
+                            visual_features
+                        )
+                        token = torch.tensor([1], dtype=torch.long)
+                        chars = []
+                        token_probs = []
+                        for _ in range(max_steps):
+                            logits, hidden = model.transformer.decoder(
+                                token, hidden, enc_out
+                            )
+                            prob, top = F.softmax(logits, dim=-1).max(dim=-1)
+                            idx = int(top.item())
+                            if idx == 2:
+                                break
+                            if idx in i2c:
+                                chars.append(i2c[idx])
+                                token_probs.append(float(prob.item()))
+                            token = top
+                        line_text = unicodedata.normalize(
+                            "NFC", "".join(chars)
+                        ).strip()
+                        if not line_text:
+                            continue
+                        line_conf = (
+                            sum(token_probs) / len(token_probs)
+                            if token_probs
+                            else None
+                        )
+                        texts.append(line_text)
+                        if line_conf is not None:
+                            scores.append(line_conf)
+                        word_boxes.append({
+                            "text": line_text,
+                            "bbox": norm_box,
+                            "confidence": line_conf,
+                        })
+            finally:
+                if previous_threads != cpu_threads:
+                    try:
+                        torch.set_num_threads(previous_threads)
+                    except RuntimeError:
+                        pass
+
+        joined = "\n".join(texts)
+        return _OCRCandidate(self.name, joined, _text_quality(joined), {
+            "checkpoint": checkpoint_path,
+            "config_path": config_path,
+            "base_config_path": base_path,
+            "lines_recognized": len(texts),
+            "recognition_confidence_mean": (
+                round(sum(scores) / len(scores), 4) if scores else None
+            ),
+            "confidence_type": (
+                "vietocr_seq2seq_token_probability" if scores else "not_reported"
+            ),
+            "word_boxes": word_boxes,
+            "latency_ms": round((time.monotonic() - started) * 1000, 2),
+            "model_version": str(
+                settings.get("model_version") or "vgg_seq2seq-local"
+            ),
+            "cpu_threads": cpu_threads,
+            "quality_type": "character_plausibility_not_accuracy",
+        })
+
+
 def _find_office_executable() -> str | None:
     configured = os.environ.get("OCR_TEST_LIBREOFFICE", "").strip()
     if configured and Path(configured).is_file():
@@ -4983,6 +5617,9 @@ def _print_ocr_diagnostic(path: Path, layout_report: dict | None) -> None:
             secondary = block.get("paddle_secondary", {})
             if not secondary.get("attempted"):
                 print(f"PaddleOCR không chạy: {secondary.get('reason')}.")
+            viet_sec = block.get("vietocr_secondary", {})
+            if viet_sec and not viet_sec.get("attempted"):
+                print(f"VietOCR không chạy: {viet_sec.get('reason')}.")
             comparison = block.get("catalog_match_comparison", {})
             compared_engines = comparison.get("engines_compared", [])
             if comparison.get("candidates"):
@@ -5053,7 +5690,7 @@ def _print_ocr_diagnostic(path: Path, layout_report: dict | None) -> None:
 
 
 _TRUSTED_TEXT_ENGINES = {
-    "tesseract", "paddleocr", "pdf_text_layer",
+    "tesseract", "paddleocr", "vietocr", "pdf_text_layer",
     "docx_native_text", "xlsx_native_text",
 }
 
@@ -5332,6 +5969,7 @@ def _layout_single_page_ocr(
     config: dict,
     page_number: int = 1,
     page_role: str = "HEADER_ZONE",
+    vietocr_budget: list[int] | None = None,
 ) -> dict:
     """Detect first-page regions, prioritize metadata/title crops, and OCR at most 10.
 
@@ -5532,6 +6170,20 @@ def _layout_single_page_ocr(
         tesseract = _TesseractBackend(config)
         paddle = _PaddleOCRBackend(config)
         paddle_availability = paddle.availability()
+        vietocr = _VietOCRBackend(config)
+        vietocr_availability = vietocr.availability()
+        if vietocr_budget is None:
+            vietocr_budget = [
+                max(
+                    0,
+                    int(
+                        config.get("hybrid_ocr", {}).get(
+                            "max_vietocr_regions_per_document", 3
+                        )
+                    ),
+                )
+            ]
+        vietocr_regions_run = 0
         native_page_text = None
         native_text_layer_error = None
         if pdf_page is not None and not int(
@@ -5741,6 +6393,107 @@ def _layout_single_page_ocr(
                     + str(paddle_availability.get("reason", "unknown"))
                 )
 
+            inspect_handwriting = (
+                top_header_region
+                or label_key in {
+                    "number", "header", "issuer", "doc_title",
+                    "title_fallback", "seal", "letterhead",
+                }
+                or page_role == "SIGNATURE_ZONE"
+            )
+            handwriting_info = (
+                _detect_blue_ink_handwriting(crop, config)
+                if inspect_handwriting
+                else {
+                    "enabled": bool(
+                        config.get("handwriting_ocr", {}).get("enabled", True)
+                    ),
+                    "blue_ink_ratio": 0.0,
+                    "threshold": float(
+                        config.get("handwriting_ocr", {}).get(
+                            "min_blue_ink_ratio", 0.00004
+                        )
+                    ),
+                    "detected": False,
+                    "require_independent_agreement": bool(
+                        config.get("handwriting_ocr", {}).get(
+                            "require_independent_agreement", True
+                        )
+                    ),
+                }
+            )
+            vietocr_trigger = (
+                "blue_ink_handwriting_detected"
+                if handwriting_info["detected"] else
+                "vietnamese_diacritic_issuer_recovery"
+                if issuer_region and not good_issuer_match else
+                "multi_engine_disagreement_tiebreaker"
+                if paddle_secondary.get("disagrees_with_tesseract") is True else
+                "low_primary_quality_or_uncertain_header_metadata"
+                if (
+                    primary.quality < secondary_quality_threshold
+                    or metadata_recheck_reason is not None
+                ) else
+                None
+            )
+            run_vietocr = vietocr_trigger is not None and vietocr_budget[0] > 0
+            vietocr_secondary = {
+                "attempted": False,
+                "reason": (
+                    vietocr_trigger
+                    if run_vietocr
+                    else "document_vietocr_budget_exhausted"
+                    if vietocr_trigger is not None
+                    else "primary_result_clear_vietocr_skipped"
+                ),
+                "availability": vietocr_availability,
+                "disagrees_with_tesseract": None,
+                "handwriting_detected": handwriting_info["detected"],
+            }
+            if run_vietocr and vietocr_availability.get("available"):
+                vietocr_secondary["attempted"] = True
+                vietocr_budget[0] = max(0, vietocr_budget[0] - 1)
+                vietocr_regions_run += 1
+                try:
+                    viet_cand = vietocr.recognize(crop)
+                    viet_disagrees = (
+                        _text_key(primary.text) != _text_key(viet_cand.text)
+                    )
+                    vietocr_secondary["disagrees_with_tesseract"] = viet_disagrees
+                    vietocr_secondary["lines_recognized"] = (
+                        viet_cand.details.get("lines_recognized", 0)
+                    )
+                    candidate_reports.append({
+                        "engine": viet_cand.engine,
+                        "quality": round(viet_cand.quality, 4),
+                        "selected": False,
+                        "recognized_text": viet_cand.text,
+                        "model_version": viet_cand.details.get("model_version"),
+                        "latency_ms": viet_cand.details.get("latency_ms"),
+                        "confidence_type": viet_cand.details.get(
+                            "confidence_type"
+                        ),
+                        "recognition_confidence_mean": viet_cand.details.get(
+                            "recognition_confidence_mean"
+                        ),
+                        "quality_type": viet_cand.details.get("quality_type"),
+                        "lines_recognized": viet_cand.details.get(
+                            "lines_recognized"
+                        ),
+                        "handwriting_detected": handwriting_info["detected"],
+                        "vietocr_trigger": vietocr_trigger,
+                        "catalog_matches": _catalog_matches(
+                            viet_cand.text, organizations, region["label"]
+                        ),
+                    })
+                except Exception as exc:
+                    vietocr_secondary["error"] = f"{type(exc).__name__}: {exc}"
+            elif run_vietocr:
+                vietocr_secondary["reason"] = (
+                    "vietocr_engine_unavailable: "
+                    + str(vietocr_availability.get("reason", "unknown"))
+                )
+
             native_text = _native_pdf_text_for_region(
                 pdf_page,
                 region["bbox_pixels"],
@@ -5808,9 +6561,13 @@ def _layout_single_page_ocr(
                 ),
                 "catalog_match_comparison": catalog_comparison,
                 "paddle_secondary": paddle_secondary,
+                "vietocr_secondary": vietocr_secondary,
+                "handwriting_analysis": handwriting_info,
                 "metadata_tesseract_retry": metadata_tesseract_retry,
                 "needs_human_review": (
                     paddle_secondary.get("disagrees_with_tesseract") is True
+                    or vietocr_secondary.get("disagrees_with_tesseract") is True
+                    or handwriting_info.get("detected") is True
                     or metadata_tesseract_retry.get(
                         "disagrees_with_primary"
                     ) is True
@@ -5836,8 +6593,9 @@ def _layout_single_page_ocr(
         return {
             "status": "COMPLETED",
             "method": (
-                "PP-DocLayout crop OCR with native text evidence "
-                "and conditional secondary PaddleOCR"
+                "PP-DocLayout crop OCR with native text evidence, "
+                "conditional secondary PaddleOCR, and VietOCR vgg_seq2seq "
+                "for Vietnamese diacritics & handwriting"
             ),
             "page": 1,
             "page_size": [image.width, image.height],
@@ -5872,7 +6630,9 @@ def _layout_single_page_ocr(
                 "primary": "Tesseract",
                 "secondary": (
                     "Tesseract PSM 13 at 600 DPI for uncertain header metadata; "
-                    "PaddleOCR for low-quality, unmatched issuer, or unresolved fields"
+                    "PaddleOCR PP-OCRv5 for low-quality/unmatched regions; "
+                    "VietOCR vgg_seq2seq for Vietnamese diacritics, handwriting "
+                    "(blue-ink detection), and 3-engine consensus tie-breaking"
                 ),
                 "comparison": (
                     "Each engine is matched independently against the YAML "
@@ -5880,6 +6640,8 @@ def _layout_single_page_ocr(
                 ),
                 "tesseract_remains_selected": True,
                 "paddleocr_availability": paddle_availability,
+                "vietocr_availability": vietocr_availability,
+                "vietocr_regions_processed": vietocr_regions_run,
             },
             "region_selection_policy": (
                 "Rank layout labels and page position for issuer/number/date/title; "
@@ -6028,6 +6790,16 @@ def _layout_first_page_ocr(path: Path, config: dict) -> dict:
         field_candidates = {}
         pages_processed = []
         stopped_early = False
+        vietocr_budget = [
+            max(
+                0,
+                int(
+                    config.get("hybrid_ocr", {}).get(
+                        "max_vietocr_regions_per_document", 3
+                    )
+                ),
+            )
+        ]
 
         for page_position, page_index in enumerate(candidate_page_indices):
             page_number = page_index + 1
@@ -6044,7 +6816,11 @@ def _layout_first_page_ocr(path: Path, config: dict) -> dict:
                 _save_layout_page_pdf(document, page_index, page_path)
 
             page_report = _layout_single_page_ocr(
-                page_path, config, page_number=page_number, page_role=page_role
+                page_path,
+                config,
+                page_number=page_number,
+                page_role=page_role,
+                vietocr_budget=vietocr_budget,
             )
             page_reports.append(page_report)
             if page_report.get("status") != "COMPLETED":
@@ -6940,6 +7716,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"JSON report: {report_path}")
         return 0
 
+    def _should_checkpoint_report(idx: int, total: int) -> bool:
+        return total <= 20 or idx == 1 or idx % 5 == 0 or idx == total
+
     try:
         for index, path in enumerate(files, start=1):
             relative_path = str(path.relative_to(input_dir))
@@ -7012,13 +7791,45 @@ def main(argv: list[str] | None = None) -> int:
 
             report["files"].append(entry)
             report["progress"]["completed"] = index
-            _write_report(report, report_path)
+            if _should_checkpoint_report(index, len(files)):
+                _write_report(report, report_path)
             print(
                 f"[OCR {index}/{len(files)}] {path.name} | {entry_status} "
                 f"| {len(blocks)} block(s)"
                 f"| pages={layout_report.get('pages_processed', [1])}"
                 f"{' | cache hit' if entry.get('ocr_cache_hit') else ''}"
             )
+
+        orgs_for_refresh = run_config.get("organizations", [])
+        for entry in report["files"]:
+            if entry.get("ocr_cache_hit") and not entry.get("classification_cache_hit"):
+                layout_report = entry["diagnostics"]["layout_ocr"]
+                blocks = layout_report.get("blocks") or []
+                for block in blocks:
+                    label = str(block.get("label") or "")
+                    cands = block.get("ocr_candidates") or []
+                    for cand in cands:
+                        if isinstance(cand, dict):
+                            cand["catalog_matches"] = _catalog_matches(
+                                str(cand.get("recognized_text") or ""),
+                                orgs_for_refresh,
+                                label,
+                            )
+                    if "catalog_matches" in block or not cands:
+                        block["catalog_matches"] = _catalog_matches(
+                            str(block.get("recognized_text") or ""),
+                            orgs_for_refresh,
+                            label,
+                        )
+                    if cands:
+                        block["catalog_match_comparison"] = _compare_catalog_matches([
+                            {**cand, "block_order": block.get("order")}
+                            for cand in cands
+                            if isinstance(cand, dict)
+                        ])
+                layout_report["field_candidates"] = _extract_document_fields(
+                    blocks, Path(entry["source_path"])
+                )
 
         batch_issuer_hints = _batch_issuer_hints(
             report["files"],
@@ -7037,7 +7848,8 @@ def main(argv: list[str] | None = None) -> int:
             layout_report = entry["diagnostics"]["layout_ocr"]
             if entry.get("classification_cache_hit"):
                 report["progress"]["completed"] = index
-                _write_report(report, report_path)
+                if _should_checkpoint_report(index, len(files)):
+                    _write_report(report, report_path)
                 print(
                     f"[CLASSIFY {index}/{len(files)}] {path.name} | "
                     "reused saved result"
@@ -7045,7 +7857,8 @@ def main(argv: list[str] | None = None) -> int:
                 continue
             if entry.get("ocr_status") == "error":
                 report["progress"]["completed"] = index
-                _write_report(report, report_path)
+                if _should_checkpoint_report(index, len(files)):
+                    _write_report(report, report_path)
                 _print_ocr_diagnostic(path, layout_report)
                 print(
                     f"[CLASSIFY {index}/{len(files)}] {path.name} | "
@@ -7098,7 +7911,8 @@ def main(argv: list[str] | None = None) -> int:
                 classification_signature,
             )
             report["progress"]["completed"] = index
-            _write_report(report, report_path)
+            if _should_checkpoint_report(index, len(files)):
+                _write_report(report, report_path)
             _print_ocr_diagnostic(path, layout_report)
             print(
                 f"[CLASSIFY {index}/{len(files)}] {path.name} | "
