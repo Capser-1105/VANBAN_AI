@@ -135,6 +135,20 @@ set "COMMIT_SHA="
 for /f "delims=" %%I in ('git rev-parse HEAD') do set "COMMIT_SHA=%%I"
 if not defined COMMIT_SHA goto :failed
 
+echo Kiem tra danh tinh GitHub de tao tag...
+set "GH_LOGIN="
+set "GH_USER_ID="
+for /f "delims=" %%I in ('"%GH_EXE%" api user --jq .login 2^>nul') do set "GH_LOGIN=%%I"
+for /f "delims=" %%I in ('"%GH_EXE%" api user --jq .id 2^>nul') do set "GH_USER_ID=%%I"
+if not defined GH_LOGIN (
+  echo Khong lay duoc tai khoan GitHub dang nhap de tao tag.
+  goto :failed
+)
+if not defined GH_USER_ID (
+  echo Khong lay duoc ID tai khoan GitHub de tao tag.
+  goto :failed
+)
+
 git ls-remote --exit-code --tags origin "refs/tags/%VERSION%" >nul 2>nul
 if not errorlevel 1 (
   echo Tag %VERSION% da ton tai tren GitHub. Khong tao tag trung.
@@ -151,7 +165,7 @@ git push origin "HEAD:refs/heads/%DEFAULT_BRANCH%"
 if errorlevel 1 goto :failed
 
 echo Tao tag %VERSION% tai commit vua day...
-git tag -a "%VERSION%" -m "VANBAN AI %VERSION%" "%COMMIT_SHA%"
+git -c user.name="%GH_LOGIN%" -c user.email="%GH_USER_ID%+%GH_LOGIN%@users.noreply.github.com" tag -a "%VERSION%" -m "VANBAN AI %VERSION%" "%COMMIT_SHA%"
 if errorlevel 1 goto :failed
 git push origin "refs/tags/%VERSION%"
 if errorlevel 1 (
